@@ -8,11 +8,11 @@
   "entrantes_por_hora": 6,
   "novos_servicos_hoje": 77,
   "valor_novos_hoje_usd": 49620.0,
-  "valor_em_fila_de_pagamento_usd": "$45 - $75 USDC (Go-Hybrid #3673 Merged 05/11 • Aguardando Fechamento do Ciclo Nov/2026)",
+  "valor_em_fila_de_pagamento_usd": "$45 - $75 USDC (Go-Hybrid #3673 Merged 05/11 — NÃO CONFIRMADO: mantenedor sem histórico de pagamentos verificados)",
   "valor_em_disputa_usd": "$2.500,00 USD",
   "valor_em_disputa_num": 2500.0,
   "previsao_primeiro_recebimento": "Go-Hybrid #3673 (Ciclo Nov/2026) / Escrow #3 (12/11) / Algora & ChimpX (14/11)",
-  "probabilidade_global_atingimento": "92%",
+  "probabilidade_global_atingimento": "NÃO CALCULÁVEL (sem metodologia verificável)",
   "saldo_liquidado_em_carteira_usd": "$0.00",
   "credito_liquidado_usd": "$0.00",
   "taxa_conversao_pipeline": "0% (1 aprovado de 248)",
@@ -379,5 +379,5 @@
       "status": "Fechamento Mensal Nov/2026"
     }
   ],
-  "updated_at": "14/11/2026 14:56:08"
+  "updated_at": "14/11/2026 14:57:41"
 }
