@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_14/11/2026 18:22_GitLab Notificação: GitLab",
+    "timestamp": "14/11/2026 18:22",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitLab",
+    "ref": "GitLab Notificação: GitLab",
+    "summary": "E-mail de entrada (GitLab Notificação: GitLab) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_12/11/2026 10:23_paraloom-labs/paraloom-core",
     "timestamp": "12/11/2026 10:23",
     "category": "EMAIL_IN",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4435",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4435) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4437_17",
-    "timestamp": "13/11 07:42",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4437",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4437) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
