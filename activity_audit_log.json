@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_c_BINANCE-BNBUSDT_14:30:46_STOP_LOSS",
+    "timestamp": "14/11/2026 14:30:46",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BNBUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 44.6 [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
     "id": "rsim_c_BINANCE-XRPUSDT_14:26:22_STOP_LOSS",
     "timestamp": "14/11/2026 14:26:22",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4401",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4401) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4399_29",
-    "timestamp": "12/11 07:55",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4399",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4399) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
   }
 ]
