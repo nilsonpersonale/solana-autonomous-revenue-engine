@@ -1,5 +1,25 @@
 [
   {
+    "id": "rsim_c_BINANCE-XRPUSDT_10:01:12_STOP_LOSS",
+    "timestamp": "14/11/2026 10:01:12",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-XRPUSDT",
+    "summary": "[Paper Trading] BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 2.2x) [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_o_BINANCE-DOGEUSDT_10:01:12",
+    "timestamp": "14/11/2026 10:01:12",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "DOGEUSDT",
+    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] BREAKDOWN_5M (EMA9<21 | RSI 22. @ $0.06256 (MC 68%)"
+  },
+  {
     "id": "rsim_o_BINANCE-LINKUSDT_09:59:42",
     "timestamp": "14/11/2026 09:59:42",
     "category": "SERVICE_MAPPED",
@@ -2978,25 +2998,5 @@
     "platform": "Binance 5m",
     "ref": "SOLUSDT",
     "summary": "SELL SHORT [SOLUSDT] BREAKDOWN_5M (EMA9<21 | RSI 5.2) @ $77.27 (MC 57%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_22:18:21_STOP_LOSS",
-    "timestamp": "13/11/2026 22:18:21",
-    "category": "DELIVERY_OUT",
-    "badge": "🛡️ STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI 4 [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-DOGEUSDT_22:18:21",
-    "timestamp": "13/11/2026 22:18:21",
-    "category": "SERVICE_MAPPED",
-    "badge": "⚡ POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m",
-    "ref": "DOGEUSDT",
-    "summary": "BUY LONG [DOGEUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI 3 @ $0.06447 (MC 45%)"
   }
 ]
