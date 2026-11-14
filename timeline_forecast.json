@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "14/11 13:58",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4470,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4470#issuecomment-6881072700",
+    "deliverables": "[tooling] hyb build of any rust/* program fails on Go 1.26.11 / 1.27.4...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4470)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "14/11 13:58",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4471,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4471#issuecomment-6881070868",
+    "deliverables": "[tooling] hyb build success banner prints the compile-time pin, not th...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4471)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "14/11 10:05",
     "repo": "paraloom-labs/paraloom-core",
     "pr_number": 1606,
