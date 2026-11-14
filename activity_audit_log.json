@@ -1,5 +1,45 @@
 [
   {
+    "id": "rsim_c_BINANCE-BNBUSDT_13:11:50_TAKE_PROFIT",
+    "timestamp": "14/11/2026 13:11:50",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BNBUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 21.8 [TAKE_PROFIT] ➔ P&L $+0.02"
+  },
+  {
+    "id": "rsim_o_BINANCE-LINKUSDT_13:11:50",
+    "timestamp": "14/11/2026 13:11:50",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 25. @ $9.161 (MC 90%)"
+  },
+  {
+    "id": "rsim_c_BINANCE-AVAXUSDT_13:11:06_TAKE_PROFIT",
+    "timestamp": "14/11/2026 13:11:06",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 40. [TAKE_PROFIT] ➔ P&L $+0.03"
+  },
+  {
+    "id": "rsim_o_BINANCE-AVAXUSDT_13:11:06",
+    "timestamp": "14/11/2026 13:11:06",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 34. @ $7.564 (MC 98%)"
+  },
+  {
     "id": "map_13/11/2026 18:36_GitLab API v4 Sincronizada (62 frentes)",
     "timestamp": "13/11/2026 18:36",
     "category": "SERVICE_MAPPED",
@@ -2958,45 +2998,5 @@
     "platform": "GitHub",
     "ref": "paraloom-labs/paraloom-core#1577",
     "summary": "Serviço entregue (paraloom-labs/paraloom-core#1577) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1578_34",
-    "timestamp": "12/11 00:35",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1578",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1578) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1576_35",
-    "timestamp": "12/11 00:34",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1576",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1576) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1575_36",
-    "timestamp": "12/11 00:33",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1575",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1575) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1574_37",
-    "timestamp": "12/11 00:33",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1574",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1574) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
   }
 ]
