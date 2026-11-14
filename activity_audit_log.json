@@ -1,5 +1,15 @@
 [
   {
+    "id": "map_14/11/2026 09:25_Codeberg Forgejo Sincronizado (115 frentes...",
+    "timestamp": "14/11/2026 09:25",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (115 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (115 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "rsim_c_BINANCE-SOLUSDT_09:12:53_STOP_LOSS",
     "timestamp": "14/11/2026 09:12:53",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m",
     "ref": "DOGEUSDT",
     "summary": "BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x) @ $0.06472 (MC 45%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-XRPUSDT_21:43:01",
-    "timestamp": "13/11/2026 21:43:01",
-    "category": "SERVICE_MAPPED",
-    "badge": "⚡ POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m",
-    "ref": "XRPUSDT",
-    "summary": "BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.5x) @ $1.0127 (MC 44%)"
   }
 ]
