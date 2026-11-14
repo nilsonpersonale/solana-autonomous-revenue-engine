@@ -1,5 +1,25 @@
 [
   {
+    "id": "rsim_c_BINANCE-LINKUSDT_17:57:55_STOP_LOSS",
+    "timestamp": "14/11/2026 17:57:55",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 17. [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "rsim_o_BINANCE-BTCUSDT_17:57:55",
+    "timestamp": "14/11/2026 17:57:55",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BTCUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 34.3 @ $64980.09 (MC 64%)"
+  },
+  {
     "id": "rsim_o_BINANCE-SOLUSDT_17:55:39",
     "timestamp": "14/11/2026 17:55:39",
     "category": "SERVICE_MAPPED",
@@ -2978,25 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4437",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4437) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4439_18",
-    "timestamp": "13/11 07:42",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4439",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4439) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4433_19",
-    "timestamp": "13/11 07:41",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4433",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4433) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
