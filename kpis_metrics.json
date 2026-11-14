@@ -239,8 +239,8 @@
       "dia_num": 11,
       "is_today": false,
       "is_projection": false,
-      "mapeados": 888,
-      "entregues": 249,
+      "mapeados": 685,
+      "entregues": 285,
       "novos_servicos_dia": 42,
       "valor_novos_dia_usd": 20510.0,
       "qtd_aprovacoes_previstas": 2,
@@ -255,8 +255,8 @@
       "dia_num": 12,
       "is_today": false,
       "is_projection": false,
-      "mapeados": 933,
-      "entregues": 261,
+      "mapeados": 760,
+      "entregues": 310,
       "novos_servicos_dia": 44,
       "valor_novos_dia_usd": 22000.0,
       "qtd_aprovacoes_previstas": 1,
@@ -265,6 +265,22 @@
       "prev_pagamento_num": 5,
       "acumulado_usd": 230,
       "status": "Escrow Agent Feed #3"
+    },
+    {
+      "dia": "13/11",
+      "dia_num": 13,
+      "is_today": false,
+      "is_projection": false,
+      "mapeados": 848,
+      "entregues": 339,
+      "novos_servicos_dia": 20,
+      "valor_novos_dia_usd": 9570.0,
+      "qtd_aprovacoes_previstas": 0,
+      "aprovacao_prevista_desc": "Integração Day Trader 5m + Segurança",
+      "prev_pagamento_usd": 0,
+      "prev_pagamento_num": 0,
+      "acumulado_usd": 230,
+      "status": "Integração Day Trader 5m + Segurança"
     },
     {
       "dia": "Hoje",
@@ -363,5 +379,5 @@
       "status": "Fechamento Mensal Nov/2026"
     }
   ],
-  "updated_at": "14/11/2026 13:04:38"
+  "updated_at": "14/11/2026 13:05:44"
 }
