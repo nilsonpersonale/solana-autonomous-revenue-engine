@@ -1,13 +1,43 @@
 [
   {
-    "id": "cloud_1794690969",
-    "timestamp": "14/11/2026 18:16:09",
+    "id": "rsim_c_BINANCE-DOGEUSDT_18:18:12_TAKE_PROFIT",
+    "timestamp": "14/11/2026 18:18:12",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] BREAKDOWN_5M (EMA9<21 | RSI 18. [TAKE_PROFIT] ➔ P&L $+0.04"
+  },
+  {
+    "id": "rsim_c_BINANCE-XRPUSDT_18:18:12_TAKE_PROFIT",
+    "timestamp": "14/11/2026 18:18:12",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-XRPUSDT",
+    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] BREAKDOWN_5M (EMA9<21 | RSI 22.4 [TAKE_PROFIT] ➔ P&L $+0.03"
+  },
+  {
+    "id": "rsim_o_BINANCE-LINKUSDT_18:18:12",
+    "timestamp": "14/11/2026 18:18:12",
     "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
     "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+    "platform": "Binance 5m (Simulação)",
+    "ref": "LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 17. @ $8.67 (MC 96%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-DOGEUSDT_18:18:12",
+    "timestamp": "14/11/2026 18:18:12",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "DOGEUSDT",
+    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] BREAKDOWN_5M (EMA9<21 | RSI 17. @ $0.05669 (MC 94%)"
   },
   {
     "id": "rsim_c_BINANCE-BNBUSDT_18:15:10_TAKE_PROFIT",
@@ -2968,35 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4442",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4442) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4435_16",
-    "timestamp": "13/11 07:43",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4435",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4435) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4437_17",
-    "timestamp": "13/11 07:42",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4437",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4437) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4439_18",
-    "timestamp": "13/11 07:42",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4439",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4439) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
