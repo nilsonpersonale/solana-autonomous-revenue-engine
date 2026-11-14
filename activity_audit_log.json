@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_o_BINANCE-XRPUSDT_12:25:53",
+    "timestamp": "14/11/2026 12:25:53",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "XRPUSDT",
+    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] BREAKDOWN_5M (EMA9<21 | RSI 16.4 @ $0.9738 (MC 83%)"
+  },
+  {
     "id": "rsim_c_BINANCE-LINKUSDT_12:25:05_TAKE_PROFIT",
     "timestamp": "14/11/2026 12:25:05",
     "category": "DELIVERY_OUT",
