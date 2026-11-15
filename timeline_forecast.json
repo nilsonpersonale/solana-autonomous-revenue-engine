@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "15/11 10:11",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4488,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4488#issuecomment-6894821125",
+    "deliverables": "[wildcard] Publication-authority regions: checked parallel intent plan...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "PROPOSTA COMENTADA (#4488)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "15/11 05:01",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4485,
