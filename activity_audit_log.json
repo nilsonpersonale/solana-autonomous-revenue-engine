@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_o_BINANCE-ETHUSDT_07:09:12",
+    "timestamp": "15/11/2026 07:09:12",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "ETHUSDT",
+    "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x) @ $1829.62 (MC 68%)"
+  },
+  {
     "id": "rsim_o_BINANCE-DOGEUSDT_07:06:18",
     "timestamp": "15/11/2026 07:06:18",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "tryabby/abby#215",
     "summary": "E-mail de entrada #215 respondido ➔ Correção @tryabby/vue (commit 8069ac8) enviada"
-  },
-  {
-    "id": "hist_in_abby_215",
-    "timestamp": "07/11/2026 11:14",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#0284c7",
-    "platform": "GitHub",
-    "ref": "tryabby/abby#215 (CodeRabbit)",
-    "summary": "E-mail de entrada (tryabby/abby#215) ➔ Solicitação de ajuste técnico: Respondido"
   }
 ]
