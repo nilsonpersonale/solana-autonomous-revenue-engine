@@ -1,5 +1,45 @@
 [
   {
+    "id": "map_15/11/2026 04:19_GitLab API v4 Sincronizada (69 frentes)",
+    "timestamp": "15/11/2026 04:19",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (69 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (69 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "rsim_c_BINANCE-BNBUSDT_20:20:07_STOP_LOSS",
+    "timestamp": "15/11/2026 20:20:07",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BNBUSDT",
+    "summary": "[Paper Trading] BUY LONG [BNBUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_o_BINANCE-AVAXUSDT_20:20:07",
+    "timestamp": "15/11/2026 20:20:07",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 34. @ $7.215 (MC 52%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-LINKUSDT_20:20:07",
+    "timestamp": "15/11/2026 20:20:07",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 38. @ $9.226 (MC 46%)"
+  },
+  {
     "id": "out_14/11/2026 03:58_paraloom-labs/paraloom-core#1604",
     "timestamp": "14/11/2026 03:58",
     "category": "DELIVERY_OUT",
@@ -2958,45 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-XRPUSDT",
     "summary": "[Paper Trading] SELL SHORT [XRPUSDT] DOWNTREND_5M (EMA9<21 | RSI 21.9 [TAKE_PROFIT] ➔ P&L $+0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-XRPUSDT_13:51:24",
-    "timestamp": "15/11/2026 13:51:24",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "XRPUSDT",
-    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] BREAKDOWN_5M (EMA9<21 | RSI 35.5 @ $0.9486 (MC 73%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-AVAXUSDT_13:33:04",
-    "timestamp": "15/11/2026 13:33:04",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 54. @ $7.189 (MC 66%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-BTCUSDT_13:31:40",
-    "timestamp": "15/11/2026 13:31:40",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 52.6 @ $64705.54 (MC 61%)"
-  },
-  {
-    "id": "map_15/11/2026 04:19_GitLab API v4 Sincronizada (69 frentes)",
-    "timestamp": "15/11/2026 04:19",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (69 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (69 frentes)) ➔ Registrado no painel"
   }
 ]
