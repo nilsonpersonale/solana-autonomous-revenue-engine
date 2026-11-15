@@ -1,5 +1,65 @@
 [
   {
+    "id": "rsim_o_BINANCE-LINKUSDT_06:02:19",
+    "timestamp": "15/11/2026 06:02:19",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.2x @ $9.155 (MC 65%)"
+  },
+  {
+    "id": "rsim_c_BINANCE-AVAXUSDT_06:01:37_STOP_LOSS",
+    "timestamp": "15/11/2026 06:01:37",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 39. [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_c_BINANCE-BNBUSDT_06:01:37_STOP_LOSS",
+    "timestamp": "15/11/2026 06:01:37",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BNBUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 50.4 [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_c_BINANCE-XRPUSDT_06:01:37_STOP_LOSS",
+    "timestamp": "15/11/2026 06:01:37",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-XRPUSDT",
+    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] DOWNTREND_5M (EMA9<21 | RSI 49.5 [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_o_BINANCE-ETHUSDT_06:01:37",
+    "timestamp": "15/11/2026 06:01:37",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "ETHUSDT",
+    "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.7x) @ $1816.5 (MC 74%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-SOLUSDT_06:01:37",
+    "timestamp": "15/11/2026 06:01:37",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "SOLUSDT",
+    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.5x) @ $71.44 (MC 72%)"
+  },
+  {
     "id": "rsim_c_BINANCE-LINKUSDT_06:00:52_STOP_LOSS",
     "timestamp": "15/11/2026 06:00:52",
     "category": "DELIVERY_OUT",
@@ -2938,65 +2998,5 @@
     "platform": "GitHub",
     "ref": "paraloom-labs/paraloom-core#1606",
     "summary": "Serviço entregue (paraloom-labs/paraloom-core#1606) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1604_8",
-    "timestamp": "14/11 03:58",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1604",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1604) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4464_9",
-    "timestamp": "14/11 02:48",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4464",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4464) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4462_10",
-    "timestamp": "14/11 02:46",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4462",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4462) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4460_11",
-    "timestamp": "14/11 02:29",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4460",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4460) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4458_12",
-    "timestamp": "14/11 02:14",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4458",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4458) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4457_13",
-    "timestamp": "14/11 02:13",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4457",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4457) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
