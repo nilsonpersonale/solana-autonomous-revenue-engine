@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_o_BINANCE-BNBUSDT_18:39:53",
+    "timestamp": "15/11/2026 18:39:53",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BNBUSDT",
+    "summary": "[Paper Trading] BUY LONG [BNBUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $593.06 (MC 55%)"
+  },
+  {
     "id": "rsim_c_BINANCE-BNBUSDT_18:38:28_TAKE_PROFIT",
     "timestamp": "15/11/2026 18:38:28",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BTCUSDT",
     "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 32.2 @ $65164.91 (MC 47%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_11:04:13_TAKE_PROFIT",
-    "timestamp": "15/11/2026 11:04:13",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 32.8 [TAKE_PROFIT] ➔ P&L $+0.01"
   }
 ]
