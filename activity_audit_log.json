@@ -1,5 +1,15 @@
 [
   {
+    "id": "map_15/11/2026 07:50_Codeberg Forgejo Sincronizado (125 frentes...",
+    "timestamp": "15/11/2026 07:50",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (125 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (125 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "rsim_o_BINANCE-ETHUSDT_07:09:12",
     "timestamp": "15/11/2026 07:09:12",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-AVAXUSDT",
     "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 23. [TAKE_PROFIT] ➔ P&L $+0.03"
-  },
-  {
-    "id": "hist_out_abby_215",
-    "timestamp": "07/11/2026 11:20",
-    "category": "EMAIL_OUT",
-    "badge": "📤 E-MAIL / RESPOSTA SAÍDA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "tryabby/abby#215",
-    "summary": "E-mail de entrada #215 respondido ➔ Correção @tryabby/vue (commit 8069ac8) enviada"
   }
 ]
