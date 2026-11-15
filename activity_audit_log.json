@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_o_BINANCE-LINKUSDT_06:04:34",
+    "timestamp": "15/11/2026 06:04:34",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 3.7x @ $9.22 (MC 66%)"
+  },
+  {
     "id": "rsim_c_BINANCE-LINKUSDT_06:03:49_TAKE_PROFIT",
     "timestamp": "15/11/2026 06:03:49",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4481",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4481) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4478_2",
-    "timestamp": "14/11 15:44",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4478",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4478) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
