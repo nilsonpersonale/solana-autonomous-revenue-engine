@@ -1,7 +1,7 @@
 {
   "total_servicos_mapeados": 962,
   "total_oportunidades_web_ativas": 571,
-  "servicos_avancados_em_disputa": 261,
+  "servicos_avancados_em_disputa": 262,
   "servicos_aprovados_aguardando_pagamento": 1,
   "servicos_descartados_sem_retorno": 98,
   "fechados_com_recebimento": 0,
@@ -15,7 +15,7 @@
   "probabilidade_global_atingimento": "NÃO CALCULÁVEL (sem metodologia verificável)",
   "saldo_liquidado_em_carteira_usd": "$0.00",
   "credito_liquidado_usd": "$0.00",
-  "taxa_conversao_pipeline": "0% (1 aprovado de 262)",
+  "taxa_conversao_pipeline": "0% (1 aprovado de 263)",
   "tempo_medio_resposta_mantenedores": "4h - 18h",
   "datas_aprovacao_previstas": [
     {
@@ -304,7 +304,7 @@
       "is_today": true,
       "is_projection": false,
       "mapeados": 962,
-      "entregues": 265,
+      "entregues": 266,
       "novos_servicos_dia": 78,
       "valor_novos_dia_usd": 50520.0,
       "qtd_aprovacoes_previstas": 0,
@@ -320,7 +320,7 @@
       "is_today": false,
       "is_projection": true,
       "mapeados": 1222,
-      "entregues": 350,
+      "entregues": 351,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
       "qtd_aprovacoes_previstas": 3,
@@ -336,7 +336,7 @@
       "is_today": false,
       "is_projection": true,
       "mapeados": 1352,
-      "entregues": 405,
+      "entregues": 406,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
       "qtd_aprovacoes_previstas": 2,
@@ -352,7 +352,7 @@
       "is_today": false,
       "is_projection": true,
       "mapeados": 1482,
-      "entregues": 460,
+      "entregues": 461,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
       "qtd_aprovacoes_previstas": 2,
@@ -368,7 +368,7 @@
       "is_today": false,
       "is_projection": true,
       "mapeados": 1632,
-      "entregues": 525,
+      "entregues": 526,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
       "qtd_aprovacoes_previstas": 3,
@@ -384,7 +384,7 @@
       "is_today": false,
       "is_projection": true,
       "mapeados": 1802,
-      "entregues": 605,
+      "entregues": 606,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
       "qtd_aprovacoes_previstas": 4,
@@ -395,5 +395,5 @@
       "status": "Fechamento Mensal Nov/2026"
     }
   ],
-  "updated_at": "15/11/2026 16:51:31"
+  "updated_at": "15/11/2026 16:52:53"
 }
