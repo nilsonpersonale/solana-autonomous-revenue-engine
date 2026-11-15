@@ -1,5 +1,45 @@
 [
   {
+    "id": "rsim_c_BINANCE-LINKUSDT_11:01:08_STOP_LOSS",
+    "timestamp": "15/11/2026 11:01:08",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.6x [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "rsim_c_BINANCE-SOLUSDT_11:01:08_STOP_LOSS",
+    "timestamp": "15/11/2026 11:01:08",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-SOLUSDT",
+    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.3x) [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_o_BINANCE-LINKUSDT_11:01:08",
+    "timestamp": "15/11/2026 11:01:08",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS @ $9.297 (MC 60%)"
+  },
+  {
+    "id": "map_15/11/2026 00:17_Codeberg Forgejo Sincronizado (121 frentes...",
+    "timestamp": "15/11/2026 00:17",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (121 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (121 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "rsim_c_BINANCE-XRPUSDT_11:00:11_STOP_LOSS",
     "timestamp": "15/11/2026 11:00:11",
     "category": "DELIVERY_OUT",
@@ -2958,45 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "ETHUSDT",
     "summary": "[Paper Trading] BUY LONG [ETHUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $1820.59 (MC 72%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-AVAXUSDT_00:38:30",
-    "timestamp": "15/11/2026 00:38:30",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "AVAXUSDT",
-    "summary": "[Paper Trading] BUY LONG [AVAXUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.6x @ $7.168 (MC 49%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-DOGEUSDT_00:31:54_STOP_LOSS",
-    "timestamp": "15/11/2026 00:31:54",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-DOGEUSDT",
-    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x [STOP_LOSS] ➔ P&L $-0.03"
-  },
-  {
-    "id": "rsim_c_BINANCE-DOGEUSDT_00:23:44_TAKE_PROFIT",
-    "timestamp": "15/11/2026 00:23:44",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-DOGEUSDT",
-    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.6x [TAKE_PROFIT] ➔ P&L $+0.05"
-  },
-  {
-    "id": "rsim_o_BINANCE-DOGEUSDT_00:23:44",
-    "timestamp": "15/11/2026 00:23:44",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "DOGEUSDT",
-    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x @ $0.05915 (MC 65%)"
   }
 ]
