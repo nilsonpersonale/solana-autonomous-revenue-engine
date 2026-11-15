@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_o_BINANCE-BNBUSDT_16:28:25",
+    "timestamp": "15/11/2026 16:28:25",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BNBUSDT",
+    "summary": "[Paper Trading] BUY LONG [BNBUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $591.38 (MC 46%)"
+  },
+  {
     "id": "rsim_c_BINANCE-BNBUSDT_16:27:41_STOP_LOSS",
     "timestamp": "15/11/2026 16:27:41",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "DOGEUSDT",
     "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.6x @ $0.05909 (MC 74%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-LINKUSDT_06:02:19",
-    "timestamp": "15/11/2026 06:02:19",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.2x @ $9.155 (MC 65%)"
   }
 ]
