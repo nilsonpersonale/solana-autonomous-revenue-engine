@@ -1,5 +1,25 @@
 [
   {
+    "id": "rsim_c_5EQIy5OdRE_01:22:16_TIME_EXIT",
+    "timestamp": "15/11/2026 01:22:16",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "5EQIy5OdRE",
+    "summary": "[Paper Trading] BUY NO Will Reuters or AP publish a photo of Trum [TIME_EXIT] ➔ P&L $+0.41"
+  },
+  {
+    "id": "rsim_o_BINANCE-DOGEUSDT_01:22:16",
+    "timestamp": "15/11/2026 01:22:16",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] TREND_PULLBACK_5M (EMA9>21 | RS @ $0.05889 (MC 75%)"
+  },
+  {
     "id": "rsim_c_BINANCE-XRPUSDT_01:15:09_TAKE_PROFIT",
     "timestamp": "15/11/2026 01:15:09",
     "category": "DELIVERY_OUT",
@@ -2978,25 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4408",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4408) ➔ Proposta e código registrados (Pool Wildcard compartilhado ( ciclo))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4407_29",
-    "timestamp": "12/11 11:54",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4407",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4407) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4405_30",
-    "timestamp": "12/11 11:41",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4405",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4405) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
   }
 ]
