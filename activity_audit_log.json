@@ -1,13 +1,73 @@
 [
   {
-    "id": "cloud_1794784862",
-    "timestamp": "15/11/2026 20:21:02",
+    "id": "rsim_o_BINANCE-DOGEUSDT_20:23:39",
+    "timestamp": "15/11/2026 20:23:39",
     "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
     "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+    "platform": "Binance 5m (Simulação)",
+    "ref": "DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] TREND_PULLBACK_5M (EMA9>21 | RS @ $0.05941 (MC 57%)"
+  },
+  {
+    "id": "map_15/11/2026 13:55_GitLab API v4 Sincronizada (75 frentes)",
+    "timestamp": "15/11/2026 13:55",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (75 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (75 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "rsim_c_BINANCE-LINKUSDT_20:22:58_STOP_LOSS",
+    "timestamp": "15/11/2026 20:22:58",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 38. [STOP_LOSS] ➔ P&L $-0.01"
+  },
+  {
+    "id": "rsim_c_BINANCE-AVAXUSDT_20:22:58_STOP_LOSS",
+    "timestamp": "15/11/2026 20:22:58",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 34. [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_c_BINANCE-DOGEUSDT_20:22:58_TAKE_PROFIT",
+    "timestamp": "15/11/2026 20:22:58",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_o_BINANCE-BNBUSDT_20:22:58",
+    "timestamp": "15/11/2026 20:22:58",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BNBUSDT",
+    "summary": "[Paper Trading] BUY LONG [BNBUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $594.59 (MC 55%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-AVAXUSDT_20:22:58",
+    "timestamp": "15/11/2026 20:22:58",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 42. @ $7.25 (MC 44%)"
   },
   {
     "id": "map_15/11/2026 04:19_GitLab API v4 Sincronizada (69 frentes)",
@@ -2938,65 +2998,5 @@
     "platform": "Codeberg",
     "ref": "Codeberg Forgejo Sincronizado (127 frentes...",
     "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (127 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_14:24:21_STOP_LOSS",
-    "timestamp": "15/11/2026 14:24:21",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] DOWNTREND_5M (EMA9<21 | RSI 45. [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-SOLUSDT_14:13:48",
-    "timestamp": "15/11/2026 14:13:48",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "SOLUSDT",
-    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] BREAKDOWN_5M (EMA9<21 | RSI 51.8 @ $71.17 (MC 71%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-DOGEUSDT_14:12:23_TIME_EXIT",
-    "timestamp": "15/11/2026 14:12:23",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-DOGEUSDT",
-    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] DOWNTREND_5M (EMA9<21 | RSI 25. [TIME_EXIT] ➔ P&L $-0.01"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_14:08:08_TIME_EXIT",
-    "timestamp": "15/11/2026 14:08:08",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 28.2 [TIME_EXIT] ➔ P&L $-0.01"
-  },
-  {
-    "id": "rsim_o_BINANCE-LINKUSDT_14:08:08",
-    "timestamp": "15/11/2026 14:08:08",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "LINKUSDT",
-    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] DOWNTREND_5M (EMA9<21 | RSI 45. @ $9.185 (MC 62%)"
-  },
-  {
-    "id": "map_15/11/2026 13:55_GitLab API v4 Sincronizada (75 frentes)",
-    "timestamp": "15/11/2026 13:55",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (75 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (75 frentes)) ➔ Registrado no painel"
   }
 ]
