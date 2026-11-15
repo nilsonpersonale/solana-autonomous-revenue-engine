@@ -1,5 +1,25 @@
 [
   {
+    "id": "POLYMARKET-GROK-5EQIy5OdRE-2026-11-15 05",
+    "timestamp": "2026-11-15 05:00:09",
+    "type": "SERVICO_MAPEADO",
+    "portal": "Polymarket",
+    "repo": "Polymarket/CRYPTO",
+    "summary": "🎯 [Grok/Argona Survival Bot] Assimetria detectada: 'Will Reuters or AP publish a photo of Trump, Xi and Put...' | BUY NO @ q=33% vs Fair p=43% (Edge +9.94% | Kelly 5.21%)",
+    "status_action": "Auditado pelos 6 Agentes (HOLT->BRAM->ILSA->KETT->RIGO->TESS) • Estratégia: MULTI-MARKET KELLY + CLOB SPREAD CAPTURE",
+    "url": "https://manifold.markets/JaimeM/will-reuters-or-ap-publish-a-photo"
+  },
+  {
+    "id": "out_15/11/2026 04:59_limitlessprojects/Go-Hybrid#4483",
+    "timestamp": "15/11/2026 04:59",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4483",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4483) ➔ Código e proposta enviados"
+  },
+  {
     "id": "rsim_c_BINANCE-ETHUSDT_04:56:56_STOP_LOSS",
     "timestamp": "15/11/2026 04:56:56",
     "category": "DELIVERY_OUT",
@@ -2480,126 +2500,6 @@
     "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 23. [TAKE_PROFIT] ➔ P&L $+0.03"
   },
   {
-    "id": "rsim_o_BINANCE-AVAXUSDT_22:33:39",
-    "timestamp": "14/11/2026 22:33:39",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 19. @ $6.849 (MC 69%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_22:14:14",
-    "timestamp": "14/11/2026 22:14:14",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 33.9 @ $573.93 (MC 48%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-ETHUSDT_22:13:29_STOP_LOSS",
-    "timestamp": "14/11/2026 22:13:29",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-ETHUSDT",
-    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 13.8 [STOP_LOSS] ➔ P&L $-0.03"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_22:04:03_STOP_LOSS",
-    "timestamp": "14/11/2026 22:04:03",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [STOP_LOSS] ➔ P&L $-0.03"
-  },
-  {
-    "id": "rsim_o_BINANCE-ETHUSDT_22:04:03",
-    "timestamp": "14/11/2026 22:04:03",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "ETHUSDT",
-    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 13.8 @ $1722.7 (MC 52%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-XRPUSDT_22:04:03",
-    "timestamp": "14/11/2026 22:04:03",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "XRPUSDT",
-    "summary": "[Paper Trading] BUY LONG [XRPUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $0.9146 (MC 49%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-AVAXUSDT_22:03:16_TAKE_PROFIT",
-    "timestamp": "14/11/2026 22:03:16",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 53. [TAKE_PROFIT] ➔ P&L $+0.03"
-  },
-  {
-    "id": "rsim_c_BINANCE-ETHUSDT_22:03:16_TAKE_PROFIT",
-    "timestamp": "14/11/2026 22:03:16",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-ETHUSDT",
-    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] DOWNTREND_5M (EMA9<21 | RSI 51.5 [TAKE_PROFIT] ➔ P&L $+0.04"
-  },
-  {
-    "id": "rsim_c_BINANCE-BTCUSDT_22:03:16_TAKE_PROFIT",
-    "timestamp": "14/11/2026 22:03:16",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 47.5 [TAKE_PROFIT] ➔ P&L $+0.03"
-  },
-  {
-    "id": "rsim_o_BINANCE-BTCUSDT_22:03:16",
-    "timestamp": "14/11/2026 22:03:16",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 21.1 @ $62963.32 (MC 59%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-AVAXUSDT_22:03:16",
-    "timestamp": "14/11/2026 22:03:16",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 23. @ $6.937 (MC 56%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-XRPUSDT_22:01:49_STOP_LOSS",
-    "timestamp": "14/11/2026 22:01:49",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-XRPUSDT",
-    "summary": "[Paper Trading] BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.6x) [STOP_LOSS] ➔ P&L $-0.04"
-  },
-  {
     "id": "hist_out_abby_215",
     "timestamp": "07/11/2026 11:20",
     "category": "EMAIL_OUT",
@@ -2700,7 +2600,17 @@
     "summary": "Entrega realizada (Superteam Solana) ➔ 3 repositórios públicos construídos e publicados"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4481_0",
+    "id": "tl_limitlessprojects/Go-Hybrid_4483_0",
+    "timestamp": "15/11 04:59",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4483",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4483) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4481_1",
     "timestamp": "14/11 19:02",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2710,7 +2620,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4481) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4478_1",
+    "id": "tl_limitlessprojects/Go-Hybrid_4478_2",
     "timestamp": "14/11 15:44",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2720,7 +2630,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4478) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4475_2",
+    "id": "tl_limitlessprojects/Go-Hybrid_4475_3",
     "timestamp": "14/11 15:09",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2730,7 +2640,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4475) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4473_3",
+    "id": "tl_limitlessprojects/Go-Hybrid_4473_4",
     "timestamp": "14/11 15:08",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2740,7 +2650,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4473) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4470_4",
+    "id": "tl_limitlessprojects/Go-Hybrid_4470_5",
     "timestamp": "14/11 13:58",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2750,7 +2660,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4470) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4471_5",
+    "id": "tl_limitlessprojects/Go-Hybrid_4471_6",
     "timestamp": "14/11 13:58",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2760,7 +2670,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4471) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_paraloom-labs/paraloom-core_1606_6",
+    "id": "tl_paraloom-labs/paraloom-core_1606_7",
     "timestamp": "14/11 10:05",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2770,7 +2680,7 @@
     "summary": "Serviço entregue (paraloom-labs/paraloom-core#1606) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_paraloom-labs/paraloom-core_1604_7",
+    "id": "tl_paraloom-labs/paraloom-core_1604_8",
     "timestamp": "14/11 03:58",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2780,7 +2690,7 @@
     "summary": "Serviço entregue (paraloom-labs/paraloom-core#1604) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4464_8",
+    "id": "tl_limitlessprojects/Go-Hybrid_4464_9",
     "timestamp": "14/11 02:48",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2790,7 +2700,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4464) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4462_9",
+    "id": "tl_limitlessprojects/Go-Hybrid_4462_10",
     "timestamp": "14/11 02:46",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2800,7 +2710,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4462) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4460_10",
+    "id": "tl_limitlessprojects/Go-Hybrid_4460_11",
     "timestamp": "14/11 02:29",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2810,7 +2720,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4460) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4458_11",
+    "id": "tl_limitlessprojects/Go-Hybrid_4458_12",
     "timestamp": "14/11 02:14",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2820,7 +2730,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4458) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4457_12",
+    "id": "tl_limitlessprojects/Go-Hybrid_4457_13",
     "timestamp": "14/11 02:13",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2830,7 +2740,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4457) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4454_13",
+    "id": "tl_limitlessprojects/Go-Hybrid_4454_14",
     "timestamp": "14/11 01:56",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2840,7 +2750,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4454) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4446_14",
+    "id": "tl_limitlessprojects/Go-Hybrid_4446_15",
     "timestamp": "13/11 20:12",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2850,7 +2760,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4446) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4444_15",
+    "id": "tl_limitlessprojects/Go-Hybrid_4444_16",
     "timestamp": "13/11 19:07",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2860,7 +2770,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4444) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4442_16",
+    "id": "tl_limitlessprojects/Go-Hybrid_4442_17",
     "timestamp": "13/11 17:50",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2870,7 +2780,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4442) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4435_17",
+    "id": "tl_limitlessprojects/Go-Hybrid_4435_18",
     "timestamp": "13/11 07:43",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2880,7 +2790,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4435) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4437_18",
+    "id": "tl_limitlessprojects/Go-Hybrid_4437_19",
     "timestamp": "13/11 07:42",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2890,7 +2800,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4437) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4439_19",
+    "id": "tl_limitlessprojects/Go-Hybrid_4439_20",
     "timestamp": "13/11 07:42",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2900,7 +2810,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4439) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4433_20",
+    "id": "tl_limitlessprojects/Go-Hybrid_4433_21",
     "timestamp": "13/11 07:41",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2910,7 +2820,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4433) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4423_21",
+    "id": "tl_limitlessprojects/Go-Hybrid_4423_22",
     "timestamp": "13/11 02:29",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2920,7 +2830,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4423) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4418_22",
+    "id": "tl_limitlessprojects/Go-Hybrid_4418_23",
     "timestamp": "12/11 23:09",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2930,7 +2840,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4418) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
   },
   {
-    "id": "tl_paraloom-labs/paraloom-core_1599_23",
+    "id": "tl_paraloom-labs/paraloom-core_1599_24",
     "timestamp": "12/11 22:54",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2940,7 +2850,7 @@
     "summary": "Serviço entregue (paraloom-labs/paraloom-core#1599) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4416_24",
+    "id": "tl_limitlessprojects/Go-Hybrid_4416_25",
     "timestamp": "12/11 15:50",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2950,7 +2860,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4416) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4414_25",
+    "id": "tl_limitlessprojects/Go-Hybrid_4414_26",
     "timestamp": "12/11 13:59",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2960,7 +2870,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4414) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4412_26",
+    "id": "tl_limitlessprojects/Go-Hybrid_4412_27",
     "timestamp": "12/11 12:53",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2970,7 +2880,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4412) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4410_27",
+    "id": "tl_limitlessprojects/Go-Hybrid_4410_28",
     "timestamp": "12/11 12:53",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2980,7 +2890,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4410) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4408_28",
+    "id": "tl_limitlessprojects/Go-Hybrid_4408_29",
     "timestamp": "12/11 12:26",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2990,7 +2900,7 @@
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4408) ➔ Proposta e código registrados (Pool Wildcard compartilhado ( ciclo))"
   },
   {
-    "id": "tl_limitlessprojects/Go-Hybrid_4407_29",
+    "id": "tl_limitlessprojects/Go-Hybrid_4407_30",
     "timestamp": "12/11 11:54",
     "category": "DELIVERY_OUT",
     "badge": "⚡ ENTREGA / SUBMISSÃO",
@@ -2998,5 +2908,95 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4407",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4407) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4405_31",
+    "timestamp": "12/11 11:41",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4405",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4405) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4403_32",
+    "timestamp": "12/11 11:35",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4403",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4403) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4401_33",
+    "timestamp": "12/11 11:34",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4401",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4401) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4399_34",
+    "timestamp": "12/11 07:55",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4399",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4399) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4391_35",
+    "timestamp": "12/11 05:00",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4391",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4391) ➔ Proposta e código registrados (Pool Wildcard compartilhado ( ciclo))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4390_36",
+    "timestamp": "12/11 04:27",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4390",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4390) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
+  },
+  {
+    "id": "tl_paraloom-labs/paraloom-core_1581_37",
+    "timestamp": "12/11 01:59",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1581",
+    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1581) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
+  },
+  {
+    "id": "tl_paraloom-labs/paraloom-core_1580_38",
+    "timestamp": "12/11 01:25",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1580",
+    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1580) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
+  },
+  {
+    "id": "tl_paraloom-labs/paraloom-core_1579_39",
+    "timestamp": "12/11 00:38",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1579",
+    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1579) ➔ Proposta e código registrados ($0.00 (Autoria de terceiro))"
   }
 ]
