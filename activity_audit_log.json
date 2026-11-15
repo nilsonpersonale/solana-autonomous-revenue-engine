@@ -1,5 +1,35 @@
 [
   {
+    "id": "map_15/11/2026 11:23_GitLab API v4 Sincronizada (74 frentes)",
+    "timestamp": "15/11/2026 11:23",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (74 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (74 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_13/11/2026 22:01_limitlessprojects/Go-Hybrid",
+    "timestamp": "13/11/2026 22:01",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_13/11/2026 21:58_limitlessprojects/Go-Hybrid",
+    "timestamp": "13/11/2026 21:58",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "rsim_c_BINANCE-ETHUSDT_19:20:30_STOP_LOSS",
     "timestamp": "15/11/2026 19:20:30",
     "category": "DELIVERY_OUT",
@@ -2968,35 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BTCUSDT",
     "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 28.3 @ $65003.05 (MC 60%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_11:26:57_TAKE_PROFIT",
-    "timestamp": "15/11/2026 11:26:57",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 40.2 [TAKE_PROFIT] ➔ P&L $+0.01"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_11:26:57",
-    "timestamp": "15/11/2026 11:26:57",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 30.6 @ $593.65 (MC 67%)"
-  },
-  {
-    "id": "map_15/11/2026 11:23_GitLab API v4 Sincronizada (74 frentes)",
-    "timestamp": "15/11/2026 11:23",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (74 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (74 frentes)) ➔ Registrado no painel"
   }
 ]
