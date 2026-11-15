@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794773981",
+    "timestamp": "15/11/2026 17:19:41",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "rsim_c_BINANCE-LINKUSDT_17:19:24_STOP_LOSS",
     "timestamp": "15/11/2026 17:19:24",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitLab",
     "ref": "GitLab API v4 Sincronizada (68 frentes)",
     "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (68 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_15/11/2026 08:51_GitLab API v4 Sincronizada (72 frentes)",
-    "timestamp": "15/11/2026 08:51",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (72 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (72 frentes)) ➔ Registrado no painel"
   }
 ]
