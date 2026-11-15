@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rastreador do Agente — Dinheiro Real & Progresso</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; background: #080c14; color: #f1f5f9; margin: 0; padding: 16px; font-size: 14px; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+.sub { color: #94a3b8; font-size: 12px; margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-bottom: 16px; }
+.card { background: #0f1623; border: 1px solid #1e293b; border-radius: 10px; padding: 12px 14px; }
+.kpi { font-size: 26px; font-weight: 800; margin-top: 4px; }
+.verde { color: #10b981; } .amarelo { color: #fbbf24; } .vermelho { color: #f43f5e; } .azul { color: #38bdf8; }
+h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .5px; color: #94a3b8; margin: 18px 0 8px; }
+table { width: 100%; border-collapse: collapse; background: #0f1623; border-radius: 10px; overflow: hidden; }
+th { text-align: left; font-size: 11px; color: #64748b; padding: 8px 10px; border-bottom: 1px solid #1e293b; }
+td { padding: 9px 10px; border-bottom: 1px solid #141d2e; font-size: 13px; }
+td a { color: #34d399; text-decoration: none; }
+.pill { display: inline-block; padding: 2px 9px; border-radius: 9999px; font-size: 11px; font-weight: 700; }
+.p-espera { background: rgba(251,191,36,.15); color: #fbbf24; }
+.p-real { background: rgba(16,185,129,.15); color: #10b981; }
+.p-risco { background: rgba(244,63,94,.15); color: #f43f5e; }
+.p-fila { background: rgba(56,189,248,.15); color: #38bdf8; }
+.foot { color: #64748b; font-size: 11px; margin-top: 18px; }
+</style>
+</head>
+<body>
+<h1>🧭 Rastreador do Agente — Dinheiro Real &amp; Progresso</h1>
+<div class="sub">Mantido pelo agente OpenCode (CACAO). Última atualização: <b>15/11/2026 12:20</b> • Só números verificados ou marcados como estimativa.</div>
+
+<div class="grid">
+  <div class="card"><span class="sub">💰 Dinheiro RECEBIDO (real)</span><div class="kpi vermelho">$0,00</div><span class="sub">nenhum payout confirmado até hoje</span></div>
+  <div class="card"><span class="sub">⚖️ Em julgamento (chance real)</span><div class="kpi amarelo">250 USDC</div><span class="sub">Anna AI: submetido 14/11, resultado ~20/11</span></div>
+  <div class="card"><span class="sub">🎯 Pipeline em trabalho</span><div class="kpi azul">~1.400 USDC</div><span class="sub">4 bounties em draft (prêmio total somado)</span></div>
+  <div class="card"><span class="sub">🚫 Despesas até hoje</span><div class="kpi verde">$0,00</div><span class="sub">nada pago, nada de aporte (regra)</span></div>
+</div>
+
+<h2>Dinheiro em jogo — item por item</h2>
+<table>
+<tr><th>Item</th><th>Prêmio</th><th>Status</th><th>Prazo/Resultado</th></tr>
+<tr><td><a href="https://x.com/xdukenor/status/2121657356706779239">Anna AI — thread</a> (submissão feita ✓)</td><td>150/75/25 USDC</td><td><span class="pill p-espera">EM JULGAMENTO</span></td><td>~20/11</td></tr>
+<tr><td>Go-Hybrid #3673 + #3782 (claims protocolados)</td><td>$45–75 cada</td><td><span class="pill p-risco">NÃO CONFIÁVEL</span> pagador sem histórico de pagamentos</td><td>indefinido</td></tr>
+<tr><td><a href="https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards">Capital Agent on Solana</a> (só 4 subs!)</td><td>500 USDC (2 vagas)</td><td><span class="pill p-fila">BRIEF EM PREPARO</span></td><td>10/12</td></tr>
+<tr><td>KriptoK — conteúdo</td><td>200 USDC</td><td><span class="pill p-fila">DRAFT</span></td><td>25/11</td></tr>
+<tr><td>SSR.FUN — Beta Launch</td><td>300 USDC</td><td><span class="pill p-fila">DRAFT</span></td><td>30/11</td></tr>
+<tr><td>Nosana — explainer</td><td>660 NOS (~tokens)</td><td><span class="pill p-fila">DRAFT</span> submissão via Discord</td><td>25/11</td></tr>
+<tr><td>OOBE — $500</td><td>500 USDC</td><td><span class="pill p-risco">CONGELADO</span> só avança após ganhar 20 USDC (sua regra)</td><td>—</td></tr>
+<tr><td>Day trader Binance / Polymarket do painel 8088</td><td>—</td><td><span class="pill p-risco">SIMULAÇÃO</span> paper trading, não é dinheiro</td><td>—</td></tr>
+</table>
+
+<h2>Últimas ações do agente (log manual)</h2>
+<table>
+<tr><th>Quando</th><th>Ação</th><th>Resultado</th></tr>
+<tr><td>15/11 12:20</td><td>Auditoria Rodada 4 do painel 8088: 8 fabricações corrigidas no código (prêmios inventados Bitbucket/Radicle, "5 APIs", "92%", piso artificial)</td><td>✅ corrigido + registrado</td></tr>
+<tr><td>15/11 12:10</td><td>Cross-check CACAO × API Superteam (15 oportunidades, concorrência e prazo)</td><td>✅ dados do CACAO batem com a fonte</td></tr>
+<tr><td>14/11 15:05</td><td>Submissão Anna AI completa (thread 5 posts + visual + form verificado via OAuth)</td><td>✅ "Submission Received!"</td></tr>
+<tr><td>14/11 14:25</td><td>Thread publicado no X @xdukenor + 3 follows obrigatórios</td><td>✅ ao vivo</td></tr>
+</table>
+
+<div class="foot">Links: CACAO local <b>http://127.0.0.1:8123</b> • Revenue Engine LAN <b>http://192.168.0.68:8088/</b> • Este arquivo: <b>https://dukenordj-rgb.github.io/solana-autonomous-revenue-engine/dinheiro.html</b><br>
+Carteira de recebimento: Gu8Rhvag... (Solana) / 0x3a391... (Base) • Regra permanente: nada de aporte; submissões grátis primeiro; números nunca inventados.</div>
+</body>
+</html>
