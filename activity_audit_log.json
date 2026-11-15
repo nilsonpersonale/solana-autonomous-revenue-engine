@@ -1,5 +1,25 @@
 [
   {
+    "id": "rsim_c_BINANCE-SOLUSDT_09:31:34_TAKE_PROFIT",
+    "timestamp": "15/11/2026 09:31:34",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-SOLUSDT",
+    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.9x) [TAKE_PROFIT] ➔ P&L $+0.00"
+  },
+  {
+    "id": "rsim_o_BINANCE-SOLUSDT_09:31:34",
+    "timestamp": "15/11/2026 09:31:34",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "SOLUSDT",
+    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.3x) @ $72.76 (MC 67%)"
+  },
+  {
     "id": "rsim_o_BINANCE-BNBUSDT_09:23:29",
     "timestamp": "15/11/2026 09:23:29",
     "category": "SERVICE_MAPPED",
@@ -2978,25 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "DOGEUSDT",
     "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.6x @ $0.05794 (MC 60%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_23:12:46",
-    "timestamp": "14/11/2026 23:12:46",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.7x) @ $583.75 (MC 53%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-AVAXUSDT_23:12:04_STOP_LOSS",
-    "timestamp": "14/11/2026 23:12:04",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 44. [STOP_LOSS] ➔ P&L $-0.04"
   }
 ]
