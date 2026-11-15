@@ -1,13 +1,13 @@
 [
   {
-    "id": "cloud_1794713390",
-    "timestamp": "15/11/2026 00:29:50",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+    "id": "rsim_c_BINANCE-DOGEUSDT_00:31:54_STOP_LOSS",
+    "timestamp": "15/11/2026 00:31:54",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x [STOP_LOSS] ➔ P&L $-0.03"
   },
   {
     "id": "rsim_c_BINANCE-DOGEUSDT_00:23:44_TAKE_PROFIT",
