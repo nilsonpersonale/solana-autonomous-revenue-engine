@@ -1,13 +1,53 @@
 [
   {
-    "id": "cloud_1794769667",
-    "timestamp": "15/11/2026 16:07:47",
+    "id": "rsim_c_BINANCE-BTCUSDT_16:10:11_TAKE_PROFIT",
+    "timestamp": "15/11/2026 16:10:11",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BTCUSDT",
+    "summary": "[Paper Trading] BUY LONG [BTCUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x) [TAKE_PROFIT] ➔ P&L $+0.00"
+  },
+  {
+    "id": "rsim_c_BINANCE-AVAXUSDT_16:10:11_TAKE_PROFIT",
+    "timestamp": "15/11/2026 16:10:11",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-AVAXUSDT",
+    "summary": "[Paper Trading] BUY LONG [AVAXUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_c_BINANCE-ETHUSDT_16:10:11_TAKE_PROFIT",
+    "timestamp": "15/11/2026 16:10:11",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-ETHUSDT",
+    "summary": "[Paper Trading] BUY LONG [ETHUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_o_BINANCE-BNBUSDT_16:10:11",
+    "timestamp": "15/11/2026 16:10:11",
     "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
     "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BNBUSDT",
+    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 4.1x) @ $593.08 (MC 58%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-SOLUSDT_16:10:11",
+    "timestamp": "15/11/2026 16:10:11",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "SOLUSDT",
+    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.1x) @ $71.59 (MC 54%)"
   },
   {
     "id": "rsim_o_BINANCE-BTCUSDT_16:01:46",
@@ -2958,45 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-DOGEUSDT",
     "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] DOWNTREND_5M (EMA9<21 | RSI 52. [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-DOGEUSDT_05:32:47",
-    "timestamp": "15/11/2026 05:32:47",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "DOGEUSDT",
-    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] DOWNTREND_5M (EMA9<21 | RSI 52. @ $0.05801 (MC 48%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_05:32:02_STOP_LOSS",
-    "timestamp": "15/11/2026 05:32:02",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 44.2 [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-AVAXUSDT_05:32:02_STOP_LOSS",
-    "timestamp": "15/11/2026 05:32:02",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 33. [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-DOGEUSDT_05:32:02_STOP_LOSS",
-    "timestamp": "15/11/2026 05:32:02",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-DOGEUSDT",
-    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] DOWNTREND_5M (EMA9<21 | RSI 43. [STOP_LOSS] ➔ P&L $-0.03"
   }
 ]
