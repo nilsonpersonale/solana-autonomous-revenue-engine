@@ -1,5 +1,55 @@
 [
   {
+    "id": "rsim_c_BINANCE-LINKUSDT_06:03:49_TAKE_PROFIT",
+    "timestamp": "15/11/2026 06:03:49",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.2x [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_c_BINANCE-DOGEUSDT_06:03:49_TAKE_PROFIT",
+    "timestamp": "15/11/2026 06:03:49",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.6x [TAKE_PROFIT] ➔ P&L $+0.02"
+  },
+  {
+    "id": "rsim_c_BINANCE-BTCUSDT_06:03:49_TAKE_PROFIT",
+    "timestamp": "15/11/2026 06:03:49",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BTCUSDT",
+    "summary": "[Paper Trading] BUY LONG [BTCUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.8x) [TAKE_PROFIT] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_o_BINANCE-BTCUSDT_06:03:49",
+    "timestamp": "15/11/2026 06:03:49",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BTCUSDT",
+    "summary": "[Paper Trading] BUY LONG [BTCUSDT] BREAKOUT_5M (EMA9>21 | Vol 3.6x) @ $65755.21 (MC 82%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-DOGEUSDT_06:03:49",
+    "timestamp": "15/11/2026 06:03:49",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.6x @ $0.05909 (MC 74%)"
+  },
+  {
     "id": "rsim_o_BINANCE-LINKUSDT_06:02:19",
     "timestamp": "15/11/2026 06:02:19",
     "category": "SERVICE_MAPPED",
@@ -2948,55 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4478",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4478) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4475_3",
-    "timestamp": "14/11 15:09",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4475",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4475) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4473_4",
-    "timestamp": "14/11 15:08",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4473",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4473) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4470_5",
-    "timestamp": "14/11 13:58",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4470",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4470) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4471_6",
-    "timestamp": "14/11 13:58",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4471",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4471) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1606_7",
-    "timestamp": "14/11 10:05",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1606",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1606) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
