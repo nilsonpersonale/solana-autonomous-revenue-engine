@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_15/11/2026 10:18_limitlessprojects/Go-Hybrid",
+    "timestamp": "15/11/2026 10:18",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_14/11/2026 17:08_paraloom-labs/paraloom-core",
     "timestamp": "14/11/2026 17:08",
     "category": "EMAIL_IN",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "XRPUSDT",
     "summary": "[Paper Trading] BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.7x) @ $0.954 (MC 72%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_23:48:02_TAKE_PROFIT",
-    "timestamp": "14/11/2026 23:48:02",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.7x) [TAKE_PROFIT] ➔ P&L $+0.03"
   }
 ]
