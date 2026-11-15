@@ -1,5 +1,15 @@
 [
   {
+    "id": "map_14/11/2026 22:45_GitLab API v4 Sincronizada (68 frentes)",
+    "timestamp": "14/11/2026 22:45",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (68 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (68 frentes)) ➔ Registrado no painel"
+  },
+  {
     "id": "rsim_c_BINANCE-BNBUSDT_22:40:17_TAKE_PROFIT",
     "timestamp": "14/11/2026 22:40:17",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4442",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4442) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4435_17",
-    "timestamp": "13/11 07:43",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4435",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4435) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
