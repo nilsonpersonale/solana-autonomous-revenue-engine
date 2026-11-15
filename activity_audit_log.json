@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794773302",
+    "timestamp": "15/11/2026 17:08:22",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "rsim_o_BINANCE-DOGEUSDT_17:05:16",
     "timestamp": "15/11/2026 17:05:16",
     "category": "SERVICE_MAPPED",
