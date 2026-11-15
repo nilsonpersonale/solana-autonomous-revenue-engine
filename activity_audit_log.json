@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_o_BINANCE-SOLUSDT_14:13:48",
+    "timestamp": "15/11/2026 14:13:48",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "SOLUSDT",
+    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] BREAKDOWN_5M (EMA9<21 | RSI 51.8 @ $71.17 (MC 71%)"
+  },
+  {
     "id": "rsim_c_BINANCE-DOGEUSDT_14:12:23_TIME_EXIT",
     "timestamp": "15/11/2026 14:12:23",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-BNBUSDT",
     "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 31.9 [TAKE_PROFIT] ➔ P&L $+0.01"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_04:44:52",
-    "timestamp": "15/11/2026 04:44:52",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 24.5 @ $586.12 (MC 76%)"
   }
 ]
