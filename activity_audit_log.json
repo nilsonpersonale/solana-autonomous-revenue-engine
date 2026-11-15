@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_c_BINANCE-ETHUSDT_06:56:07_STOP_LOSS",
+    "timestamp": "15/11/2026 06:56:07",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-ETHUSDT",
+    "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.0x) [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
     "id": "map_15/11/2026 06:50_Codeberg Forgejo Sincronizado (123 frentes...",
     "timestamp": "15/11/2026 06:50",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitLab",
     "ref": "GitLab API v4 (8 bounties)",
     "summary": "Novos serviços mapeados no GitLab ➔ 8 issues de recompensa adicionadas à fila"
-  },
-  {
-    "id": "hist_map_codeberg_init",
-    "timestamp": "07/11/2026 19:06",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 NOVO SERVIÇO",
-    "badge_color": "#2185d0",
-    "platform": "Codeberg",
-    "ref": "Codeberg FOSS (4 projetos)",
-    "summary": "Novos serviços mapeados no Codeberg ➔ 4 projetos FOSS (No-Crypto) catalogados"
   }
 ]
