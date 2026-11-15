@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "15/11 11:17",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4492,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4492#issuecomment-6895881813",
+    "deliverables": "[wildcard] Checked allocation: a heap budget for the checked subset...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "PROPOSTA COMENTADA (#4492)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "15/11 11:07",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4491,
