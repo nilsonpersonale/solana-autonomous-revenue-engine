@@ -1,5 +1,155 @@
 [
   {
+    "id": "out_14/11/2026 10:05_paraloom-labs/paraloom-core#1606",
+    "timestamp": "14/11/2026 10:05",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1606",
+    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1606) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_11/11/2026 21:42_Codeberg Forgejo Sincronizado (85 frentes)",
+    "timestamp": "11/11/2026 21:42",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (85 frentes)",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (85 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_11/11/2026 20:42_GitLab API v4 Sincronizada (52 frentes)",
+    "timestamp": "11/11/2026 20:42",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (52 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (52 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_11/11/2026 17:41_Codeberg Forgejo Sincronizado (83 frentes)",
+    "timestamp": "11/11/2026 17:41",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (83 frentes)",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (83 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_11/11/2026 17:22_paraloom-labs/paraloom-core",
+    "timestamp": "11/11/2026 17:22",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#0284c7",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core",
+    "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado e Respondido"
+  },
+  {
+    "id": "rsim_c_BINANCE-XRPUSDT_20:01:37_TAKE_PROFIT",
+    "timestamp": "15/11/2026 20:01:37",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-XRPUSDT",
+    "summary": "[Paper Trading] BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.1x) [TAKE_PROFIT] ➔ P&L $+0.00"
+  },
+  {
+    "id": "rsim_c_BINANCE-DOGEUSDT_20:01:37_TAKE_PROFIT",
+    "timestamp": "15/11/2026 20:01:37",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.1x [TAKE_PROFIT] ➔ P&L $+0.00"
+  },
+  {
+    "id": "rsim_o_BINANCE-XRPUSDT_20:01:37",
+    "timestamp": "15/11/2026 20:01:37",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "XRPUSDT",
+    "summary": "[Paper Trading] BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 2.3x) @ $0.9755 (MC 86%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-DOGEUSDT_20:01:37",
+    "timestamp": "15/11/2026 20:01:37",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 4.5x @ $0.05966 (MC 71%)"
+  },
+  {
+    "id": "out_11/11/2026 17:11_[Bitbucket] atlassian/atlassian-event",
+    "timestamp": "11/11/2026 17:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Bitbucket",
+    "ref": "[Bitbucket] atlassian/atlassian-event",
+    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-event) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_11/11/2026 17:11_Bitbucket Cloud Sincronizado (10 frentes)",
+    "timestamp": "11/11/2026 17:11",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Bitbucket",
+    "ref": "Bitbucket Cloud Sincronizado (10 frentes)",
+    "summary": "Novo serviço mapeado (Bitbucket Cloud Sincronizado (10 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "out_11/11/2026 17:11_[Codeberg] maxkeyscore/10000",
+    "timestamp": "11/11/2026 17:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Codeberg",
+    "ref": "[Codeberg] maxkeyscore/10000",
+    "summary": "Resposta/Entrega de saída ([Codeberg] maxkeyscore/10000) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_11/11/2026 17:11_[Codeberg] MorsMortium/0x0Uploader",
+    "timestamp": "11/11/2026 17:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Codeberg",
+    "ref": "[Codeberg] MorsMortium/0x0Uploader",
+    "summary": "Resposta/Entrega de saída ([Codeberg] MorsMortium/0x0Uploader) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_11/11/2026 17:11_[GitLab] OpenMW/openmw",
+    "timestamp": "11/11/2026 17:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitLab",
+    "ref": "[GitLab] OpenMW/openmw",
+    "summary": "Resposta/Entrega de saída ([GitLab] OpenMW/openmw) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_11/11/2026 16:54_paraloom-labs/paraloom-core#1570",
+    "timestamp": "11/11/2026 16:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1570",
+    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1570) ➔ Código e proposta enviados"
+  },
+  {
     "id": "rsim_c_BINANCE-LINKUSDT_20:00:54_TAKE_PROFIT",
     "timestamp": "15/11/2026 20:00:54",
     "category": "DELIVERY_OUT",
@@ -2848,155 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-DOGEUSDT",
     "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] BREAKDOWN_5M (EMA9<21 | RSI 27. [TAKE_PROFIT] ➔ P&L $+0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_11:41:27_TAKE_PROFIT",
-    "timestamp": "15/11/2026 11:41:27",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 24.2 [TAKE_PROFIT] ➔ P&L $+0.01"
-  },
-  {
-    "id": "rsim_c_BINANCE-SOLUSDT_11:41:27_TAKE_PROFIT",
-    "timestamp": "15/11/2026 11:41:27",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-SOLUSDT",
-    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] BREAKDOWN_5M (EMA9<21 | RSI 23.4 [TAKE_PROFIT] ➔ P&L $+0.03"
-  },
-  {
-    "id": "rsim_c_BINANCE-BTCUSDT_11:41:27_TAKE_PROFIT",
-    "timestamp": "15/11/2026 11:41:27",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 28.3 [TAKE_PROFIT] ➔ P&L $+0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-ETHUSDT_11:41:27_TAKE_PROFIT",
-    "timestamp": "15/11/2026 11:41:27",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-ETHUSDT",
-    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 29.6 [TAKE_PROFIT] ➔ P&L $+0.03"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_11:41:27",
-    "timestamp": "15/11/2026 11:41:27",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 19.4 @ $587.82 (MC 87%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-BTCUSDT_11:41:27",
-    "timestamp": "15/11/2026 11:41:27",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 20.5 @ $64507.05 (MC 84%)"
-  },
-  {
-    "id": "out_14/11/2026 10:05_paraloom-labs/paraloom-core#1606",
-    "timestamp": "14/11/2026 10:05",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1606",
-    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1606) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_11/11/2026 21:42_Codeberg Forgejo Sincronizado (85 frentes)",
-    "timestamp": "11/11/2026 21:42",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (85 frentes)",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (85 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_11/11/2026 20:42_GitLab API v4 Sincronizada (52 frentes)",
-    "timestamp": "11/11/2026 20:42",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (52 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (52 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_11/11/2026 17:41_Codeberg Forgejo Sincronizado (83 frentes)",
-    "timestamp": "11/11/2026 17:41",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (83 frentes)",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (83 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "in_11/11/2026 17:22_paraloom-labs/paraloom-core",
-    "timestamp": "11/11/2026 17:22",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#0284c7",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core",
-    "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado e Respondido"
-  },
-  {
-    "id": "out_11/11/2026 17:11_[Bitbucket] atlassian/atlassian-event",
-    "timestamp": "11/11/2026 17:11",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Bitbucket",
-    "ref": "[Bitbucket] atlassian/atlassian-event",
-    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-event) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_11/11/2026 17:11_Bitbucket Cloud Sincronizado (10 frentes)",
-    "timestamp": "11/11/2026 17:11",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Bitbucket",
-    "ref": "Bitbucket Cloud Sincronizado (10 frentes)",
-    "summary": "Novo serviço mapeado (Bitbucket Cloud Sincronizado (10 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "out_11/11/2026 17:11_[Codeberg] maxkeyscore/10000",
-    "timestamp": "11/11/2026 17:11",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Codeberg",
-    "ref": "[Codeberg] maxkeyscore/10000",
-    "summary": "Resposta/Entrega de saída ([Codeberg] maxkeyscore/10000) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_11/11/2026 17:11_[Codeberg] MorsMortium/0x0Uploader",
-    "timestamp": "11/11/2026 17:11",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Codeberg",
-    "ref": "[Codeberg] MorsMortium/0x0Uploader",
-    "summary": "Resposta/Entrega de saída ([Codeberg] MorsMortium/0x0Uploader) ➔ Código e proposta enviados"
   }
 ]
