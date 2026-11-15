@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_c_BINANCE-DOGEUSDT_14:12:23_TIME_EXIT",
+    "timestamp": "15/11/2026 14:12:23",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] DOWNTREND_5M (EMA9<21 | RSI 25. [TIME_EXIT] ➔ P&L $-0.01"
+  },
+  {
     "id": "rsim_c_BINANCE-BNBUSDT_14:08:08_TIME_EXIT",
     "timestamp": "15/11/2026 14:08:08",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BNBUSDT",
     "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 24.5 @ $586.12 (MC 76%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-XRPUSDT_04:42:40_TAKE_PROFIT",
-    "timestamp": "15/11/2026 04:42:40",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-XRPUSDT",
-    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] DOWNTREND_5M (EMA9<21 | RSI 54.5 [TAKE_PROFIT] ➔ P&L $+0.02"
   }
 ]
