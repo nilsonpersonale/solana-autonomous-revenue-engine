@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794776774",
-    "timestamp": "15/11/2026 18:06:14",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "out_15/11/2026 18:02_limitlessprojects/Go-Hybrid#4499",
     "timestamp": "15/11/2026 18:02",
     "category": "DELIVERY_OUT",
@@ -2998,5 +2988,15 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-DOGEUSDT",
     "summary": "[Paper Trading] BUY LONG [DOGEUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [TAKE_PROFIT] ➔ P&L $+0.00"
+  },
+  {
+    "id": "rsim_o_BINANCE-XRPUSDT_10:10:28",
+    "timestamp": "15/11/2026 10:10:28",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "XRPUSDT",
+    "summary": "[Paper Trading] BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.1x) @ $0.9731 (MC 65%)"
   }
 ]
