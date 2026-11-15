@@ -1,5 +1,35 @@
 [
   {
+    "id": "rsim_c_BINANCE-LINKUSDT_22:04:03_STOP_LOSS",
+    "timestamp": "14/11/2026 22:04:03",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "rsim_o_BINANCE-ETHUSDT_22:04:03",
+    "timestamp": "14/11/2026 22:04:03",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "ETHUSDT",
+    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 13.8 @ $1722.7 (MC 52%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-XRPUSDT_22:04:03",
+    "timestamp": "14/11/2026 22:04:03",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "XRPUSDT",
+    "summary": "[Paper Trading] BUY LONG [XRPUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $0.9146 (MC 49%)"
+  },
+  {
     "id": "rsim_c_BINANCE-AVAXUSDT_22:03:16_TAKE_PROFIT",
     "timestamp": "14/11/2026 22:03:16",
     "category": "DELIVERY_OUT",
@@ -2968,35 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4410",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4410) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4408_28",
-    "timestamp": "12/11 12:26",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4408",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4408) ➔ Proposta e código registrados (Pool Wildcard compartilhado ( ciclo))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4407_29",
-    "timestamp": "12/11 11:54",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4407",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4407) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4405_30",
-    "timestamp": "12/11 11:41",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4405",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4405) ➔ Proposta e código registrados (Pool Top-10 compartilhado ( ciclo))"
   }
 ]
