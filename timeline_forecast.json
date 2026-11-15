@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "15/11 05:01",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4485,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4485#issuecomment-6891409055",
+    "deliverables": "[soundness] hy-check(buildable): hy package call arity bypass and non-...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4485)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "15/11 04:59",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4483,
