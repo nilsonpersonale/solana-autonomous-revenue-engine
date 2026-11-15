@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-15 02:59:16 UTC",
+  "timestamp": "2026-11-15 03:00:43 UTC",
   "agent": "Argon Cloud Hunter (Web3 Autonomous Revenue Agent v2.0)",
   "handover_mode": "SENTINEL_STANDBY (PC Local ATIVO há 0m)",
   "is_cloud_primary": false,
@@ -12,7 +12,7 @@
     },
     "base_evm": {
       "address": "0x3a391d8a77417bbdfb9bea9836772ced4b67880a",
-      "eth_balance": null,
+      "eth_balance": 0.0,
       "label": "Base USDC Bounty Settlement"
     },
     "bitcoin": {
