@@ -1,5 +1,35 @@
 [
   {
+    "id": "rsim_c_BINANCE-LINKUSDT_17:15:11_STOP_LOSS",
+    "timestamp": "15/11/2026 17:15:11",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [STOP_LOSS] ➔ P&L $-0.01"
+  },
+  {
+    "id": "rsim_o_BINANCE-LINKUSDT_17:15:11",
+    "timestamp": "15/11/2026 17:15:11",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 32. @ $9.176 (MC 55%)"
+  },
+  {
+    "id": "map_15/11/2026 07:50_Codeberg Forgejo Sincronizado (125 frentes...",
+    "timestamp": "15/11/2026 07:50",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (125 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (125 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "rsim_c_BINANCE-SOLUSDT_17:13:45_STOP_LOSS",
     "timestamp": "15/11/2026 17:13:45",
     "category": "DELIVERY_OUT",
@@ -2968,35 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-SOLUSDT",
     "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.8x) [TIME_EXIT] ➔ P&L $-0.01"
-  },
-  {
-    "id": "rsim_o_BINANCE-SOLUSDT_08:21:46",
-    "timestamp": "15/11/2026 08:21:46",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "SOLUSDT",
-    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.9x) @ $72.36 (MC 71%)"
-  },
-  {
-    "id": "map_15/11/2026 08:20_GitLab API v4 Sincronizada (71 frentes)",
-    "timestamp": "15/11/2026 08:20",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (71 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (71 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_08:16:56_TIME_EXIT",
-    "timestamp": "15/11/2026 08:16:56",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 3.7x [TIME_EXIT] ➔ P&L $+0.00"
   }
 ]
