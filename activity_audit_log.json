@@ -1,5 +1,195 @@
 [
   {
+    "id": "rsim_c_BINANCE-ETHUSDT_03:01:19_TAKE_PROFIT",
+    "timestamp": "15/11/2026 03:01:19",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-ETHUSDT",
+    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 20.3 [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_c_BINANCE-BTCUSDT_03:01:19_TAKE_PROFIT",
+    "timestamp": "15/11/2026 03:01:19",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BTCUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 42.6 [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_c_BINANCE-AVAXUSDT_03:01:19_STOP_LOSS",
+    "timestamp": "15/11/2026 03:01:19",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-AVAXUSDT",
+    "summary": "[Paper Trading] BUY LONG [AVAXUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.1x [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "rsim_o_BINANCE-ETHUSDT_03:01:19",
+    "timestamp": "15/11/2026 03:01:19",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "ETHUSDT",
+    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 14.1 @ $1794.26 (MC 67%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-BTCUSDT_03:01:19",
+    "timestamp": "15/11/2026 03:01:19",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BTCUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 18.6 @ $64352.0 (MC 65%)"
+  },
+  {
+    "id": "out_14/11/2026 10:05_paraloom-labs/paraloom-core#1606",
+    "timestamp": "14/11/2026 10:05",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1606",
+    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1606) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_11/11/2026 21:42_Codeberg Forgejo Sincronizado (85 frentes)",
+    "timestamp": "11/11/2026 21:42",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (85 frentes)",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (85 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_11/11/2026 20:42_GitLab API v4 Sincronizada (52 frentes)",
+    "timestamp": "11/11/2026 20:42",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (52 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (52 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_11/11/2026 17:41_Codeberg Forgejo Sincronizado (83 frentes)",
+    "timestamp": "11/11/2026 17:41",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (83 frentes)",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (83 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_11/11/2026 17:22_paraloom-labs/paraloom-core",
+    "timestamp": "11/11/2026 17:22",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#0284c7",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core",
+    "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado e Respondido"
+  },
+  {
+    "id": "out_11/11/2026 17:11_[Bitbucket] atlassian/atlassian-event",
+    "timestamp": "11/11/2026 17:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Bitbucket",
+    "ref": "[Bitbucket] atlassian/atlassian-event",
+    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-event) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_11/11/2026 17:11_Bitbucket Cloud Sincronizado (10 frentes)",
+    "timestamp": "11/11/2026 17:11",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Bitbucket",
+    "ref": "Bitbucket Cloud Sincronizado (10 frentes)",
+    "summary": "Novo serviço mapeado (Bitbucket Cloud Sincronizado (10 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "out_11/11/2026 17:11_[Codeberg] maxkeyscore/10000",
+    "timestamp": "11/11/2026 17:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Codeberg",
+    "ref": "[Codeberg] maxkeyscore/10000",
+    "summary": "Resposta/Entrega de saída ([Codeberg] maxkeyscore/10000) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_11/11/2026 17:11_[Codeberg] MorsMortium/0x0Uploader",
+    "timestamp": "11/11/2026 17:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Codeberg",
+    "ref": "[Codeberg] MorsMortium/0x0Uploader",
+    "summary": "Resposta/Entrega de saída ([Codeberg] MorsMortium/0x0Uploader) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_11/11/2026 17:11_[GitLab] OpenMW/openmw",
+    "timestamp": "11/11/2026 17:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitLab",
+    "ref": "[GitLab] OpenMW/openmw",
+    "summary": "Resposta/Entrega de saída ([GitLab] OpenMW/openmw) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_11/11/2026 16:54_paraloom-labs/paraloom-core#1570",
+    "timestamp": "11/11/2026 16:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1570",
+    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1570) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "rsim_c_BINANCE-LINKUSDT_03:00:37_STOP_LOSS",
+    "timestamp": "15/11/2026 03:00:37",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "rsim_o_BINANCE-DOGEUSDT_03:00:37",
+    "timestamp": "15/11/2026 03:00:37",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "DOGEUSDT",
+    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] BREAKDOWN_5M (EMA9<21 | RSI 24. @ $0.05799 (MC 71%)"
+  },
+  {
+    "id": "POLYMARKET-GROK-5EQIy5OdRE-2026-11-15 03",
+    "timestamp": "2026-11-15 03:00:37",
+    "type": "SERVICO_MAPEADO",
+    "portal": "Polymarket",
+    "repo": "Polymarket/CRYPTO",
+    "summary": "🎯 [Grok/Argona Survival Bot] Assimetria detectada: 'Will Reuters or AP publish a photo of Trump, Xi and Put...' | BUY NO @ q=45% vs Fair p=54% (Edge +9.14% | Kelly 5.84%)",
+    "status_action": "Auditado pelos 6 Agentes (HOLT->BRAM->ILSA->KETT->RIGO->TESS) • Estratégia: MULTI-MARKET KELLY + CLOB SPREAD CAPTURE",
+    "url": "https://manifold.markets/JaimeM/will-reuters-or-ap-publish-a-photo"
+  },
+  {
     "id": "rsim_c_BINANCE-BNBUSDT_02:59:52_STOP_LOSS",
     "timestamp": "15/11/2026 02:59:52",
     "category": "DELIVERY_OUT",
@@ -2490,246 +2680,6 @@
     "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (53 frentes)) ➔ Registrado no painel"
   },
   {
-    "id": "map_11/11/2026 21:42_Codeberg Forgejo Sincronizado (85 frentes)",
-    "timestamp": "11/11/2026 21:42",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (85 frentes)",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (85 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "rsim_o_BINANCE-SOLUSDT_18:21:56",
-    "timestamp": "14/11/2026 18:21:56",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "SOLUSDT",
-    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] DOWNTREND_5M (EMA9<21 | RSI 32.1 @ $70.3 (MC 81%)"
-  },
-  {
-    "id": "POLYMARKET-GROK-5EQIy5OdRE-2026-11-14 18",
-    "timestamp": "2026-11-14 18:21:56",
-    "type": "SERVICO_MAPEADO",
-    "portal": "Polymarket",
-    "repo": "Polymarket/CRYPTO",
-    "summary": "🎯 [Grok/Argona Survival Bot] Assimetria detectada: 'Will Reuters or AP publish a photo of Trump, Xi and Put...' | BUY NO @ q=41% vs Fair p=54% (Edge +13.78% | Kelly 6.0%)",
-    "status_action": "Auditado pelos 6 Agentes (HOLT->BRAM->ILSA->KETT->RIGO->TESS) • Estratégia: MULTI-MARKET KELLY + CLOB SPREAD CAPTURE",
-    "url": "https://manifold.markets/JaimeM/will-reuters-or-ap-publish-a-photo"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_18:21:13_STOP_LOSS",
-    "timestamp": "14/11/2026 18:21:13",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 17. [STOP_LOSS] ➔ P&L $-0.04"
-  },
-  {
-    "id": "rsim_c_BINANCE-DOGEUSDT_18:18:12_TAKE_PROFIT",
-    "timestamp": "14/11/2026 18:18:12",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-DOGEUSDT",
-    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] BREAKDOWN_5M (EMA9<21 | RSI 18. [TAKE_PROFIT] ➔ P&L $+0.04"
-  },
-  {
-    "id": "rsim_c_BINANCE-XRPUSDT_18:18:12_TAKE_PROFIT",
-    "timestamp": "14/11/2026 18:18:12",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-XRPUSDT",
-    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] BREAKDOWN_5M (EMA9<21 | RSI 22.4 [TAKE_PROFIT] ➔ P&L $+0.03"
-  },
-  {
-    "id": "rsim_o_BINANCE-LINKUSDT_18:18:12",
-    "timestamp": "14/11/2026 18:18:12",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "LINKUSDT",
-    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 17. @ $8.67 (MC 96%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-DOGEUSDT_18:18:12",
-    "timestamp": "14/11/2026 18:18:12",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "DOGEUSDT",
-    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] BREAKDOWN_5M (EMA9<21 | RSI 17. @ $0.05669 (MC 94%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_18:15:10_TAKE_PROFIT",
-    "timestamp": "14/11/2026 18:15:10",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 33.8 [TAKE_PROFIT] ➔ P&L $+0.03"
-  },
-  {
-    "id": "rsim_c_BINANCE-SOLUSDT_18:15:10_TAKE_PROFIT",
-    "timestamp": "14/11/2026 18:15:10",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-SOLUSDT",
-    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] DOWNTREND_5M (EMA9<21 | RSI 27.1 [TAKE_PROFIT] ➔ P&L $+0.03"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_18:15:10",
-    "timestamp": "14/11/2026 18:15:10",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 25.1 @ $575.87 (MC 79%)"
-  },
-  {
-    "id": "rsim_o_5EQIy5OdRE_18:15:10",
-    "timestamp": "14/11/2026 18:15:10",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "",
-    "summary": "[Paper Trading] BUY NO Will Reuters or AP publish a photo of Trum @ $0.4141 (MC 86%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-BTCUSDT_18:09:24_TAKE_PROFIT",
-    "timestamp": "14/11/2026 18:09:24",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 34.3 [TAKE_PROFIT] ➔ P&L $+0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-BTCUSDT_18:09:24",
-    "timestamp": "14/11/2026 18:09:24",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 18.8 @ $64514.34 (MC 87%)"
-  },
-  {
-    "id": "out_14/11/2026 10:05_paraloom-labs/paraloom-core#1606",
-    "timestamp": "14/11/2026 10:05",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1606",
-    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1606) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_11/11/2026 20:42_GitLab API v4 Sincronizada (52 frentes)",
-    "timestamp": "11/11/2026 20:42",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (52 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (52 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_11/11/2026 17:41_Codeberg Forgejo Sincronizado (83 frentes)",
-    "timestamp": "11/11/2026 17:41",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (83 frentes)",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (83 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "in_11/11/2026 17:22_paraloom-labs/paraloom-core",
-    "timestamp": "11/11/2026 17:22",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#0284c7",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core",
-    "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado e Respondido"
-  },
-  {
-    "id": "out_11/11/2026 17:11_[Bitbucket] atlassian/atlassian-event",
-    "timestamp": "11/11/2026 17:11",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Bitbucket",
-    "ref": "[Bitbucket] atlassian/atlassian-event",
-    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-event) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_11/11/2026 17:11_Bitbucket Cloud Sincronizado (10 frentes)",
-    "timestamp": "11/11/2026 17:11",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Bitbucket",
-    "ref": "Bitbucket Cloud Sincronizado (10 frentes)",
-    "summary": "Novo serviço mapeado (Bitbucket Cloud Sincronizado (10 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "out_11/11/2026 17:11_[Codeberg] maxkeyscore/10000",
-    "timestamp": "11/11/2026 17:11",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Codeberg",
-    "ref": "[Codeberg] maxkeyscore/10000",
-    "summary": "Resposta/Entrega de saída ([Codeberg] maxkeyscore/10000) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_11/11/2026 17:11_[Codeberg] MorsMortium/0x0Uploader",
-    "timestamp": "11/11/2026 17:11",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Codeberg",
-    "ref": "[Codeberg] MorsMortium/0x0Uploader",
-    "summary": "Resposta/Entrega de saída ([Codeberg] MorsMortium/0x0Uploader) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_11/11/2026 17:11_[GitLab] OpenMW/openmw",
-    "timestamp": "11/11/2026 17:11",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitLab",
-    "ref": "[GitLab] OpenMW/openmw",
-    "summary": "Resposta/Entrega de saída ([GitLab] OpenMW/openmw) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_11/11/2026 16:54_paraloom-labs/paraloom-core#1570",
-    "timestamp": "11/11/2026 16:54",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1570",
-    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1570) ➔ Código e proposta enviados"
-  },
-  {
     "id": "hist_out_abby_215",
     "timestamp": "07/11/2026 11:20",
     "category": "EMAIL_OUT",
@@ -2998,5 +2948,55 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4442",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4442) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4435_17",
+    "timestamp": "13/11 07:43",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4435",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4435) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4437_18",
+    "timestamp": "13/11 07:42",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4437",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4437) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4439_19",
+    "timestamp": "13/11 07:42",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4439",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4439) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4433_20",
+    "timestamp": "13/11 07:41",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4433",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4433) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4423_21",
+    "timestamp": "13/11 02:29",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4423",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4423) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
