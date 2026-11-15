@@ -1,5 +1,25 @@
 [
   {
+    "id": "rsim_c_BINANCE-ETHUSDT_06:06:41_TAKE_PROFIT",
+    "timestamp": "15/11/2026 06:06:41",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-ETHUSDT",
+    "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.7x) [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_o_BINANCE-ETHUSDT_06:06:41",
+    "timestamp": "15/11/2026 06:06:41",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "ETHUSDT",
+    "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.0x) @ $1832.54 (MC 82%)"
+  },
+  {
     "id": "rsim_o_BINANCE-LINKUSDT_06:04:34",
     "timestamp": "15/11/2026 06:04:34",
     "category": "SERVICE_MAPPED",
@@ -2978,25 +2998,5 @@
     "platform": "Superteam",
     "ref": "Solana Multihopper & Block Ordering",
     "summary": "Entrega realizada (Superteam Solana) ➔ 3 repositórios públicos construídos e publicados"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4483_0",
-    "timestamp": "15/11 04:59",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4483",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4483) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4481_1",
-    "timestamp": "14/11 19:02",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4481",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4481) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
