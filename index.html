@@ -186,7 +186,7 @@
         </div>
         <div style="text-align:right;">
             <div class="badge"><span class="dot"></span> AO VIVO (Sincronização Contínua)</div>
-            <div style="font-size:11px; color:#64748b; margin-top:3px;">Hora Local: <span id="live-clock" style="color:#10b981; font-weight:bold;">--:--:--</span> &bull; Último Sync: <span id="last-sync" style="color:#38bdf8; font-weight:600;">15/11/2026 10:57:17</span></div>
+            <div style="font-size:11px; color:#64748b; margin-top:3px;">Hora Local: <span id="live-clock" style="color:#10b981; font-weight:bold;">--:--:--</span> &bull; Último Sync: <span id="last-sync" style="color:#38bdf8; font-weight:600;">15/11/2026 10:58:58</span></div>
         </div>
     </div>
 
@@ -3332,11 +3332,11 @@
                 <span style="font-size:16px;">⚡</span>
                 <h3 style="margin:0; font-size:13.5px; color:#fbbf24; font-weight:800; text-transform:uppercase; letter-spacing:0.5px;">Grok / Argona Survival Swarm — Polymarket &amp; Spread Engine</h3>
                 <span id="poly-status-pill" class="pill" style="background:rgba(245,158,11,0.18); color:#fbbf24; border:1px solid #d97706; font-size:10px;">🧪 MODO SIMULAÇÃO (PAPER TRADING — SALDO ON-CHAIN $0.00)</span>
-                <span id="poly-strategy-pill" class="pill" style="background:rgba(245,158,11,0.16); color:#fbbf24; border:1px solid #d97706; font-size:10px;">SPREAD ENGINE (CLOB MARKET MAKER + KELLY)</span>
+                <span id="poly-strategy-pill" class="pill" style="background:rgba(245,158,11,0.16); color:#fbbf24; border:1px solid #d97706; font-size:10px;">MULTI-MARKET KELLY + CLOB SPREAD CAPTURE</span>
             </div>
             <span style="font-size:10.5px; color:#94a3b8;">
                 Regra ILSA: <strong style="color:#ec4899;">Edge &ge; +8%</strong> &bull; Trava KETT: <strong style="color:#38bdf8;">Kelly &le; 6%</strong> &bull;
-                Sync: <strong id="poly-heartbeat" style="color:#10b981;">15/11/2026 10:57:16</strong>
+                Sync: <strong id="poly-heartbeat" style="color:#10b981;">15/11/2026 10:58:56</strong>
             </span>
         </div>
 
@@ -3348,7 +3348,7 @@
             </div>
             <div style="background:#0b1526; border:1px solid #1e293b; border-radius:6px; padding:7px 9px;">
                 <div style="color:#64748b; font-size:9.5px; text-transform:uppercase;">Win Rate / Ciclos</div>
-                <div id="poly-winrate" style="color:#f8fafc; font-weight:800; font-size:14px;">43.2% <span style="font-size:10px; color:#94a3b8;">(302W/397L • #4614)</span></div>
+                <div id="poly-winrate" style="color:#f8fafc; font-weight:800; font-size:14px;">43.2% <span style="font-size:10px; color:#94a3b8;">(302W/397L • #4616)</span></div>
             </div>
             <div style="background:#0b1526; border:1px solid #1e293b; border-radius:6px; padding:7px 9px;">
                 <div style="color:#64748b; font-size:9.5px; text-transform:uppercase;">Runway &amp; Compute Bill</div>
@@ -3356,7 +3356,7 @@
             </div>
             <div style="background:#0b1526; border:1px solid #1e293b; border-radius:6px; padding:7px 9px;">
                 <div style="color:#64748b; font-size:9.5px; text-transform:uppercase;">RIGO CLOB Spread / VPIN</div>
-                <div id="poly-spread" style="color:#38bdf8; font-weight:800; font-size:14px;">$0.030 <span style="font-size:10px; color:#94a3b8;">(VPIN 0.19 • Bid 0.48/Ask 0.51)</span></div>
+                <div id="poly-spread" style="color:#38bdf8; font-weight:800; font-size:14px;">$0.015 <span style="font-size:10px; color:#94a3b8;">(VPIN 0.19 • Bid 0.064/Ask 0.079)</span></div>
             </div>
             <div style="background:#0b1526; border:1px solid #1e293b; border-radius:6px; padding:7px 9px;">
                 <div style="color:#64748b; font-size:9.5px; text-transform:uppercase;">Saldo On-Chain Execução</div>
@@ -3366,7 +3366,7 @@
 
         <!-- OS 6 SUB-AGENTES DO ENXAME -->
         <div id="poly-agents-grid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(185px, 1fr)); gap:7px; margin-bottom:10px;">
-            <div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #f97316; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#f97316; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">01 HOLT</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the board • Never skips a market</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">0 Mercados Ativos Auditados</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">Gamma API & CLOB Orderbook Scanner (Ciclo 10m / Fast Tick)</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #a855f7; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#a855f7; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">02 BRAM</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the feed • Never trusts one post</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">9 Feeds Cruzados (NOAA + Cripto)</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">BTC $65,485 (-2.0%) • Vento NOAA 13.7km/h</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #ec4899; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#ec4899; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">03 ILSA</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns fair value • Never trades under +8%</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">0 Aprovados • Edge Médio +13.4%</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">0 descartados (< +8% edge) • Filtro Bayesiano</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #38bdf8; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#38bdf8; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">04 KETT</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the size • Never risks over 6%</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">Kelly Médio 4.2% (Cap <= 6.0%)</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">Fórmula K% = (bp - q)/b • Proteção Anti-Ruína</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #10b981; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#10b981; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">05 RIGO</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the browser/CLOB • Never asks a human</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">Spread $0.030 • VPIN 0.19</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">Bid $0.48 / Ask $0.51 • 0 Books Cotados</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #eab308; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#eab308; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">06 TESS</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the bill • Never pays from capital</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">Runway 7d • Bill -$6.58/d</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">Modo: SPREAD ENGINE (CLOB MARKET MAKER + KELLY)</div></div>
+            <div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #f97316; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#f97316; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">01 HOLT</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the board • Never skips a market</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">18 Mercados Ativos Auditados</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">Gamma API & CLOB Orderbook Scanner (Ciclo 10m / Fast Tick)</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #a855f7; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#a855f7; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">02 BRAM</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the feed • Never trusts one post</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">9 Feeds Cruzados (NOAA + Cripto)</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">BTC $65,471 (-2.0%) • Vento NOAA 13.7km/h</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #ec4899; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#ec4899; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">03 ILSA</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns fair value • Never trades under +8%</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">0 Aprovados • Edge Médio +13.4%</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">18 descartados (< +8% edge) • Filtro Bayesiano</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #38bdf8; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#38bdf8; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">04 KETT</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the size • Never risks over 6%</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">Kelly Médio 4.2% (Cap <= 6.0%)</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">Fórmula K% = (bp - q)/b • Proteção Anti-Ruína</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #10b981; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#10b981; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">05 RIGO</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the browser/CLOB • Never asks a human</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">Spread $0.015 • VPIN 0.19</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">Bid $0.06 / Ask $0.08 • 12 Books Cotados</div></div><div style="background:#0f172a; border:1px solid #1e293b; border-top:3px solid #eab308; border-radius:6px; padding:8px 10px;"><div style="display:flex; justify-content:space-between; align-items:center;"><span style="color:#eab308; font-weight:800; font-size:11.5px; letter-spacing:0.4px;">06 TESS</span><span style="color:#64748b; font-size:9.5px;">● ATIVO</span></div><div style="color:#94a3b8; font-size:10px; margin:2px 0 4px 0;">Owns the bill • Never pays from capital</div><div style="color:#f8fafc; font-weight:700; font-size:11px;">Runway 7d • Bill -$6.58/d</div><div style="color:#64748b; font-size:9.5px; margin-top:2px;">Modo: MULTI-MARKET KELLY + CLOB SPREAD CAPTURE</div></div>
         </div>
 
         <!-- SIMULAÇÃO EM AMBIENTE REAL (INTEGRAÇÃO DAY TRADER 11 SKILLS ↔ POLYMARKET SWARM) -->
@@ -3379,7 +3379,7 @@
                     Equity: <strong id="rsim-equity" style="color:#10b981;">$46.99</strong> (-6.02%) &bull;
                     Caixa+Buffer(10%): <strong style="color:#38bdf8;">$34.53</strong> &bull;
                     PF: <strong style="color:#fbbf24;">0.58</strong> &bull;
-                    Bloqueios Anti-Perda (MC/Risk): <strong id="rsim-blocked" style="color:#f87171;">20110</strong>
+                    Bloqueios Anti-Perda (MC/Risk): <strong id="rsim-blocked" style="color:#f87171;">20122</strong>
                 </span>
             </div>
             <div style="overflow-x:auto;">
@@ -3397,7 +3397,7 @@
                         </tr>
                     </thead>
                     <tbody id="rsim-open-tbody">
-                        <tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.0x)</td><td><span class="pill pill-high" style="font-size:9.5px;">BUY LONG</span></td><td style="font-family:monospace; color:#94a3b8;">$1,832.05</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$1,833.62</td><td style="font-family:monospace; color:#f87171;">$1,825.37</td><td style="font-family:monospace; color:#10b981;">$1,841.94</td><td style="font-family:monospace; color:#fbbf24;">$1.24 <small>(44% MC)</small></td><td style="font-family:monospace; color:#10b981; font-weight:800;">$+0.00</td></tr><tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.3x)</td><td><span class="pill pill-high" style="font-size:9.5px;">BUY LONG</span></td><td style="font-family:monospace; color:#94a3b8;">$72.76</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$72.66</td><td style="font-family:monospace; color:#f87171;">$72.46</td><td style="font-family:monospace; color:#10b981;">$73.20</td><td style="font-family:monospace; color:#fbbf24;">$2.82 <small>(67% MC)</small></td><td style="font-family:monospace; color:#f87171; font-weight:800;">$-0.02</td></tr><tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.6x)</td><td><span class="pill pill-high" style="font-size:9.5px;">BUY LONG</span></td><td style="font-family:monospace; color:#94a3b8;">$9.3410</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$9.3280</td><td style="font-family:monospace; color:#f87171;">$9.3065</td><td style="font-family:monospace; color:#10b981;">$9.3920</td><td style="font-family:monospace; color:#fbbf24;">$2.82 <small>(74% MC)</small></td><td style="font-family:monospace; color:#f87171; font-weight:800;">$-0.02</td></tr><tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.1x)</td><td><span class="pill pill-high" style="font-size:9.5px;">BUY LONG</span></td><td style="font-family:monospace; color:#94a3b8;">$0.9731</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$0.9711</td><td style="font-family:monospace; color:#f87171;">$0.9693</td><td style="font-family:monospace; color:#10b981;">$0.9788</td><td style="font-family:monospace; color:#fbbf24;">$2.82 <small>(65% MC)</small></td><td style="font-family:monospace; color:#f87171; font-weight:800;">$-0.02</td></tr><tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 32.8)</td><td><span class="pill pill-high" style="font-size:9.5px;">SELL SHORT</span></td><td style="font-family:monospace; color:#94a3b8;">$596.58</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$596.89</td><td style="font-family:monospace; color:#f87171;">$597.92</td><td style="font-family:monospace; color:#10b981;">$594.59</td><td style="font-family:monospace; color:#fbbf24;">$2.82 <small>(53% MC)</small></td><td style="font-family:monospace; color:#10b981; font-weight:800;">$-0.00</td></tr>
+                        <tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.0x)</td><td><span class="pill pill-high" style="font-size:9.5px;">BUY LONG</span></td><td style="font-family:monospace; color:#94a3b8;">$1,832.05</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$1,833.12</td><td style="font-family:monospace; color:#f87171;">$1,825.37</td><td style="font-family:monospace; color:#10b981;">$1,841.94</td><td style="font-family:monospace; color:#fbbf24;">$1.24 <small>(44% MC)</small></td><td style="font-family:monospace; color:#10b981; font-weight:800;">$+0.00</td></tr><tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.3x)</td><td><span class="pill pill-high" style="font-size:9.5px;">BUY LONG</span></td><td style="font-family:monospace; color:#94a3b8;">$72.76</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$72.68</td><td style="font-family:monospace; color:#f87171;">$72.46</td><td style="font-family:monospace; color:#10b981;">$73.20</td><td style="font-family:monospace; color:#fbbf24;">$2.82 <small>(67% MC)</small></td><td style="font-family:monospace; color:#f87171; font-weight:800;">$-0.02</td></tr><tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.6x)</td><td><span class="pill pill-high" style="font-size:9.5px;">BUY LONG</span></td><td style="font-family:monospace; color:#94a3b8;">$9.3410</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$9.3250</td><td style="font-family:monospace; color:#f87171;">$9.3065</td><td style="font-family:monospace; color:#10b981;">$9.3920</td><td style="font-family:monospace; color:#fbbf24;">$2.82 <small>(74% MC)</small></td><td style="font-family:monospace; color:#f87171; font-weight:800;">$-0.02</td></tr><tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.1x)</td><td><span class="pill pill-high" style="font-size:9.5px;">BUY LONG</span></td><td style="font-family:monospace; color:#94a3b8;">$0.9731</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$0.9704</td><td style="font-family:monospace; color:#f87171;">$0.9693</td><td style="font-family:monospace; color:#10b981;">$0.9788</td><td style="font-family:monospace; color:#fbbf24;">$2.82 <small>(65% MC)</small></td><td style="font-family:monospace; color:#f87171; font-weight:800;">$-0.02</td></tr><tr><td style="max-width:260px; font-size:11px; color:#f1f5f9; font-weight:600;">[BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 32.8)</td><td><span class="pill pill-high" style="font-size:9.5px;">SELL SHORT</span></td><td style="font-family:monospace; color:#94a3b8;">$596.58</td><td style="font-family:monospace; color:#38bdf8; font-weight:700;">$597.01</td><td style="font-family:monospace; color:#f87171;">$597.92</td><td style="font-family:monospace; color:#10b981;">$594.59</td><td style="font-family:monospace; color:#fbbf24;">$2.82 <small>(53% MC)</small></td><td style="font-family:monospace; color:#10b981; font-weight:800;">$-0.00</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -21664,11 +21664,24 @@ This repository has been migrated t</td>
         </div>
         <div id="radar-list">
             
+        <div class="radar-item platform-radar-item" data-platform="github" style="border-left-color: #38bdf8;">
+            <div>
+                <a href="https://github.com/limitlessprojects/Go-Hybrid/issues/4491" target="_blank">🎯 [limitlessprojects/Go-Hybrid] [wildcard] Flip GUARANTEES Row 15: ABI-Verified Foreign Memory Membranes (Certified C</a>
+                <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
+                    Key: <code>limitlessprojects/Go-Hybrid#4491</code> &bull; Descoberto às 10:58:57 &bull; 0 comentário(s)
+                </div>
+            </div>
+            <div style="text-align:right;">
+                <span class="pill pill-mid">LIVRE / SEM CONCORRENTES (OPORTUNIDADE ABERTA)</span>
+                
+            </div>
+        </div>
+        
         <div class="radar-item platform-radar-item" data-platform="github" style="border-left-color: #f59e0b;">
             <div>
                 <a href="https://github.com/limitlessprojects/Go-Hybrid/issues/4489" target="_blank">🎯 [limitlessprojects/Go-Hybrid] [soundness] hy-check(loans): .insert() and .remove() on const set[T] bypass HYB-E3006</a>
                 <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
-                    Key: <code>limitlessprojects/Go-Hybrid#4489</code> &bull; Descoberto às 10:57:16 &bull; 1 comentário(s)
+                    Key: <code>limitlessprojects/Go-Hybrid#4489</code> &bull; Descoberto às 10:58:57 &bull; 1 comentário(s)
                 </div>
             </div>
             <div style="text-align:right;">
@@ -21681,7 +21694,7 @@ This repository has been migrated t</td>
             <div>
                 <a href="https://github.com/limitlessprojects/Go-Hybrid/issues/4488" target="_blank">🎯 [limitlessprojects/Go-Hybrid] [wildcard] Publication-authority regions: checked parallel intent plans with aggregat</a>
                 <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
-                    Key: <code>limitlessprojects/Go-Hybrid#4488</code> &bull; Descoberto às 10:57:16 &bull; 3 comentário(s)
+                    Key: <code>limitlessprojects/Go-Hybrid#4488</code> &bull; Descoberto às 10:58:57 &bull; 3 comentário(s)
                 </div>
             </div>
             <div style="text-align:right;">
@@ -21694,7 +21707,7 @@ This repository has been migrated t</td>
             <div>
                 <a href="https://github.com/limitlessprojects/Go-Hybrid/issues/4485" target="_blank">🎯 [limitlessprojects/Go-Hybrid] [soundness] hy-check(buildable): hy package call arity bypass and non-callable capabi</a>
                 <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
-                    Key: <code>limitlessprojects/Go-Hybrid#4485</code> &bull; Descoberto às 10:57:16 &bull; 1 comentário(s)
+                    Key: <code>limitlessprojects/Go-Hybrid#4485</code> &bull; Descoberto às 10:58:57 &bull; 1 comentário(s)
                 </div>
             </div>
             <div style="text-align:right;">
@@ -21707,7 +21720,7 @@ This repository has been migrated t</td>
             <div>
                 <a href="https://github.com/limitlessprojects/Go-Hybrid/issues/4483" target="_blank">🎯 [limitlessprojects/Go-Hybrid] [soundness] hy-check(buildable): rust/flate2 crate functions bypass call arity valida</a>
                 <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
-                    Key: <code>limitlessprojects/Go-Hybrid#4483</code> &bull; Descoberto às 10:57:16 &bull; 1 comentário(s)
+                    Key: <code>limitlessprojects/Go-Hybrid#4483</code> &bull; Descoberto às 10:58:57 &bull; 1 comentário(s)
                 </div>
             </div>
             <div style="text-align:right;">
@@ -21720,7 +21733,7 @@ This repository has been migrated t</td>
             <div>
                 <a href="https://github.com/limitlessprojects/Go-Hybrid/issues/4481" target="_blank">🎯 [limitlessprojects/Go-Hybrid] [soundness] hy-check(shape,channel_liveness): multi_value_shapes/tys hijack user-defi</a>
                 <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
-                    Key: <code>limitlessprojects/Go-Hybrid#4481</code> &bull; Descoberto às 10:57:16 &bull; 1 comentário(s)
+                    Key: <code>limitlessprojects/Go-Hybrid#4481</code> &bull; Descoberto às 10:58:57 &bull; 1 comentário(s)
                 </div>
             </div>
             <div style="text-align:right;">
@@ -21731,22 +21744,9 @@ This repository has been migrated t</td>
         
         <div class="radar-item platform-radar-item" data-platform="github" style="border-left-color: #f59e0b;">
             <div>
-                <a href="https://github.com/limitlessprojects/Go-Hybrid/issues/4478" target="_blank">🎯 [limitlessprojects/Go-Hybrid] [buildable] hy-check(foreign): foreign_method_surface omits curated json.marshaler, j</a>
-                <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
-                    Key: <code>limitlessprojects/Go-Hybrid#4478</code> &bull; Descoberto às 10:57:16 &bull; 2 comentário(s)
-                </div>
-            </div>
-            <div style="text-align:right;">
-                <span class="pill pill-low">EM DISPUTA (2 comentários de outros devs)</span>
-                
-            </div>
-        </div>
-        
-        <div class="radar-item platform-radar-item" data-platform="github" style="border-left-color: #f59e0b;">
-            <div>
                 <a href="https://github.com/paraloom-labs/paraloom-core/issues/1606" target="_blank">🎯 [paraloom-labs/paraloom-core] [BOUNTY] High: reconcile_validators deadlocks on pre-dual-stake 72-byte ValidatorRegi</a>
                 <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
-                    Key: <code>paraloom-labs/paraloom-core#1606</code> &bull; Descoberto às 10:57:17 &bull; 4 comentário(s)
+                    Key: <code>paraloom-labs/paraloom-core#1606</code> &bull; Descoberto às 10:58:57 &bull; 4 comentário(s)
                 </div>
             </div>
             <div style="text-align:right;">
@@ -21759,7 +21759,7 @@ This repository has been migrated t</td>
             <div>
                 <a href="https://github.com/paraloom-labs/paraloom-core/issues/1604" target="_blank">🎯 [paraloom-labs/paraloom-core] [BOUNTY] paraloom_cli validator withdraw-unbonded reverts with PendingRewardsUnclaime</a>
                 <div style="font-size:10.5px; color:#94a3b8; margin-top:3px;">
-                    Key: <code>paraloom-labs/paraloom-core#1604</code> &bull; Descoberto às 10:57:17 &bull; 1 comentário(s)
+                    Key: <code>paraloom-labs/paraloom-core#1604</code> &bull; Descoberto às 10:58:57 &bull; 1 comentário(s)
                 </div>
             </div>
             <div style="text-align:right;">

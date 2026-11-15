@@ -1,5 +1,25 @@
 [
   {
+    "id": "rsim_c_BINANCE-XRPUSDT_11:00:11_STOP_LOSS",
+    "timestamp": "15/11/2026 11:00:11",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-XRPUSDT",
+    "summary": "[Paper Trading] BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.1x) [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "rsim_o_BINANCE-XRPUSDT_11:00:11",
+    "timestamp": "15/11/2026 11:00:11",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "XRPUSDT",
+    "summary": "[Paper Trading] BUY LONG [XRPUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $0.9687 (MC 57%)"
+  },
+  {
     "id": "out_15/11/2026 10:47_limitlessprojects/Go-Hybrid#4489",
     "timestamp": "15/11/2026 10:47",
     "category": "DELIVERY_OUT",
@@ -2978,25 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "DOGEUSDT",
     "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x @ $0.05915 (MC 65%)"
-  },
-  {
-    "id": "map_15/11/2026 00:17_Codeberg Forgejo Sincronizado (121 frentes...",
-    "timestamp": "15/11/2026 00:17",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (121 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (121 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_00:01:17_TAKE_PROFIT",
-    "timestamp": "15/11/2026 00:01:17",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.8x [TAKE_PROFIT] ➔ P&L $+0.04"
   }
 ]
