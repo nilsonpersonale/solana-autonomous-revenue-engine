@@ -1,5 +1,35 @@
 [
   {
+    "id": "rsim_c_BINANCE-ETHUSDT_09:20:07_STOP_LOSS",
+    "timestamp": "15/11/2026 09:20:07",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-ETHUSDT",
+    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] DOWNTREND_5M (EMA9<21 | RSI 38.4 [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_o_BINANCE-ETHUSDT_09:20:07",
+    "timestamp": "15/11/2026 09:20:07",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "ETHUSDT",
+    "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.0x) @ $1832.05 (MC 44%)"
+  },
+  {
+    "id": "rsim_c_BINANCE-BTCUSDT_09:19:25_TIME_EXIT",
+    "timestamp": "15/11/2026 09:19:25",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BTCUSDT",
+    "summary": "[Paper Trading] BUY LONG [BTCUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [TIME_EXIT] ➔ P&L $-0.02"
+  },
+  {
     "id": "rsim_c_BINANCE-BNBUSDT_09:16:30_STOP_LOSS",
     "timestamp": "15/11/2026 09:16:30",
     "category": "DELIVERY_OUT",
@@ -2968,35 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-BNBUSDT",
     "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 52.2 [STOP_LOSS] ➔ P&L $-0.01"
-  },
-  {
-    "id": "rsim_o_BINANCE-LINKUSDT_23:12:04",
-    "timestamp": "14/11/2026 23:12:04",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.8x @ $8.966 (MC 72%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-XRPUSDT_23:12:04",
-    "timestamp": "14/11/2026 23:12:04",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "XRPUSDT",
-    "summary": "[Paper Trading] BUY LONG [XRPUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.7x) @ $0.936 (MC 61%)"
-  },
-  {
-    "id": "rsim_c_5EQIy5OdRE_23:07:42_TIME_EXIT",
-    "timestamp": "14/11/2026 23:07:42",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "5EQIy5OdRE",
-    "summary": "[Paper Trading] BUY NO Will Reuters or AP publish a photo of Trum [TIME_EXIT] ➔ P&L $-0.04"
   }
 ]
