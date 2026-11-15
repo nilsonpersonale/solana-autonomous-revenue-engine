@@ -1,13 +1,13 @@
 [
   {
-    "id": "cloud_1794768868",
-    "timestamp": "15/11/2026 15:54:28",
+    "id": "map_15/11/2026 15:56_Codeberg Forgejo Sincronizado (129 frentes...",
+    "timestamp": "15/11/2026 15:56",
     "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (129 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (129 frentes...) ➔ Registrado no painel"
   },
   {
     "id": "rsim_c_BINANCE-AVAXUSDT_15:42:17_TIME_EXIT",
