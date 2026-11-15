@@ -1,5 +1,15 @@
 [
   {
+    "id": "rsim_c_BINANCE-BNBUSDT_16:27:41_STOP_LOSS",
+    "timestamp": "15/11/2026 16:27:41",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BNBUSDT",
+    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 4.1x) [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
     "id": "out_15/11/2026 16:24_limitlessprojects/Go-Hybrid#4497",
     "timestamp": "15/11/2026 16:24",
     "category": "DELIVERY_OUT",
