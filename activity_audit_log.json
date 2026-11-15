@@ -1,5 +1,25 @@
 [
   {
+    "id": "rsim_o_BINANCE-ETHUSDT_14:26:12",
+    "timestamp": "15/11/2026 14:26:12",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "ETHUSDT",
+    "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x) @ $1818.17 (MC 44%)"
+  },
+  {
+    "id": "map_15/11/2026 14:25_Codeberg Forgejo Sincronizado (127 frentes...",
+    "timestamp": "15/11/2026 14:25",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (127 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (127 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "rsim_c_BINANCE-LINKUSDT_14:24:21_STOP_LOSS",
     "timestamp": "15/11/2026 14:24:21",
     "category": "DELIVERY_OUT",
@@ -2978,25 +2998,5 @@
     "summary": "🎯 [Grok/Argona Survival Bot] Assimetria detectada: 'Will Reuters or AP publish a photo of Trump, Xi and Put...' | BUY NO @ q=33% vs Fair p=43% (Edge +9.97% | Kelly 5.23%)",
     "status_action": "Auditado pelos 6 Agentes (HOLT->BRAM->ILSA->KETT->RIGO->TESS) • Estratégia: MULTI-MARKET KELLY + CLOB SPREAD CAPTURE",
     "url": "https://manifold.markets/JaimeM/will-reuters-or-ap-publish-a-photo"
-  },
-  {
-    "id": "rsim_c_BINANCE-DOGEUSDT_04:45:38_TAKE_PROFIT",
-    "timestamp": "15/11/2026 04:45:38",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-DOGEUSDT",
-    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] DOWNTREND_5M (EMA9<21 | RSI 40. [TAKE_PROFIT] ➔ P&L $+0.01"
-  },
-  {
-    "id": "rsim_o_BINANCE-DOGEUSDT_04:45:38",
-    "timestamp": "15/11/2026 04:45:38",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "DOGEUSDT",
-    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] BREAKDOWN_5M (EMA9<21 | RSI 32. @ $0.05744 (MC 75%)"
   }
 ]
