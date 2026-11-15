@@ -1,5 +1,165 @@
 [
   {
+    "id": "map_14/11/2026 16:09_GitLab API v4 Sincronizada (66 frentes)",
+    "timestamp": "14/11/2026 16:09",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (66 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (66 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_14/11/2026 07:55_Codeberg Forgejo Sincronizado (114 frentes...",
+    "timestamp": "14/11/2026 07:55",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (114 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (114 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_14/11/2026 07:25_Codeberg Forgejo Sincronizado (113 frentes...",
+    "timestamp": "14/11/2026 07:25",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (113 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (113 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_14/11/2026 07:25_GitLab API v4 Sincronizada (65 frentes)",
+    "timestamp": "14/11/2026 07:25",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (65 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (65 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_13/11/2026 20:37_Codeberg Forgejo Sincronizado (112 frentes...",
+    "timestamp": "13/11/2026 20:37",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (112 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (112 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_14/11/2026 15:47_limitlessprojects/Go-Hybrid",
+    "timestamp": "14/11/2026 15:47",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_14/11/2026 15:44_limitlessprojects/Go-Hybrid#4478",
+    "timestamp": "14/11/2026 15:44",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4478",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4478) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_14/11/2026 15:39_Codeberg Forgejo Sincronizado (118 frentes...",
+    "timestamp": "14/11/2026 15:39",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (118 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (118 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "out_14/11/2026 15:09_limitlessprojects/Go-Hybrid#4475",
+    "timestamp": "14/11/2026 15:09",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4475",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4475) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_14/11/2026 15:08_limitlessprojects/Go-Hybrid#4473",
+    "timestamp": "14/11/2026 15:08",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4473",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4473) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_14/11/2026 14:56_limitlessprojects/Go-Hybrid",
+    "timestamp": "14/11/2026 14:56",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_14/11/2026 07:09_paraloom-labs/paraloom-core",
+    "timestamp": "14/11/2026 07:09",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core",
+    "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_13/11/2026 20:12_limitlessprojects/Go-Hybrid#4446",
+    "timestamp": "13/11/2026 20:12",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4446",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4446) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_13/11/2026 20:07_GitLab API v4 Sincronizada (63 frentes)",
+    "timestamp": "13/11/2026 20:07",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (63 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (63 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "out_13/11/2026 19:07_limitlessprojects/Go-Hybrid#4444",
+    "timestamp": "13/11/2026 19:07",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4444",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4444) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_13/11/2026 18:36_Codeberg Forgejo Sincronizado (111 frentes...",
+    "timestamp": "13/11/2026 18:36",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (111 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (111 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "rsim_c_BINANCE-ETHUSDT_17:26:26_TAKE_PROFIT",
     "timestamp": "15/11/2026 17:26:26",
     "category": "DELIVERY_OUT",
@@ -2838,165 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "DOGEUSDT",
     "summary": "[Paper Trading] BUY LONG [DOGEUSDT] TREND_PULLBACK_5M (EMA9>21 | RS @ $0.05912 (MC 53%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-ETHUSDT_09:08:26_STOP_LOSS",
-    "timestamp": "15/11/2026 09:08:26",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-ETHUSDT",
-    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 29.4 [STOP_LOSS] ➔ P&L $-0.01"
-  },
-  {
-    "id": "rsim_o_BINANCE-ETHUSDT_09:08:26",
-    "timestamp": "15/11/2026 09:08:26",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "ETHUSDT",
-    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] DOWNTREND_5M (EMA9<21 | RSI 38.4 @ $1823.72 (MC 65%)"
-  },
-  {
-    "id": "map_14/11/2026 16:09_GitLab API v4 Sincronizada (66 frentes)",
-    "timestamp": "14/11/2026 16:09",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (66 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (66 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_14/11/2026 07:55_Codeberg Forgejo Sincronizado (114 frentes...",
-    "timestamp": "14/11/2026 07:55",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (114 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (114 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_14/11/2026 07:25_Codeberg Forgejo Sincronizado (113 frentes...",
-    "timestamp": "14/11/2026 07:25",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (113 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (113 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_14/11/2026 07:25_GitLab API v4 Sincronizada (65 frentes)",
-    "timestamp": "14/11/2026 07:25",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (65 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (65 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_13/11/2026 20:37_Codeberg Forgejo Sincronizado (112 frentes...",
-    "timestamp": "13/11/2026 20:37",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (112 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (112 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "rsim_c_BINANCE-ETHUSDT_09:01:05_STOP_LOSS",
-    "timestamp": "15/11/2026 09:01:05",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-ETHUSDT",
-    "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.2x) [STOP_LOSS] ➔ P&L $-0.03"
-  },
-  {
-    "id": "rsim_o_BINANCE-ETHUSDT_09:01:05",
-    "timestamp": "15/11/2026 09:01:05",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "ETHUSDT",
-    "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 29.4 @ $1817.0 (MC 67%)"
-  },
-  {
-    "id": "in_14/11/2026 15:47_limitlessprojects/Go-Hybrid",
-    "timestamp": "14/11/2026 15:47",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid",
-    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_14/11/2026 15:44_limitlessprojects/Go-Hybrid#4478",
-    "timestamp": "14/11/2026 15:44",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4478",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4478) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_14/11/2026 15:39_Codeberg Forgejo Sincronizado (118 frentes...",
-    "timestamp": "14/11/2026 15:39",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (118 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (118 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "out_14/11/2026 15:09_limitlessprojects/Go-Hybrid#4475",
-    "timestamp": "14/11/2026 15:09",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4475",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4475) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_14/11/2026 15:08_limitlessprojects/Go-Hybrid#4473",
-    "timestamp": "14/11/2026 15:08",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4473",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4473) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_14/11/2026 14:56_limitlessprojects/Go-Hybrid",
-    "timestamp": "14/11/2026 14:56",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid",
-    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_14/11/2026 07:09_paraloom-labs/paraloom-core",
-    "timestamp": "14/11/2026 07:09",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core",
-    "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado: Sem necessidade de resposta"
   }
 ]
