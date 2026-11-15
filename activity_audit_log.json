@@ -2978,5 +2978,25 @@
     "platform": "Codeberg",
     "ref": "Codeberg Forgejo Sincronizado (123 frentes...",
     "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (123 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "rsim_c_BINANCE-BTCUSDT_06:40:26_STOP_LOSS",
+    "timestamp": "15/11/2026 06:40:26",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BTCUSDT",
+    "summary": "[Paper Trading] BUY LONG [BTCUSDT] BREAKOUT_5M (EMA9>21 | Vol 3.6x) [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_c_BINANCE-DOGEUSDT_06:36:08_STOP_LOSS",
+    "timestamp": "15/11/2026 06:36:08",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.6x [STOP_LOSS] ➔ P&L $-0.03"
   }
 ]
