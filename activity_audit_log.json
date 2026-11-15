@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794773557",
+    "timestamp": "15/11/2026 17:12:37",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "rsim_c_BINANCE-AVAXUSDT_17:12:22_STOP_LOSS",
     "timestamp": "15/11/2026 17:12:22",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BNBUSDT",
     "summary": "[Paper Trading] BUY LONG [BNBUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $597.5 (MC 70%)"
-  },
-  {
-    "id": "map_15/11/2026 07:50_Codeberg Forgejo Sincronizado (125 frentes...",
-    "timestamp": "15/11/2026 07:50",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (125 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (125 frentes...) ➔ Registrado no painel"
   }
 ]
