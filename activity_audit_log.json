@@ -1,5 +1,45 @@
 [
   {
+    "id": "in_16/11/2026 06:29_IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "timestamp": "16/11/2026 06:29",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "summary": "E-mail de entrada (IES-BoilerRoom/MoveVM-bytecode-ability-che...) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 06:23_IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
+    "timestamp": "16/11/2026 06:23",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
+    "summary": "E-mail de entrada (IES-BoilerRoom/tcp-bbrv3-pacing-verifier) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 06:11_IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "timestamp": "16/11/2026 06:11",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "summary": "E-mail de entrada (IES-BoilerRoom/MoveVM-bytecode-ability-che...) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 06:07_IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
+    "timestamp": "16/11/2026 06:07",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
+    "summary": "E-mail de entrada (IES-BoilerRoom/tcp-bbrv3-pacing-verifier) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "map_16/11/2026 20:14_GitLab API v4 Sincronizada (78 frentes)",
     "timestamp": "16/11/2026 20:14",
     "category": "SERVICE_MAPPED",
@@ -2958,45 +2998,5 @@
     "platform": "GitHub",
     "ref": "zhangjiayang6835-cyber/bounty-plaza#4365",
     "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4365) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 06:30_relayhop/sn-monetization-runtime#1392",
-    "timestamp": "16/11/2026 06:30",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "relayhop/sn-monetization-runtime#1392",
-    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1392) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 06:29_IES-BoilerRoom/MoveVM-bytecode-ability-che...",
-    "timestamp": "16/11/2026 06:29",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "IES-BoilerRoom/MoveVM-bytecode-ability-che...",
-    "summary": "E-mail de entrada (IES-BoilerRoom/MoveVM-bytecode-ability-che...) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 06:23_IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
-    "timestamp": "16/11/2026 06:23",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
-    "summary": "E-mail de entrada (IES-BoilerRoom/tcp-bbrv3-pacing-verifier) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 06:11_IES-BoilerRoom/MoveVM-bytecode-ability-che...",
-    "timestamp": "16/11/2026 06:11",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "IES-BoilerRoom/MoveVM-bytecode-ability-che...",
-    "summary": "E-mail de entrada (IES-BoilerRoom/MoveVM-bytecode-ability-che...) ➔ Analisado: Sem necessidade de resposta"
   }
 ]
