@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794795616",
+    "timestamp": "15/11/2026 23:20:16",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "rsim_c_BINANCE-AVAXUSDT_23:19:55_STOP_LOSS",
     "timestamp": "15/11/2026 23:19:55",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "paraloom-labs/paraloom-core#1609",
     "summary": "Serviço entregue (paraloom-labs/paraloom-core#1609) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4497_5",
-    "timestamp": "15/11 16:24",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4497",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4497) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
