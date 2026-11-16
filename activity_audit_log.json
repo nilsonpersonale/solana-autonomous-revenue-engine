@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794825750",
+    "timestamp": "16/11/2026 07:42:30",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1794825679",
     "timestamp": "16/11/2026 07:41:19",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "hanzoai/agents#64",
     "summary": "Resposta/Entrega de saída (hanzoai/agents#64) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:16_hanzoai/agents#65",
-    "timestamp": "15/11/2026 23:16",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#65",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#65) ➔ Código e proposta enviados"
   }
 ]
