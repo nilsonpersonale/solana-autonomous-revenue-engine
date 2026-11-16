@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 16:51",
+    "repo": "zhangjiayang6835-cyber/bounty-plaza",
+    "pr_number": 4368,
+    "pr_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4368#issuecomment-6927367743",
+    "deliverables": "[Bounty] [Wave 2 · Epoch 1: 25 × $1 USDC | 1,000-Slot Program] Continu...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4368)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 16:20",
     "repo": "WholeTroutMedia/protocol-conformance-relay",
     "pr_number": 5,
