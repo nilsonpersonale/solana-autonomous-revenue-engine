@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "16/11 00:20",
+    "repo": "crit-labs/crit",
+    "pr_number": 52,
+    "pr_url": "https://github.com/crit-labs/crit/issues/52#issuecomment-6906358094",
+    "deliverables": "[Bounty] Faster decode GEMVs for IQ1_S, IQ1_M and IQ2_*, bit for bit...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#52)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:20",
+    "repo": "relayhop/sn-monetization-runtime",
+    "pr_number": 1389,
+    "pr_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1389#issuecomment-6906351678",
+    "deliverables": "[radar] SN open bounty 2026-11-16T01:53...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1389)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 00:19",
     "repo": "relayhop/sn-monetization-runtime",
     "pr_number": 1376,
