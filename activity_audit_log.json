@@ -1,5 +1,85 @@
 [
   {
+    "id": "out_16/11/2026 01:58_zoo-apps/papers#8",
+    "timestamp": "16/11/2026 01:58",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#8",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#8) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:58_zoo-apps/papers#9",
+    "timestamp": "16/11/2026 01:58",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#9",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#9) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_16/11/2026 01:57_zoo-apps/gym",
+    "timestamp": "16/11/2026 01:57",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym",
+    "summary": "E-mail de entrada (zoo-apps/gym) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_15/11/2026 23:55_Ikalus1988/MisakaNet#5000",
+    "timestamp": "15/11/2026 23:55",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "Ikalus1988/MisakaNet#5000",
+    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#5000) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/papers#10",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#10",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#10) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/papers#11",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#11",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#11) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/gym#3",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym#3",
+    "summary": "Resposta/Entrega de saída (zoo-apps/gym#3) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/gym#4",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym#4",
+    "summary": "Resposta/Entrega de saída (zoo-apps/gym#4) ➔ Código e proposta enviados"
+  },
+  {
     "id": "out_16/11/2026 01:56_zoo-apps/gym#5",
     "timestamp": "16/11/2026 01:56",
     "category": "DELIVERY_OUT",
@@ -2918,85 +2998,5 @@
     "platform": "GitHub",
     "ref": "zoo-apps/papers#5",
     "summary": "Resposta/Entrega de saída (zoo-apps/papers#5) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:59_zoo-apps/papers#6",
-    "timestamp": "16/11/2026 01:59",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#6",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#6) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:58_zoo-apps/papers#7",
-    "timestamp": "16/11/2026 01:58",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#7",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#7) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:58_zoo-apps/papers#8",
-    "timestamp": "16/11/2026 01:58",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#8",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#8) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:58_zoo-apps/papers#9",
-    "timestamp": "16/11/2026 01:58",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#9",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#9) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:55_Ikalus1988/MisakaNet#5000",
-    "timestamp": "15/11/2026 23:55",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Ikalus1988/MisakaNet#5000",
-    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#5000) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 01:57_zoo-apps/gym",
-    "timestamp": "16/11/2026 01:57",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zoo-apps/gym",
-    "summary": "E-mail de entrada (zoo-apps/gym) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_16/11/2026 01:56_zoo-apps/papers#10",
-    "timestamp": "16/11/2026 01:56",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#10",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#10) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:56_zoo-apps/papers#11",
-    "timestamp": "16/11/2026 01:56",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#11",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#11) ➔ Código e proposta enviados"
   }
 ]
