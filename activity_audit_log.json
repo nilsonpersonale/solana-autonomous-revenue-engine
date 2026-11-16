@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794788062",
+    "timestamp": "15/11/2026 21:14:22",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "rsim_c_BINANCE-XRPUSDT_21:13:26_STOP_LOSS",
     "timestamp": "15/11/2026 21:13:26",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "Codeberg",
     "ref": "Codeberg Forgejo Sincronizado (129 frentes...",
     "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (129 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "rsim_c_BINANCE-AVAXUSDT_15:42:17_TIME_EXIT",
-    "timestamp": "15/11/2026 15:42:17",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 54. [TIME_EXIT] ➔ P&L $-0.00"
   }
 ]
