@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794797212",
-    "timestamp": "15/11/2026 23:46:52",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "out_15/11/2026 23:45_Ikalus1988/MisakaNet#5003",
     "timestamp": "15/11/2026 23:45",
     "category": "DELIVERY_OUT",
@@ -2998,5 +2988,15 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid",
     "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado e Respondido"
+  },
+  {
+    "id": "map_11/11/2026 23:13_GitLab API v4 Sincronizada (53 frentes)",
+    "timestamp": "11/11/2026 23:13",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (53 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (53 frentes)) ➔ Registrado no painel"
   }
 ]
