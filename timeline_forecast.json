@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 06:30",
+    "repo": "relayhop/sn-monetization-runtime",
+    "pr_number": 1392,
+    "pr_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1392#issuecomment-6912601050",
+    "deliverables": "[radar] SN open bounty 2026-11-16T09:28...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1392)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 05:09",
     "repo": "IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
     "pr_number": 1,
