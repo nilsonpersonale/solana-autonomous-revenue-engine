@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "16/11 00:19",
+    "repo": "relayhop/sn-monetization-runtime",
+    "pr_number": 1376,
+    "pr_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1376#issuecomment-6906331329",
+    "deliverables": "[radar] SN open bounty 2026-11-13T14:28...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1376)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:18",
+    "repo": "Ikalus1988/MisakaNet",
+    "pr_number": 4904,
+    "pr_url": "https://github.com/Ikalus1988/MisakaNet/issues/4904#issuecomment-6906328800",
+    "deliverables": "[Bounty] Answer the 3 linked question(s)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4904)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 00:16",
     "repo": "Ikalus1988/MisakaNet",
     "pr_number": 4905,
