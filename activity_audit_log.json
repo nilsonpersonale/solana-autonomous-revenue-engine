@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_16/11/2026 11:49_hanzoai/cloud",
+    "timestamp": "16/11/2026 11:49",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud",
+    "summary": "E-mail de entrada (hanzoai/cloud) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_16/11/2026 11:45_hanzoai/cloud",
     "timestamp": "16/11/2026 11:45",
     "category": "EMAIL_IN",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "SOLUSDT",
     "summary": "[Paper Trading] SELL SHORT [SOLUSDT] DOWNTREND_5M (EMA9<21 | RSI 35.1 @ $71.5 (MC 63%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_02:30:09",
-    "timestamp": "16/11/2026 02:30:09",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 42.0 @ $591.91 (MC 62%)"
   }
 ]
