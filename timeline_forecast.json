@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "16/11 13:31",
+    "repo": "Ikalus1988/MisakaNet",
+    "pr_number": 5118,
+    "pr_url": "https://github.com/Ikalus1988/MisakaNet/issues/5118#issuecomment-6922438263",
+    "deliverables": "[Bounty] Answer the 5 linked question(s)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#5118)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 13:31",
+    "repo": "Ikalus1988/MisakaNet",
+    "pr_number": 5119,
+    "pr_url": "https://github.com/Ikalus1988/MisakaNet/issues/5119#issuecomment-6922432808",
+    "deliverables": "[Bounty] Answer the 4 linked question(s)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#5119)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 13:29",
     "repo": "Ikalus1988/MisakaNet",
     "pr_number": 5120,
