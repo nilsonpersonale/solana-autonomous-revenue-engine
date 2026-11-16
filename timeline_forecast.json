@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 08:57",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4511,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4511#issuecomment-6915758678",
+    "deliverables": "[wildcard] Quarantine Go: delete I3 and make every seam a check-site...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "PROPOSTA COMENTADA (#4511)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 07:36",
     "repo": "alfrexo95/bounty-bot",
     "pr_number": 90,
