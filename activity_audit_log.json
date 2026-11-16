@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794787556",
-    "timestamp": "15/11/2026 21:05:56",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "rsim_c_BINANCE-LINKUSDT_21:04:58_STOP_LOSS",
     "timestamp": "15/11/2026 21:04:58",
     "category": "DELIVERY_OUT",
@@ -2998,5 +2988,15 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "AVAXUSDT",
     "summary": "[Paper Trading] BUY LONG [AVAXUSDT] TREND_PULLBACK_5M (EMA9>21 | RS @ $7.188 (MC 52%)"
+  },
+  {
+    "id": "rsim_c_BINANCE-BTCUSDT_15:40:53_TIME_EXIT",
+    "timestamp": "15/11/2026 15:40:53",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BTCUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 52.6 [TIME_EXIT] ➔ P&L $-0.00"
   }
 ]
