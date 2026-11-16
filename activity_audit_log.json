@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_16/11/2026 06:29_IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "timestamp": "16/11/2026 06:29",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "summary": "E-mail de entrada (IES-BoilerRoom/MoveVM-bytecode-ability-che...) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_16/11/2026 06:23_IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
     "timestamp": "16/11/2026 06:23",
     "category": "EMAIL_IN",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4475",
     "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4475) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_14/11/2026 15:08_limitlessprojects/Go-Hybrid#4473",
-    "timestamp": "14/11/2026 15:08",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4473",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4473) ➔ Código e proposta enviados"
   }
 ]
