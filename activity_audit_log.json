@@ -1,13 +1,43 @@
 [
   {
-    "id": "cloud_1794789447",
-    "timestamp": "15/11/2026 21:37:27",
+    "id": "rsim_c_BINANCE-SOLUSDT_21:40:03_STOP_LOSS",
+    "timestamp": "15/11/2026 21:40:03",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-SOLUSDT",
+    "summary": "[Paper Trading] BUY LONG [SOLUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_o_BINANCE-BTCUSDT_21:40:03",
+    "timestamp": "15/11/2026 21:40:03",
     "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
     "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BTCUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] BREAKDOWN_5M (EMA9<21 | RSI 40.0 @ $64839.42 (MC 48%)"
+  },
+  {
+    "id": "rsim_c_BINANCE-DOGEUSDT_21:39:21_STOP_LOSS",
+    "timestamp": "15/11/2026 21:39:21",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] BUY LONG [DOGEUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "rsim_o_BINANCE-LINKUSDT_21:39:21",
+    "timestamp": "15/11/2026 21:39:21",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 32. @ $9.18 (MC 52%)"
   },
   {
     "id": "rsim_c_BINANCE-ETHUSDT_21:37:13_STOP_LOSS",
@@ -2968,35 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-ETHUSDT",
     "summary": "[Paper Trading] BUY LONG [ETHUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.9x) [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-LINKUSDT_16:16:32",
-    "timestamp": "15/11/2026 16:16:32",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS @ $9.246 (MC 48%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_16:10:55_TAKE_PROFIT",
-    "timestamp": "15/11/2026 16:10:55",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [TAKE_PROFIT] ➔ P&L $+0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-AVAXUSDT_16:10:55",
-    "timestamp": "15/11/2026 16:10:55",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "AVAXUSDT",
-    "summary": "[Paper Trading] BUY LONG [AVAXUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.3x @ $7.26 (MC 56%)"
   }
 ]
