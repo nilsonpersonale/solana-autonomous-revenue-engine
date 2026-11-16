@@ -1,5 +1,295 @@
 [
   {
+    "id": "out_15/11/2026 23:14_onyx-dot-app/onyx#2281",
+    "timestamp": "15/11/2026 23:14",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "onyx-dot-app/onyx#2281",
+    "summary": "Resposta/Entrega de saída (onyx-dot-app/onyx#2281) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:14_WholeTroutMedia/protocol-conformance-relay...",
+    "timestamp": "15/11/2026 23:14",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "WholeTroutMedia/protocol-conformance-relay...",
+    "summary": "Resposta/Entrega de saída (WholeTroutMedia/protocol-conformance-relay...) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:13_WholeTroutMedia/protocol-conformance-relay...",
+    "timestamp": "15/11/2026 23:13",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "WholeTroutMedia/protocol-conformance-relay...",
+    "summary": "Resposta/Entrega de saída (WholeTroutMedia/protocol-conformance-relay...) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "rsim_c_BINANCE-XRPUSDT_23:15:24_STOP_LOSS",
+    "timestamp": "16/11/2026 23:15:24",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-XRPUSDT",
+    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] DOWNTREND_5M (EMA9<21 | RSI 45.5 [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_c_BINANCE-LINKUSDT_23:03:51_STOP_LOSS",
+    "timestamp": "16/11/2026 23:03:51",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 23. [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "out_15/11/2026 11:07_limitlessprojects/Go-Hybrid#4491",
+    "timestamp": "15/11/2026 11:07",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4491",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4491) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 10:47_limitlessprojects/Go-Hybrid#4489",
+    "timestamp": "15/11/2026 10:47",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4489",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4489) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_15/11/2026 10:23_GitLab API v4 Sincronizada (73 frentes)",
+    "timestamp": "15/11/2026 10:23",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (73 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (73 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_15/11/2026 00:17_Codeberg Forgejo Sincronizado (121 frentes...",
+    "timestamp": "15/11/2026 00:17",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (121 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (121 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "rsim_c_BINANCE-SOLUSDT_23:03:51_STOP_LOSS",
+    "timestamp": "16/11/2026 23:03:51",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-SOLUSDT",
+    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] BREAKDOWN_5M (EMA9<21 | RSI 22.7 [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "out_16/11/2026 00:55_zhangjiayang6835-cyber/bounty-plaza#4254",
+    "timestamp": "16/11/2026 00:55",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4254",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4254) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:54_zhangjiayang6835-cyber/bounty-plaza#4255",
+    "timestamp": "16/11/2026 00:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4255",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4255) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:54_zhangjiayang6835-cyber/bounty-plaza#4257",
+    "timestamp": "16/11/2026 00:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4257",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4257) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:54_relayhop/sn-monetization-runtime#1358",
+    "timestamp": "16/11/2026 00:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime#1358",
+    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1358) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:54_zhangjiayang6835-cyber/bounty-plaza#4269",
+    "timestamp": "16/11/2026 00:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4269",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4269) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:54_zhangjiayang6835-cyber/bounty-plaza#4268",
+    "timestamp": "16/11/2026 00:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4268",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4268) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 18:02_limitlessprojects/Go-Hybrid#4499",
+    "timestamp": "15/11/2026 18:02",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4499",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4499) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_15/11/2026 17:57_Codeberg Forgejo Sincronizado (130 frentes...",
+    "timestamp": "15/11/2026 17:57",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (130 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (130 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_15/11/2026 10:18_limitlessprojects/Go-Hybrid",
+    "timestamp": "15/11/2026 10:18",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_15/11/2026 10:11_limitlessprojects/Go-Hybrid#4488",
+    "timestamp": "15/11/2026 10:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4488",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4488) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_15/11/2026 08:51_GitLab API v4 Sincronizada (72 frentes)",
+    "timestamp": "15/11/2026 08:51",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (72 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (72 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_14/11/2026 22:45_GitLab API v4 Sincronizada (68 frentes)",
+    "timestamp": "14/11/2026 22:45",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (68 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (68 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_14/11/2026 17:08_paraloom-labs/paraloom-core",
+    "timestamp": "14/11/2026 17:08",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core",
+    "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_14/11/2026 17:08_limitlessprojects/Go-Hybrid",
+    "timestamp": "14/11/2026 17:08",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "map_14/11/2026 16:40_Codeberg Forgejo Sincronizado (119 frentes...",
+    "timestamp": "14/11/2026 16:40",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (119 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (119 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_14/11/2026 16:09_GitLab API v4 Sincronizada (66 frentes)",
+    "timestamp": "14/11/2026 16:09",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (66 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (66 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_14/11/2026 15:47_limitlessprojects/Go-Hybrid",
+    "timestamp": "14/11/2026 15:47",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_14/11/2026 15:44_limitlessprojects/Go-Hybrid#4478",
+    "timestamp": "14/11/2026 15:44",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4478",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4478) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_14/11/2026 15:39_Codeberg Forgejo Sincronizado (118 frentes...",
+    "timestamp": "14/11/2026 15:39",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (118 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (118 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "out_14/11/2026 15:09_limitlessprojects/Go-Hybrid#4475",
     "timestamp": "14/11/2026 15:09",
     "category": "DELIVERY_OUT",
@@ -2708,295 +2998,5 @@
     "platform": "GitHub",
     "ref": "hanzoai/agents#62",
     "summary": "Resposta/Entrega de saída (hanzoai/agents#62) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:17_hanzoai/agents#63",
-    "timestamp": "15/11/2026 23:17",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#63",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#63) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:16_hanzoai/agents#64",
-    "timestamp": "15/11/2026 23:16",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#64",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#64) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:16_hanzoai/agents#65",
-    "timestamp": "15/11/2026 23:16",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#65",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#65) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:16_hanzoai/agents#66",
-    "timestamp": "15/11/2026 23:16",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#66",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#66) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_23:15:24_STOP_LOSS",
-    "timestamp": "15/11/2026 23:15:24",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] DOWNTREND_5M (EMA9<21 | RSI 43. [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-XRPUSDT_23:15:24_STOP_LOSS",
-    "timestamp": "15/11/2026 23:15:24",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-XRPUSDT",
-    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] DOWNTREND_5M (EMA9<21 | RSI 45.5 [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "out_15/11/2026 23:14_onyx-dot-app/onyx#2281",
-    "timestamp": "15/11/2026 23:14",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "onyx-dot-app/onyx#2281",
-    "summary": "Resposta/Entrega de saída (onyx-dot-app/onyx#2281) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:14_WholeTroutMedia/protocol-conformance-relay...",
-    "timestamp": "15/11/2026 23:14",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "WholeTroutMedia/protocol-conformance-relay...",
-    "summary": "Resposta/Entrega de saída (WholeTroutMedia/protocol-conformance-relay...) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:13_WholeTroutMedia/protocol-conformance-relay...",
-    "timestamp": "15/11/2026 23:13",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "WholeTroutMedia/protocol-conformance-relay...",
-    "summary": "Resposta/Entrega de saída (WholeTroutMedia/protocol-conformance-relay...) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_23:03:51_STOP_LOSS",
-    "timestamp": "15/11/2026 23:03:51",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 23. [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-SOLUSDT_23:03:51_STOP_LOSS",
-    "timestamp": "15/11/2026 23:03:51",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-SOLUSDT",
-    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] BREAKDOWN_5M (EMA9<21 | RSI 22.7 [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-LINKUSDT_23:03:51",
-    "timestamp": "15/11/2026 23:03:51",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "LINKUSDT",
-    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] DOWNTREND_5M (EMA9<21 | RSI 43. @ $9.178 (MC 59%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-AVAXUSDT_23:03:51",
-    "timestamp": "15/11/2026 23:03:51",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 39. @ $7.195 (MC 57%)"
-  },
-  {
-    "id": "out_15/11/2026 11:07_limitlessprojects/Go-Hybrid#4491",
-    "timestamp": "15/11/2026 11:07",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4491",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4491) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 10:47_limitlessprojects/Go-Hybrid#4489",
-    "timestamp": "15/11/2026 10:47",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4489",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4489) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_15/11/2026 10:23_GitLab API v4 Sincronizada (73 frentes)",
-    "timestamp": "15/11/2026 10:23",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (73 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (73 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_15/11/2026 00:17_Codeberg Forgejo Sincronizado (121 frentes...",
-    "timestamp": "15/11/2026 00:17",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (121 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (121 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_11/11/2026 13:40_Codeberg Forgejo Sincronizado (80 frentes)",
-    "timestamp": "11/11/2026 13:40",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (80 frentes)",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (80 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "out_11/11/2026 13:10_[Radicle] radicle-job (rad:z2UcCU)",
-    "timestamp": "11/11/2026 13:10",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Radicle",
-    "ref": "[Radicle] radicle-job (rad:z2UcCU)",
-    "summary": "Resposta/Entrega de saída ([Radicle] radicle-job (rad:z2UcCU)) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_11/11/2026 13:10_[Radicle] radicle-infra (rad:z254T5)",
-    "timestamp": "11/11/2026 13:10",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Radicle",
-    "ref": "[Radicle] radicle-infra (rad:z254T5)",
-    "summary": "Resposta/Entrega de saída ([Radicle] radicle-infra (rad:z254T5)) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_11/11/2026 13:10_[Bitbucket] atlassian/atlassian-refapp",
-    "timestamp": "11/11/2026 13:10",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Bitbucket",
-    "ref": "[Bitbucket] atlassian/atlassian-refapp",
-    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-refapp) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_11/11/2026 13:10_[Bitbucket] atlassian/atlassian-plugins",
-    "timestamp": "11/11/2026 13:10",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "Bitbucket",
-    "ref": "[Bitbucket] atlassian/atlassian-plugins",
-    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-plugins) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "POLYMARKET-GROK-ZL00pQ0UcQ-2026-11-15 22",
-    "timestamp": "2026-11-15 22:41:13",
-    "type": "SERVICO_MAPEADO",
-    "portal": "Polymarket",
-    "repo": "Polymarket/CRYPTO",
-    "summary": "🎯 [Grok/Argona Survival Bot] Assimetria detectada: 'will bitcoin drp below 16.5 k by eoy 2026...' | BUY YES @ q=7% vs Fair p=16% (Edge +8.27% | Kelly 3.14%)",
-    "status_action": "Auditado pelos 6 Agentes (HOLT->BRAM->ILSA->KETT->RIGO->TESS) • Estratégia: SPREAD ENGINE (CLOB MARKET MAKER + KELLY)",
-    "url": "https://manifold.markets/TEJASVA/will-bitcoin-drp-below-165-k-by-eoy"
-  },
-  {
-    "id": "out_15/11/2026 18:02_limitlessprojects/Go-Hybrid#4499",
-    "timestamp": "15/11/2026 18:02",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4499",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4499) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_15/11/2026 17:57_Codeberg Forgejo Sincronizado (130 frentes...",
-    "timestamp": "15/11/2026 17:57",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (130 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (130 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "in_15/11/2026 10:18_limitlessprojects/Go-Hybrid",
-    "timestamp": "15/11/2026 10:18",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid",
-    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_15/11/2026 10:11_limitlessprojects/Go-Hybrid#4488",
-    "timestamp": "15/11/2026 10:11",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4488",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4488) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_15/11/2026 08:51_GitLab API v4 Sincronizada (72 frentes)",
-    "timestamp": "15/11/2026 08:51",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (72 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (72 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_14/11/2026 22:45_GitLab API v4 Sincronizada (68 frentes)",
-    "timestamp": "14/11/2026 22:45",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (68 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (68 frentes)) ➔ Registrado no painel"
   }
 ]
