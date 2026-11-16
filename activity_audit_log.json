@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_16/11/2026 06:11_IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "timestamp": "16/11/2026 06:11",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "summary": "E-mail de entrada (IES-BoilerRoom/MoveVM-bytecode-ability-che...) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_16/11/2026 06:07_IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
     "timestamp": "16/11/2026 06:07",
     "category": "EMAIL_IN",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid",
     "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "map_14/11/2026 09:25_Codeberg Forgejo Sincronizado (115 frentes...",
-    "timestamp": "14/11/2026 09:25",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (115 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (115 frentes...) ➔ Registrado no painel"
   }
 ]
