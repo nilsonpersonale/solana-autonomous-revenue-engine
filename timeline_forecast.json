@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "15/11 23:51",
+    "repo": "Tyaoo/picker",
+    "pr_number": 1562,
+    "pr_url": "https://github.com/Tyaoo/picker/issues/1562#issuecomment-6905946186",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1562)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "15/11 23:51",
+    "repo": "alfrexo95/bounty-bot",
+    "pr_number": 85,
+    "pr_url": "https://github.com/alfrexo95/bounty-bot/issues/85#issuecomment-6905938379",
+    "deliverables": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#85)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "15/11 23:45",
     "repo": "Ikalus1988/MisakaNet",
     "pr_number": 5003,
