@@ -1,5 +1,65 @@
 [
   {
+    "id": "out_15/11/2026 23:17_hanzoai/agents#63",
+    "timestamp": "15/11/2026 23:17",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/agents#63",
+    "summary": "Resposta/Entrega de saída (hanzoai/agents#63) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "rsim_c_BINANCE-DOGEUSDT_08:02:12_STOP_LOSS",
+    "timestamp": "16/11/2026 08:02:12",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-DOGEUSDT",
+    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] DOWNTREND_5M (EMA9<21 | RSI 50. [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "rsim_c_BINANCE-AVAXUSDT_08:02:12_STOP_LOSS",
+    "timestamp": "16/11/2026 08:02:12",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 50. [STOP_LOSS] ➔ P&L $-0.02"
+  },
+  {
+    "id": "out_15/11/2026 23:16_hanzoai/agents#64",
+    "timestamp": "15/11/2026 23:16",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/agents#64",
+    "summary": "Resposta/Entrega de saída (hanzoai/agents#64) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:16_hanzoai/agents#65",
+    "timestamp": "15/11/2026 23:16",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/agents#65",
+    "summary": "Resposta/Entrega de saída (hanzoai/agents#65) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:16_hanzoai/agents#66",
+    "timestamp": "15/11/2026 23:16",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/agents#66",
+    "summary": "Resposta/Entrega de saída (hanzoai/agents#66) ➔ Código e proposta enviados"
+  },
+  {
     "id": "rsim_o_BINANCE-SOLUSDT_08:00:49",
     "timestamp": "16/11/2026 08:00:49",
     "category": "SERVICE_MAPPED",
@@ -2938,65 +2998,5 @@
     "platform": "GitHub",
     "ref": "zhangjiayang6835-cyber/bounty-plaza#4338",
     "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4338) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:17_zhangjiayang6835-cyber/bounty-plaza#4340",
-    "timestamp": "15/11/2026 23:17",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4340",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4340) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:17_zhangjiayang6835-cyber/bounty-plaza#4341",
-    "timestamp": "15/11/2026 23:17",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4341",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4341) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:17_hanzoai/agents#62",
-    "timestamp": "15/11/2026 23:17",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#62",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#62) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:17_hanzoai/agents#63",
-    "timestamp": "15/11/2026 23:17",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#63",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#63) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:16_hanzoai/agents#64",
-    "timestamp": "15/11/2026 23:16",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#64",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#64) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:16_hanzoai/agents#65",
-    "timestamp": "15/11/2026 23:16",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents#65",
-    "summary": "Resposta/Entrega de saída (hanzoai/agents#65) ➔ Código e proposta enviados"
   }
 ]
