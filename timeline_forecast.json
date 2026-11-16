@@ -1,5 +1,47 @@
 [
   {
+    "submitted_at": "16/11 00:03",
+    "repo": "spl1ce0/spl1ceAI",
+    "pr_number": 5,
+    "pr_url": "https://github.com/spl1ce0/spl1ceAI/issues/5#issuecomment-6906109270",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#5)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:03",
+    "repo": "Ikalus1988/MisakaNet",
+    "pr_number": 4996,
+    "pr_url": "https://github.com/Ikalus1988/MisakaNet/issues/4996#issuecomment-6906100829",
+    "deliverables": "[Bounty] Answer the 7 linked question(s)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4996)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:03",
+    "repo": "Ikalus1988/MisakaNet",
+    "pr_number": 5002,
+    "pr_url": "https://github.com/Ikalus1988/MisakaNet/issues/5002#issuecomment-6906098500",
+    "deliverables": "[Bounty] Answer the 2 linked question(s)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#5002)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 00:01",
     "repo": "MrDecryptDecipher/2026-04-monetrix-submissions",
     "pr_number": 6,
