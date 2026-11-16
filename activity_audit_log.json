@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794830252",
+    "timestamp": "16/11/2026 08:57:32",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1794830168",
     "timestamp": "16/11/2026 08:56:08",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "hanzoai/ml#41",
     "summary": "Resposta/Entrega de saída (hanzoai/ml#41) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_15/11/2026 11:23_GitLab API v4 Sincronizada (74 frentes)",
-    "timestamp": "15/11/2026 11:23",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (74 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (74 frentes)) ➔ Registrado no painel"
   }
 ]
