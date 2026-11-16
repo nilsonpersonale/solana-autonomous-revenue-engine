@@ -2988,5 +2988,15 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BNBUSDT",
     "summary": "[Paper Trading] SELL SHORT [BNBUSDT] DOWNTREND_5M (EMA9<21 | RSI 42.0 @ $591.91 (MC 62%)"
+  },
+  {
+    "id": "rsim_c_BINANCE-BTCUSDT_02:23:18_STOP_LOSS",
+    "timestamp": "16/11/2026 02:23:18",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-BTCUSDT",
+    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 37.1 [STOP_LOSS] ➔ P&L $-0.01"
   }
 ]

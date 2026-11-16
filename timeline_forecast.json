@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 11:17",
+    "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+    "pr_number": 1410,
+    "pr_url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1410#issuecomment-6918958526",
+    "deliverables": "[BOUNTY] Suggestion #1325...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1410)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 08:57",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4511,
