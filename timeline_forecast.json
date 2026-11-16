@@ -1,5 +1,47 @@
 [
   {
+    "submitted_at": "16/11 15:23",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4513,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4513#issuecomment-6925211479",
+    "deliverables": "[soundness] hy-syntax(lexer): non-UTF-8 byte escapes (\"\\xff\", \"\\377\") ...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4513)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 15:23",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4515,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4515#issuecomment-6925206780",
+    "deliverables": "[soundness] runtime/go: four fns argued SMALL (≤1 KiB, guard 1024) MEA...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4515)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 15:23",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4517,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4517#issuecomment-6925201870",
+    "deliverables": "[tooling] hyb build fails with HYB-E9001 on any non-1.99.0 rustc even ...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4517)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 13:31",
     "repo": "Ikalus1988/MisakaNet",
     "pr_number": 5118,

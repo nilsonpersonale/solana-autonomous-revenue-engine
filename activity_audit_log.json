@@ -1,5 +1,85 @@
 [
   {
+    "id": "in_16/11/2026 00:47_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 00:47",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 00:47_hellonearportal-dotcom/nearportal-demo-tas...",
+    "timestamp": "16/11/2026 00:47",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hellonearportal-dotcom/nearportal-demo-tas...",
+    "summary": "Resposta/Entrega de saída (hellonearportal-dotcom/nearportal-demo-tas...) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:47_zhangjiayang6835-cyber/bounty-plaza#4289",
+    "timestamp": "16/11/2026 00:47",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4289",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4289) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:47_zhangjiayang6835-cyber/bounty-plaza#4301",
+    "timestamp": "16/11/2026 00:47",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4301",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4301) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:46_zhangjiayang6835-cyber/bounty-plaza#4300",
+    "timestamp": "16/11/2026 00:46",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4300",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4300) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:46_zhangjiayang6835-cyber/bounty-plaza#4303",
+    "timestamp": "16/11/2026 00:46",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4303",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4303) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:46_zhangjiayang6835-cyber/bounty-plaza#4304",
+    "timestamp": "16/11/2026 00:46",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4304",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4304) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:46_relayhop/sn-monetization-runtime#1375",
+    "timestamp": "16/11/2026 00:46",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime#1375",
+    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1375) ➔ Código e proposta enviados"
+  },
+  {
     "id": "out_16/11/2026 00:45_freedom-winds/BountyScout#1382",
     "timestamp": "16/11/2026 00:45",
     "category": "DELIVERY_OUT",
@@ -2918,85 +2998,5 @@
     "platform": "GitLab",
     "ref": "[GitLab] gitlab-com/gl-security/product-se...",
     "summary": "Resposta/Entrega de saída ([GitLab] gitlab-com/gl-security/product-se...) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:48_[GitLab] blazephoenix-group/dex",
-    "timestamp": "16/11/2026 00:48",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitLab",
-    "ref": "[GitLab] blazephoenix-group/dex",
-    "summary": "Resposta/Entrega de saída ([GitLab] blazephoenix-group/dex) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:48_[GitLab] OpenMW/openmw",
-    "timestamp": "16/11/2026 00:48",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitLab",
-    "ref": "[GitLab] OpenMW/openmw",
-    "summary": "Resposta/Entrega de saída ([GitLab] OpenMW/openmw) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 00:47_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "16/11/2026 00:47",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_16/11/2026 00:47_hellonearportal-dotcom/nearportal-demo-tas...",
-    "timestamp": "16/11/2026 00:47",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hellonearportal-dotcom/nearportal-demo-tas...",
-    "summary": "Resposta/Entrega de saída (hellonearportal-dotcom/nearportal-demo-tas...) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:47_zhangjiayang6835-cyber/bounty-plaza#4289",
-    "timestamp": "16/11/2026 00:47",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4289",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4289) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:47_zhangjiayang6835-cyber/bounty-plaza#4301",
-    "timestamp": "16/11/2026 00:47",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4301",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4301) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:46_zhangjiayang6835-cyber/bounty-plaza#4300",
-    "timestamp": "16/11/2026 00:46",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4300",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4300) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:46_zhangjiayang6835-cyber/bounty-plaza#4303",
-    "timestamp": "16/11/2026 00:46",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4303",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4303) ➔ Código e proposta enviados"
   }
 ]
