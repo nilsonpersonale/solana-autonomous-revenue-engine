@@ -1,5 +1,135 @@
 [
   {
+    "id": "out_16/11/2026 00:52_zhangjiayang6835-cyber/bounty-plaza#4270",
+    "timestamp": "16/11/2026 00:52",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4270",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4270) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:52_relayhop/sn-monetization-runtime#1359",
+    "timestamp": "16/11/2026 00:52",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime#1359",
+    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1359) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:52_relayhop/sn-monetization-runtime#1360",
+    "timestamp": "16/11/2026 00:52",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime#1360",
+    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1360) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:52_relayhop/sn-monetization-runtime#1361",
+    "timestamp": "16/11/2026 00:52",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime#1361",
+    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1361) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "rsim_o_BINANCE-SOLUSDT_05:10:46",
+    "timestamp": "16/11/2026 05:10:46",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "SOLUSDT",
+    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] DOWNTREND_5M (EMA9<21 | RSI 44.4 @ $71.0 (MC 64%)"
+  },
+  {
+    "id": "out_16/11/2026 00:51_relayhop/sn-monetization-runtime#1362",
+    "timestamp": "16/11/2026 00:51",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime#1362",
+    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1362) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:51_relayhop/sn-monetization-runtime#1364",
+    "timestamp": "16/11/2026 00:51",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime#1364",
+    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1364) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_15/11/2026 08:20_GitLab API v4 Sincronizada (71 frentes)",
+    "timestamp": "15/11/2026 08:20",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (71 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (71 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_15/11/2026 07:50_Codeberg Forgejo Sincronizado (125 frentes...",
+    "timestamp": "15/11/2026 07:50",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (125 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (125 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "out_16/11/2026 05:09_IES-BoilerRoom/tcp-bbrv3-pacing-verifier#1",
+    "timestamp": "16/11/2026 05:09",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/tcp-bbrv3-pacing-verifier#1",
+    "summary": "Resposta/Entrega de saída (IES-BoilerRoom/tcp-bbrv3-pacing-verifier#1) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 05:09_IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "timestamp": "16/11/2026 05:09",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "summary": "Resposta/Entrega de saída (IES-BoilerRoom/MoveVM-bytecode-ability-che...) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 05:08_IES-BoilerRoom/tcp-bbrv3-pacing-verifier#2",
+    "timestamp": "16/11/2026 05:08",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/tcp-bbrv3-pacing-verifier#2",
+    "summary": "Resposta/Entrega de saída (IES-BoilerRoom/tcp-bbrv3-pacing-verifier#2) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 05:08_IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "timestamp": "16/11/2026 05:08",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/MoveVM-bytecode-ability-che...",
+    "summary": "Resposta/Entrega de saída (IES-BoilerRoom/MoveVM-bytecode-ability-che...) ➔ Código e proposta enviados"
+  },
+  {
     "id": "map_15/11/2026 06:50_Codeberg Forgejo Sincronizado (123 frentes...",
     "timestamp": "15/11/2026 06:50",
     "category": "SERVICE_MAPPED",
@@ -2868,135 +2998,5 @@
     "platform": "GitHub",
     "ref": "paraloom-labs/paraloom-core",
     "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "map_13/11/2026 20:37_Codeberg Forgejo Sincronizado (112 frentes...",
-    "timestamp": "13/11/2026 20:37",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (112 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (112 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "out_13/11/2026 20:12_limitlessprojects/Go-Hybrid#4446",
-    "timestamp": "13/11/2026 20:12",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4446",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4446) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_13/11/2026 20:07_GitLab API v4 Sincronizada (63 frentes)",
-    "timestamp": "13/11/2026 20:07",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (63 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (63 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "out_13/11/2026 19:07_limitlessprojects/Go-Hybrid#4444",
-    "timestamp": "13/11/2026 19:07",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4444",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4444) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_13/11/2026 18:36_Codeberg Forgejo Sincronizado (111 frentes...",
-    "timestamp": "13/11/2026 18:36",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (111 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (111 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "out_16/11/2026 00:52_zhangjiayang6835-cyber/bounty-plaza#4270",
-    "timestamp": "16/11/2026 00:52",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4270",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4270) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:52_relayhop/sn-monetization-runtime#1359",
-    "timestamp": "16/11/2026 00:52",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "relayhop/sn-monetization-runtime#1359",
-    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1359) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:52_relayhop/sn-monetization-runtime#1360",
-    "timestamp": "16/11/2026 00:52",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "relayhop/sn-monetization-runtime#1360",
-    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1360) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:52_relayhop/sn-monetization-runtime#1361",
-    "timestamp": "16/11/2026 00:52",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "relayhop/sn-monetization-runtime#1361",
-    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1361) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:51_relayhop/sn-monetization-runtime#1362",
-    "timestamp": "16/11/2026 00:51",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "relayhop/sn-monetization-runtime#1362",
-    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1362) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:51_relayhop/sn-monetization-runtime#1364",
-    "timestamp": "16/11/2026 00:51",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "relayhop/sn-monetization-runtime#1364",
-    "summary": "Resposta/Entrega de saída (relayhop/sn-monetization-runtime#1364) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_15/11/2026 08:20_GitLab API v4 Sincronizada (71 frentes)",
-    "timestamp": "15/11/2026 08:20",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (71 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (71 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_15/11/2026 07:50_Codeberg Forgejo Sincronizado (125 frentes...",
-    "timestamp": "15/11/2026 07:50",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (125 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (125 frentes...) ➔ Registrado no painel"
   }
 ]
