@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 04:20",
+    "repo": "ariahendrawan-sudo/project-a",
+    "pr_number": 28,
+    "pr_url": "https://github.com/ariahendrawan-sudo/project-a/issues/28#issuecomment-6910088430",
+    "deliverables": "Bounty Scout — 2026-11-16...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#28)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 02:10",
     "repo": "hanzoai/cloud",
     "pr_number": 13,
