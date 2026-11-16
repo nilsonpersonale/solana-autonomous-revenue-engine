@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_16/11/2026 06:44_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 06:44",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_16/11/2026 06:42_zhangjiayang6835-cyber/bounty-plaza",
     "timestamp": "16/11/2026 06:42",
     "category": "EMAIL_IN",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "paraloom-labs/paraloom-core",
     "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_14/11/2026 17:08_limitlessprojects/Go-Hybrid",
-    "timestamp": "14/11/2026 17:08",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid",
-    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
   }
 ]
