@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_16/11/2026 04:42_hanzoai/cloud",
+    "timestamp": "16/11/2026 04:42",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud",
+    "summary": "E-mail de entrada (hanzoai/cloud) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_16/11/2026 04:42_zoo-apps/papers",
     "timestamp": "16/11/2026 04:42",
     "category": "EMAIL_IN",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "freedom-winds/BountyScout#1233",
     "summary": "Resposta/Entrega de saída (freedom-winds/BountyScout#1233) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 14:42_limitlessprojects/Go-Hybrid#4495",
-    "timestamp": "15/11/2026 14:42",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4495",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4495) ➔ Código e proposta enviados"
   }
 ]
