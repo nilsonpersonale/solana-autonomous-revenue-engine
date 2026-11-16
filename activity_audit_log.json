@@ -1,5 +1,25 @@
 [
   {
+    "id": "rsim_c_BINANCE-AVAXUSDT_21:26:10_TAKE_PROFIT",
+    "timestamp": "15/11/2026 21:26:10",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 46. [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_o_BINANCE-AVAXUSDT_21:26:10",
+    "timestamp": "15/11/2026 21:26:10",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 51. @ $7.223 (MC 46%)"
+  },
+  {
     "id": "rsim_c_BINANCE-SOLUSDT_21:22:37_STOP_LOSS",
     "timestamp": "15/11/2026 21:22:37",
     "category": "DELIVERY_OUT",
@@ -2978,25 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-AVAXUSDT",
     "summary": "[Paper Trading] BUY LONG [AVAXUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [TAKE_PROFIT] ➔ P&L $+0.01"
-  },
-  {
-    "id": "rsim_c_BINANCE-ETHUSDT_16:10:11_TAKE_PROFIT",
-    "timestamp": "15/11/2026 16:10:11",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-ETHUSDT",
-    "summary": "[Paper Trading] BUY LONG [ETHUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [TAKE_PROFIT] ➔ P&L $+0.01"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_16:10:11",
-    "timestamp": "15/11/2026 16:10:11",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 4.1x) @ $593.08 (MC 58%)"
   }
 ]
