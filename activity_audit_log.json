@@ -2978,25 +2978,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid",
     "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "map_14/11/2026 09:25_Codeberg Forgejo Sincronizado (115 frentes...",
-    "timestamp": "14/11/2026 09:25",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (115 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (115 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_14/11/2026 07:55_Codeberg Forgejo Sincronizado (114 frentes...",
-    "timestamp": "14/11/2026 07:55",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (114 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (114 frentes...) ➔ Registrado no painel"
   }
 ]
