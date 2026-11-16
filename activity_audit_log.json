@@ -1,5 +1,75 @@
 [
   {
+    "id": "out_14/11/2026 03:58_paraloom-labs/paraloom-core#1604",
+    "timestamp": "14/11/2026 03:58",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1604",
+    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1604) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_14/11/2026 02:48_limitlessprojects/Go-Hybrid#4464",
+    "timestamp": "14/11/2026 02:48",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4464",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4464) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_14/11/2026 02:46_limitlessprojects/Go-Hybrid#4462",
+    "timestamp": "14/11/2026 02:46",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4462",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4462) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_14/11/2026 02:29_limitlessprojects/Go-Hybrid#4460",
+    "timestamp": "14/11/2026 02:29",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4460",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4460) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:15_Ikalus1988/MisakaNet#4488",
+    "timestamp": "16/11/2026 00:15",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "Ikalus1988/MisakaNet#4488",
+    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#4488) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_13/11/2026 17:50_limitlessprojects/Go-Hybrid#4442",
+    "timestamp": "13/11/2026 17:50",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4442",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4442) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_13/11/2026 17:35_Codeberg Forgejo Sincronizado (109 frentes...",
+    "timestamp": "13/11/2026 17:35",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (109 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (109 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "map_15/11/2026 12:24_Codeberg Forgejo Sincronizado (126 frentes...",
     "timestamp": "15/11/2026 12:24",
     "category": "SERVICE_MAPPED",
@@ -2928,75 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-BNBUSDT",
     "summary": "[Paper Trading] BUY LONG [BNBUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_o_BINANCE-AVAXUSDT_20:20:07",
-    "timestamp": "15/11/2026 20:20:07",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 34. @ $7.215 (MC 52%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-LINKUSDT_20:20:07",
-    "timestamp": "15/11/2026 20:20:07",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "LINKUSDT",
-    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 38. @ $9.226 (MC 46%)"
-  },
-  {
-    "id": "out_14/11/2026 03:58_paraloom-labs/paraloom-core#1604",
-    "timestamp": "14/11/2026 03:58",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1604",
-    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1604) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_14/11/2026 02:48_limitlessprojects/Go-Hybrid#4464",
-    "timestamp": "14/11/2026 02:48",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4464",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4464) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_14/11/2026 02:46_limitlessprojects/Go-Hybrid#4462",
-    "timestamp": "14/11/2026 02:46",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4462",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4462) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_14/11/2026 02:29_limitlessprojects/Go-Hybrid#4460",
-    "timestamp": "14/11/2026 02:29",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4460",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4460) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_13/11/2026 17:50_limitlessprojects/Go-Hybrid#4442",
-    "timestamp": "13/11/2026 17:50",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4442",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4442) ➔ Código e proposta enviados"
   }
 ]
