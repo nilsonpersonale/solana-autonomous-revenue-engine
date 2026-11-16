@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "15/11 23:57",
+    "repo": "Ikalus1988/MisakaNet",
+    "pr_number": 4998,
+    "pr_url": "https://github.com/Ikalus1988/MisakaNet/issues/4998#issuecomment-6906018366",
+    "deliverables": "[Bounty] Answer the 4 linked question(s)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4998)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "15/11 23:55",
     "repo": "Ikalus1988/MisakaNet",
     "pr_number": 5000,
