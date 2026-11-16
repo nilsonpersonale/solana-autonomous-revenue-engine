@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794833865",
-    "timestamp": "16/11/2026 09:57:45",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "out_16/11/2026 02:10_hanzoai/cloud#13",
     "timestamp": "16/11/2026 02:10",
     "category": "DELIVERY_OUT",
@@ -2998,5 +2988,15 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BTCUSDT",
     "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 37.1 @ $64679.28 (MC 63%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-XRPUSDT_02:16:04",
+    "timestamp": "16/11/2026 02:16:04",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "XRPUSDT",
+    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] DOWNTREND_5M (EMA9<21 | RSI 42.2 @ $0.956 (MC 65%)"
   }
 ]
