@@ -2988,15 +2988,5 @@
     "platform": "Codeberg",
     "ref": "Codeberg Forgejo Sincronizado (110 frentes...",
     "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (110 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "rsim_c_BINANCE-AVAXUSDT_20:28:37_STOP_LOSS",
-    "timestamp": "15/11/2026 20:28:37",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 42. [STOP_LOSS] ➔ P&L $-0.01"
   }
 ]
