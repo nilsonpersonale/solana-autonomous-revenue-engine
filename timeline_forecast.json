@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 20:12",
+    "repo": "hanzoai/vfs",
+    "pr_number": 44,
+    "pr_url": "https://github.com/hanzoai/vfs/issues/44#issuecomment-6932207890",
+    "deliverables": "Audit redundant requests across host, gofer and S3 (CETOFS)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#44)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 18:34",
     "repo": "alfrexo95/bounty-bot",
     "pr_number": 92,
