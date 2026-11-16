@@ -1,5 +1,47 @@
 [
   {
+    "submitted_at": "16/11 00:10",
+    "repo": "bshelby88/raen-bounties",
+    "pr_number": 18,
+    "pr_url": "https://github.com/bshelby88/raen-bounties/issues/18#issuecomment-6906208287",
+    "deliverables": "BOUNTY-05: Buyer script — real $0.05 settle on royal-ruby (EIP-3009 tw...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#18)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:10",
+    "repo": "bshelby88/raen-bounties",
+    "pr_number": 19,
+    "pr_url": "https://github.com/bshelby88/raen-bounties/issues/19#issuecomment-6906205714",
+    "deliverables": "BOUNTY-06: Copilot/Cursor extension that surfaces RAEN SKUs in the IDE...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#19)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:10",
+    "repo": "bshelby88/raen-bounties",
+    "pr_number": 20,
+    "pr_url": "https://github.com/bshelby88/raen-bounties/issues/20#issuecomment-6906202703",
+    "deliverables": "BOUNTY-07: Test suite for the settlement-collector claim-code flow (RA...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#20)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 00:05",
     "repo": "Ikalus1988/MisakaNet",
     "pr_number": 4907,
