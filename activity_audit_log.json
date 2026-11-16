@@ -1,13 +1,43 @@
 [
   {
-    "id": "cloud_1794821492",
-    "timestamp": "16/11/2026 06:31:32",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+    "id": "out_16/11/2026 06:34_zhangjiayang6835-cyber/bounty-plaza#4363",
+    "timestamp": "16/11/2026 06:34",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4363",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4363) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 06:33_zhangjiayang6835-cyber/bounty-plaza#4364",
+    "timestamp": "16/11/2026 06:33",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4364",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4364) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 06:33_zhangjiayang6835-cyber/bounty-plaza#4366",
+    "timestamp": "16/11/2026 06:33",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4366",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4366) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 06:33_zhangjiayang6835-cyber/bounty-plaza#4365",
+    "timestamp": "16/11/2026 06:33",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4365",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4365) ➔ Código e proposta enviados"
   },
   {
     "id": "out_16/11/2026 06:30_relayhop/sn-monetization-runtime#1392",
@@ -2968,35 +2998,5 @@
     "platform": "Codeberg",
     "ref": "Codeberg Forgejo Sincronizado (119 frentes...",
     "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (119 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_14/11/2026 16:09_GitLab API v4 Sincronizada (66 frentes)",
-    "timestamp": "14/11/2026 16:09",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (66 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (66 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "in_14/11/2026 15:47_limitlessprojects/Go-Hybrid",
-    "timestamp": "14/11/2026 15:47",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid",
-    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_14/11/2026 15:44_limitlessprojects/Go-Hybrid#4478",
-    "timestamp": "14/11/2026 15:44",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4478",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4478) ➔ Código e proposta enviados"
   }
 ]
