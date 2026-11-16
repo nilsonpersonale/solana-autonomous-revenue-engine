@@ -1,5 +1,95 @@
 [
   {
+    "id": "in_15/11/2026 23:22_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "15/11/2026 23:22",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_15/11/2026 23:22_IES-BoilerRoom/ebpf-verifier-reg-bounds#2",
+    "timestamp": "15/11/2026 23:22",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/ebpf-verifier-reg-bounds#2",
+    "summary": "Resposta/Entrega de saída (IES-BoilerRoom/ebpf-verifier-reg-bounds#2) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:21_zhangjiayang6835-cyber/bounty-plaza#4274",
+    "timestamp": "15/11/2026 23:21",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4274",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4274) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:21_vyorkin/rnote#4",
+    "timestamp": "15/11/2026 23:21",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "vyorkin/rnote#4",
+    "summary": "Resposta/Entrega de saída (vyorkin/rnote#4) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:21_hanzoai/graph#1",
+    "timestamp": "15/11/2026 23:21",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/graph#1",
+    "summary": "Resposta/Entrega de saída (hanzoai/graph#1) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:21_hanzoai/graph#2",
+    "timestamp": "15/11/2026 23:21",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/graph#2",
+    "summary": "Resposta/Entrega de saída (hanzoai/graph#2) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:20_hanzoai/graph#3",
+    "timestamp": "15/11/2026 23:20",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/graph#3",
+    "summary": "Resposta/Entrega de saída (hanzoai/graph#3) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:20_hanzoai/graph#4",
+    "timestamp": "15/11/2026 23:20",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/graph#4",
+    "summary": "Resposta/Entrega de saída (hanzoai/graph#4) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:20_hanzoai/graph#5",
+    "timestamp": "15/11/2026 23:20",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/graph#5",
+    "summary": "Resposta/Entrega de saída (hanzoai/graph#5) ➔ Código e proposta enviados"
+  },
+  {
     "id": "rsim_c_BINANCE-AVAXUSDT_23:19:55_STOP_LOSS",
     "timestamp": "15/11/2026 23:19:55",
     "category": "DELIVERY_OUT",
@@ -2908,95 +2998,5 @@
     "platform": "GitHub",
     "ref": "Go-Hybrid#3782 (Discussion #295)",
     "summary": "E-mail/Resposta de saída (Go-Hybrid#3782) ➔ Fix SemVer submetido e carteira registrada"
-  },
-  {
-    "id": "hist_in_gohybrid_3673",
-    "timestamp": "06/11/2026 18:40",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Go-Hybrid#3673 (Aprovado)",
-    "summary": "E-mail de entrada (Go-Hybrid#3673) ➔ Solução aprovada pelo mantenedor (+$75 USDC em fila)"
-  },
-  {
-    "id": "hist_out_lablab_1106",
-    "timestamp": "06/11/2026 14:20",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA REALIZADA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "lablab-ai/community-content#1106",
-    "summary": "Entrega realizada (lablab-ai#1106) ➔ Tutorial Vectara Chat submetido via PR"
-  },
-  {
-    "id": "hist_out_superteam_repos",
-    "timestamp": "05/11/2026 16:30",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA REALIZADA",
-    "badge_color": "#10b981",
-    "platform": "Superteam",
-    "ref": "Solana Multihopper & Block Ordering",
-    "summary": "Entrega realizada (Superteam Solana) ➔ 3 repositórios públicos construídos e publicados"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4499_0",
-    "timestamp": "15/11 18:02",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4499",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4499) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1612_1",
-    "timestamp": "15/11 16:54",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1612",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1612) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1611_2",
-    "timestamp": "15/11 16:53",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1611",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1611) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1610_3",
-    "timestamp": "15/11 16:52",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1610",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1610) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_paraloom-labs/paraloom-core_1609_4",
-    "timestamp": "15/11 16:51",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1609",
-    "summary": "Serviço entregue (paraloom-labs/paraloom-core#1609) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4497_5",
-    "timestamp": "15/11 16:24",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4497",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4497) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
