@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 17:20",
+    "repo": "relayhop/sn-monetization-runtime",
+    "pr_number": 1396,
+    "pr_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1396#issuecomment-6928170394",
+    "deliverables": "[radar] SN open bounty 2026-11-16T20:19...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1396)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 16:51",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
     "pr_number": 4368,
