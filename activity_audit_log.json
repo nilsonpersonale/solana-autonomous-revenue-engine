@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794793243",
+    "timestamp": "15/11/2026 22:40:43",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "out_15/11/2026 18:02_limitlessprojects/Go-Hybrid#4499",
     "timestamp": "15/11/2026 18:02",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4485",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4485) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4483_13",
-    "timestamp": "15/11 04:59",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4483",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4483) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
