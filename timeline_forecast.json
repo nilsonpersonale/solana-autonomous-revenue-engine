@@ -1,5 +1,47 @@
 [
   {
+    "submitted_at": "16/11 20:36",
+    "repo": "hanzoai/vfs",
+    "pr_number": 46,
+    "pr_url": "https://github.com/hanzoai/vfs/issues/46#issuecomment-6932687650",
+    "deliverables": "Partial-write absorption with scrap buffers (WSBuffer)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#46)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 20:35",
+    "repo": "hanzoai/vfs",
+    "pr_number": 47,
+    "pr_url": "https://github.com/hanzoai/vfs/issues/47#issuecomment-6932678115",
+    "deliverables": "Compact in-memory range index for journal spans and sparse files (RASK...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#47)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 20:34",
+    "repo": "hanzoai/vfs",
+    "pr_number": 49,
+    "pr_url": "https://github.com/hanzoai/vfs/issues/49#issuecomment-6932658107",
+    "deliverables": "Similarity-clustered immutable base images (RubikFS)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#49)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 20:12",
     "repo": "hanzoai/vfs",
     "pr_number": 44,
