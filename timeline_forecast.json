@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 07:36",
+    "repo": "alfrexo95/bounty-bot",
+    "pr_number": 90,
+    "pr_url": "https://github.com/alfrexo95/bounty-bot/issues/90#issuecomment-6914040667",
+    "deliverables": "🪙 [Web3] Open reasoning RL / GRPO training pipeline...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#90)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 06:34",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
     "pr_number": 4363,
