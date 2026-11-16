@@ -5,7 +5,7 @@
   "servicos_aprovados_aguardando_pagamento": 1,
   "servicos_descartados_sem_retorno": 168,
   "fechados_com_recebimento": 0,
-  "entrantes_por_hora": 5,
+  "entrantes_por_hora": 4,
   "novos_servicos_hoje": 64,
   "valor_novos_hoje_usd": 43815.0,
   "valor_em_fila_de_pagamento_usd": "$45 - $75 USDC (Go-Hybrid #3673 Merged 05/11 — NÃO CONFIRMADO: mantenedor sem histórico de pagamentos verificados)",
@@ -411,5 +411,5 @@
       "status": "Fechamento Mensal Nov/2026"
     }
   ],
-  "updated_at": "16/11/2026 14:59:42"
+  "updated_at": "16/11/2026 15:01:13"
 }
