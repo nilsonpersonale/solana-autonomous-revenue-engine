@@ -1,5 +1,47 @@
 [
   {
+    "submitted_at": "16/11 02:01",
+    "repo": "zoo-apps/papers",
+    "pr_number": 2,
+    "pr_url": "https://github.com/zoo-apps/papers/issues/2#issuecomment-6907792866",
+    "deliverables": "Open ResearchDAO operating system...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#2)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 02:01",
+    "repo": "zoo-apps/papers",
+    "pr_number": 3,
+    "pr_url": "https://github.com/zoo-apps/papers/issues/3#issuecomment-6907790189",
+    "deliverables": "Decentralized agent identity and delegation...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#3)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 02:01",
+    "repo": "hanzoai/engine",
+    "pr_number": 64,
+    "pr_url": "https://github.com/hanzoai/engine/issues/64#issuecomment-6907787457",
+    "deliverables": "Permissionless GPU provider daemon...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#64)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 01:59",
     "repo": "zoo-apps/papers",
     "pr_number": 4,
