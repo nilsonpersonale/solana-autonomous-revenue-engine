@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794841572",
-    "timestamp": "16/11/2026 12:06:12",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "in_16/11/2026 12:05_SPLURT-Station/S.P.L.U.R.T-tg",
     "timestamp": "16/11/2026 12:05",
     "category": "EMAIL_IN",
@@ -2998,5 +2988,15 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BNBUSDT",
     "summary": "[Paper Trading] SELL SHORT [BNBUSDT] BREAKDOWN_5M (EMA9<21 | RSI 38.9 @ $588.2 (MC 70%)"
+  },
+  {
+    "id": "rsim_o_BINANCE-AVAXUSDT_02:50:40",
+    "timestamp": "16/11/2026 02:50:40",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 40. @ $7.142 (MC 64%)"
   }
 ]
