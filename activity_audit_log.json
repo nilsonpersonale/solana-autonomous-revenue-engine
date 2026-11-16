@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794788572",
-    "timestamp": "15/11/2026 21:22:52",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "rsim_c_BINANCE-SOLUSDT_21:22:37_STOP_LOSS",
     "timestamp": "15/11/2026 21:22:37",
     "category": "DELIVERY_OUT",
@@ -2998,5 +2988,15 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-ETHUSDT",
     "summary": "[Paper Trading] BUY LONG [ETHUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_o_BINANCE-BNBUSDT_16:10:11",
+    "timestamp": "15/11/2026 16:10:11",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BNBUSDT",
+    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 4.1x) @ $593.08 (MC 58%)"
   }
 ]
