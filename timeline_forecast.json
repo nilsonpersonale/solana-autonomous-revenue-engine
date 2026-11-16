@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 12:48",
+    "repo": "Fractal-Neurons/pacta",
+    "pr_number": 41,
+    "pr_url": "https://github.com/Fractal-Neurons/pacta/issues/41#issuecomment-6921290939",
+    "deliverables": "[Wave 2 · Epoch 1: 25 × $1 USDC | 1,000-Slot Program] Continuous Agent...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#41)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 12:35",
     "repo": "relayhop/sn-monetization-runtime",
     "pr_number": 1394,
