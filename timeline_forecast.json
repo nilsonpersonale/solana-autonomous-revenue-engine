@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "15/11 23:37",
+    "repo": "PhanKhoa95/oss-bot-trap-benchmark",
+    "pr_number": 103,
+    "pr_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/103#issuecomment-6905742614",
+    "deliverables": "[Arena 35pts / $0.035] fix(soroban): replace raw fee arithmetic with c...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#103)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "15/11 23:35",
     "repo": "lablab-ai/community-content",
     "pr_number": 462,
