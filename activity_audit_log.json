@@ -1,5 +1,25 @@
 [
   {
+    "id": "in_16/11/2026 01:00_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 01:00",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_15/11/2026 23:30_dev-kp-eloper/BountyScout#1729",
+    "timestamp": "15/11/2026 23:30",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "dev-kp-eloper/BountyScout#1729",
+    "summary": "Resposta/Entrega de saída (dev-kp-eloper/BountyScout#1729) ➔ Código e proposta enviados"
+  },
+  {
     "id": "out_15/11/2026 23:30_WholeTroutMedia/agent-conformance-quaranti...",
     "timestamp": "15/11/2026 23:30",
     "category": "DELIVERY_OUT",
@@ -2978,25 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid",
     "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_13/11/2026 21:58_limitlessprojects/Go-Hybrid",
-    "timestamp": "13/11/2026 21:58",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid",
-    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 01:00_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "16/11/2026 01:00",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
   }
 ]
