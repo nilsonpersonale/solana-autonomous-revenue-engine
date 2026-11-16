@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "16/11 00:59",
+    "repo": "relayhop/sn-monetization-runtime",
+    "pr_number": 1353,
+    "pr_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1353#issuecomment-6906878680",
+    "deliverables": "[radar] SN open bounty 2026-11-02T23:25...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1353)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:59",
+    "repo": "relayhop/sn-monetization-runtime",
+    "pr_number": 1354,
+    "pr_url": "https://github.com/relayhop/sn-monetization-runtime/issues/1354#issuecomment-6906876160",
+    "deliverables": "[radar] SN open bounty 2026-11-03T06:35...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1354)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 00:57",
     "repo": "relayhop/sn-monetization-runtime",
     "pr_number": 1357,
