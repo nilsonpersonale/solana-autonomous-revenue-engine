@@ -1,5 +1,35 @@
 [
   {
+    "id": "out_15/11/2026 16:24_limitlessprojects/Go-Hybrid#4497",
+    "timestamp": "15/11/2026 16:24",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4497",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4497) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "rsim_c_BINANCE-AVAXUSDT_21:43:37_TAKE_PROFIT",
+    "timestamp": "15/11/2026 21:43:37",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
+    "badge_color": "#10b981",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 51. [TAKE_PROFIT] ➔ P&L $+0.01"
+  },
+  {
+    "id": "rsim_o_BINANCE-AVAXUSDT_21:43:37",
+    "timestamp": "15/11/2026 21:43:37",
+    "category": "SERVICE_MAPPED",
+    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
+    "badge_color": "#0284c7",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "AVAXUSDT",
+    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] BREAKDOWN_5M (EMA9<21 | RSI 32. @ $7.168 (MC 60%)"
+  },
+  {
     "id": "rsim_c_BINANCE-BNBUSDT_21:42:11_STOP_LOSS",
     "timestamp": "15/11/2026 21:42:11",
     "category": "DELIVERY_OUT",
@@ -2968,35 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BNBUSDT",
     "summary": "[Paper Trading] BUY LONG [BNBUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $591.38 (MC 46%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_16:27:41_STOP_LOSS",
-    "timestamp": "15/11/2026 16:27:41",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 4.1x) [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "out_15/11/2026 16:24_limitlessprojects/Go-Hybrid#4497",
-    "timestamp": "15/11/2026 16:24",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4497",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4497) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "rsim_c_BINANCE-AVAXUSDT_16:20:00_STOP_LOSS",
-    "timestamp": "15/11/2026 16:20:00",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-AVAXUSDT",
-    "summary": "[Paper Trading] BUY LONG [AVAXUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.3x [STOP_LOSS] ➔ P&L $-0.02"
   }
 ]
