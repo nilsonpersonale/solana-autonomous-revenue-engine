@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "16/11 00:01",
+    "repo": "MrDecryptDecipher/2026-04-monetrix-submissions",
+    "pr_number": 6,
+    "pr_url": "https://github.com/MrDecryptDecipher/2026-04-monetrix-submissions/issues/6#issuecomment-6906080186",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#6)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:01",
+    "repo": "alfrexo95/bounty-bot",
+    "pr_number": 75,
+    "pr_url": "https://github.com/alfrexo95/bounty-bot/issues/75#issuecomment-6906077770",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#75)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "15/11 23:59",
     "repo": "hellonearportal-dotcom/nearportal-demo-tasks",
     "pr_number": 3,
