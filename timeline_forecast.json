@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 20:38",
+    "repo": "hanzoai/cloud",
+    "pr_number": 32,
+    "pr_url": "https://github.com/hanzoai/cloud/issues/32#issuecomment-6932746987",
+    "deliverables": "Verifiable agent-produced artifacts (SLSA provenance, Sigstore)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#32)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 20:36",
     "repo": "hanzoai/vfs",
     "pr_number": 46,
