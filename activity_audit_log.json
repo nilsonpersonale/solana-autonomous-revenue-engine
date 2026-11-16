@@ -1,5 +1,25 @@
 [
   {
+    "id": "in_16/11/2026 04:42_zoo-apps/papers",
+    "timestamp": "16/11/2026 04:42",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers",
+    "summary": "E-mail de entrada (zoo-apps/papers) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 13:38_arakoodev/EdgeChains",
+    "timestamp": "16/11/2026 13:38",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "arakoodev/EdgeChains",
+    "summary": "E-mail de entrada (arakoodev/EdgeChains) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_16/11/2026 00:34_zhangjiayang6835-cyber/bounty-plaza",
     "timestamp": "16/11/2026 00:34",
     "category": "EMAIL_IN",
@@ -2978,25 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4495",
     "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4495) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 04:42_hanzoai/cloud",
-    "timestamp": "16/11/2026 04:42",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud",
-    "summary": "E-mail de entrada (hanzoai/cloud) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 04:42_zoo-apps/papers",
-    "timestamp": "16/11/2026 04:42",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers",
-    "summary": "E-mail de entrada (zoo-apps/papers) ➔ Analisado: Sem necessidade de resposta"
   }
 ]
