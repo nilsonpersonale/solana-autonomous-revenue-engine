@@ -1,5 +1,5 @@
 {
-  "total_servicos_mapeados": 1014,
+  "total_servicos_mapeados": 1015,
   "total_oportunidades_web_ativas": 618,
   "servicos_avancados_em_disputa": 451,
   "servicos_aprovados_aguardando_pagamento": 1,
@@ -319,7 +319,7 @@
       "dia_num": 16,
       "is_today": true,
       "is_projection": false,
-      "mapeados": 1014,
+      "mapeados": 1015,
       "entregues": 385,
       "novos_servicos_dia": 61,
       "valor_novos_dia_usd": 42315.0,
@@ -335,7 +335,7 @@
       "dia_num": 18,
       "is_today": false,
       "is_projection": true,
-      "mapeados": 1274,
+      "mapeados": 1275,
       "entregues": 470,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
@@ -351,7 +351,7 @@
       "dia_num": 21,
       "is_today": false,
       "is_projection": true,
-      "mapeados": 1404,
+      "mapeados": 1405,
       "entregues": 525,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
@@ -367,7 +367,7 @@
       "dia_num": 24,
       "is_today": false,
       "is_projection": true,
-      "mapeados": 1534,
+      "mapeados": 1535,
       "entregues": 580,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
@@ -383,7 +383,7 @@
       "dia_num": 27,
       "is_today": false,
       "is_projection": true,
-      "mapeados": 1684,
+      "mapeados": 1685,
       "entregues": 645,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
@@ -399,7 +399,7 @@
       "dia_num": 30,
       "is_today": false,
       "is_projection": true,
-      "mapeados": 1854,
+      "mapeados": 1855,
       "entregues": 725,
       "novos_servicos_dia": 0,
       "valor_novos_dia_usd": 0.0,
@@ -411,5 +411,5 @@
       "status": "Fechamento Mensal Nov/2026"
     }
   ],
-  "updated_at": "16/11/2026 10:00:39"
+  "updated_at": "16/11/2026 10:02:53"
 }
