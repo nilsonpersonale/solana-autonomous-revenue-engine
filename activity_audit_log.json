@@ -1,5 +1,75 @@
 [
   {
+    "id": "out_15/11/2026 23:33_paraloom-labs/paraloom-core#1337",
+    "timestamp": "15/11/2026 23:33",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "paraloom-labs/paraloom-core#1337",
+    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1337) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:32_zhangjiayang6835-cyber/bounty-plaza#4339",
+    "timestamp": "15/11/2026 23:32",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4339",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4339) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:32_hanzoai/ml#38",
+    "timestamp": "15/11/2026 23:32",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/ml#38",
+    "summary": "Resposta/Entrega de saída (hanzoai/ml#38) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:32_hanzoai/ml#39",
+    "timestamp": "15/11/2026 23:32",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/ml#39",
+    "summary": "Resposta/Entrega de saída (hanzoai/ml#39) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:32_hanzoai/ml#40",
+    "timestamp": "15/11/2026 23:32",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/ml#40",
+    "summary": "Resposta/Entrega de saída (hanzoai/ml#40) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:31_hanzoai/engine#48",
+    "timestamp": "15/11/2026 23:31",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#48",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#48) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:31_hanzoai/ml#41",
+    "timestamp": "15/11/2026 23:31",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/ml#41",
+    "summary": "Resposta/Entrega de saída (hanzoai/ml#41) ➔ Código e proposta enviados"
+  },
+  {
     "id": "map_15/11/2026 11:23_GitLab API v4 Sincronizada (74 frentes)",
     "timestamp": "15/11/2026 11:23",
     "category": "SERVICE_MAPPED",
@@ -2928,75 +2998,5 @@
     "platform": "GitHub",
     "ref": "paraloom-labs/paraloom-core#1570",
     "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1570) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "rsim_c_BINANCE-LINKUSDT_20:00:54_TAKE_PROFIT",
-    "timestamp": "15/11/2026 20:00:54",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS [TAKE_PROFIT] ➔ P&L $+0.01"
-  },
-  {
-    "id": "rsim_c_BINANCE-BNBUSDT_20:00:54_TAKE_PROFIT",
-    "timestamp": "15/11/2026 20:00:54",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BNBUSDT",
-    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.0x) [TAKE_PROFIT] ➔ P&L $+0.00"
-  },
-  {
-    "id": "rsim_o_BINANCE-BNBUSDT_20:00:54",
-    "timestamp": "15/11/2026 20:00:54",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BNBUSDT",
-    "summary": "[Paper Trading] BUY LONG [BNBUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.7x) @ $597.51 (MC 75%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-BTCUSDT_20:00:54",
-    "timestamp": "15/11/2026 20:00:54",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BTCUSDT",
-    "summary": "[Paper Trading] BUY LONG [BTCUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.2x) @ $65402.55 (MC 72%)"
-  },
-  {
-    "id": "rsim_c_BINANCE-SOLUSDT_20:00:13_TAKE_PROFIT",
-    "timestamp": "15/11/2026 20:00:13",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] DAY TRADER EXIT",
-    "badge_color": "#10b981",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-SOLUSDT",
-    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.3x) [TAKE_PROFIT] ➔ P&L $+0.00"
-  },
-  {
-    "id": "rsim_o_BINANCE-SOLUSDT_20:00:13",
-    "timestamp": "15/11/2026 20:00:13",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "SOLUSDT",
-    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.6x) @ $72.65 (MC 85%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-LINKUSDT_19:50:36",
-    "timestamp": "15/11/2026 19:50:36",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] TREND_PULLBACK_5M (EMA9>21 | RS @ $9.265 (MC 47%)"
   }
 ]
