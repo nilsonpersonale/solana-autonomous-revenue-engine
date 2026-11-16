@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 16:20",
+    "repo": "WholeTroutMedia/protocol-conformance-relay",
+    "pr_number": 5,
+    "pr_url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/5#issuecomment-6926602933",
+    "deliverables": "posso fazer ?...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#5)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 15:23",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4513,
