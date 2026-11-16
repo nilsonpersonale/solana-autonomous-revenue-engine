@@ -1,12 +1,12 @@
 {
   "total_servicos_mapeados": 983,
   "total_oportunidades_web_ativas": 591,
-  "servicos_avancados_em_disputa": 340,
+  "servicos_avancados_em_disputa": 341,
   "servicos_aprovados_aguardando_pagamento": 1,
-  "servicos_descartados_sem_retorno": 138,
+  "servicos_descartados_sem_retorno": 139,
   "fechados_com_recebimento": 0,
-  "entrantes_por_hora": 11,
-  "novos_servicos_hoje": 11,
+  "entrantes_por_hora": 12,
+  "novos_servicos_hoje": 12,
   "valor_novos_hoje_usd": 0.0,
   "valor_em_fila_de_pagamento_usd": "$45 - $75 USDC (Go-Hybrid #3673 Merged 05/11 — NÃO CONFIRMADO: mantenedor sem histórico de pagamentos verificados)",
   "valor_em_disputa_usd": "$2.500,00 USD",
@@ -15,7 +15,7 @@
   "probabilidade_global_atingimento": "NÃO CALCULÁVEL (sem metodologia verificável)",
   "saldo_liquidado_em_carteira_usd": "$0.00",
   "credito_liquidado_usd": "$0.00",
-  "taxa_conversao_pipeline": "0% (1 aprovado de 341)",
+  "taxa_conversao_pipeline": "0% (1 aprovado de 342)",
   "tempo_medio_resposta_mantenedores": "4h - 18h",
   "datas_aprovacao_previstas": [
     {
@@ -321,7 +321,7 @@
       "is_projection": false,
       "mapeados": 983,
       "entregues": 304,
-      "novos_servicos_dia": 11,
+      "novos_servicos_dia": 12,
       "valor_novos_dia_usd": 0.0,
       "qtd_aprovacoes_previstas": 0,
       "aprovacao_prevista_desc": "Operação Diária — 16/11",
@@ -411,5 +411,5 @@
       "status": "Fechamento Mensal Nov/2026"
     }
   ],
-  "updated_at": "16/11/2026 00:13:52"
+  "updated_at": "16/11/2026 00:15:45"
 }
