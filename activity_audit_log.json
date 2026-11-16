@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794838336",
-    "timestamp": "16/11/2026 11:12:16",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "out_16/11/2026 00:10_bshelby88/raen-bounties#18",
     "timestamp": "16/11/2026 00:10",
     "category": "DELIVERY_OUT",
@@ -2998,5 +2988,15 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-BTCUSDT",
     "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 37.1 [STOP_LOSS] ➔ P&L $-0.01"
+  },
+  {
+    "id": "rsim_c_BINANCE-LINKUSDT_02:23:18_STOP_LOSS",
+    "timestamp": "16/11/2026 02:23:18",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] SELL SHORT [LINKUSDT] BREAKDOWN_5M (EMA9<21 | RSI 38. [STOP_LOSS] ➔ P&L $-0.02"
   }
 ]
