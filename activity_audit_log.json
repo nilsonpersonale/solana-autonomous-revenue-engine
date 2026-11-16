@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794802229",
+    "timestamp": "16/11/2026 01:10:29",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "out_15/11/2026 23:39_PhanKhoa95/oss-bot-trap-benchmark#102",
     "timestamp": "15/11/2026 23:39",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "PhanKhoa95/oss-bot-trap-benchmark#101",
     "summary": "Resposta/Entrega de saída (PhanKhoa95/oss-bot-trap-benchmark#101) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_14/11/2026 10:05_paraloom-labs/paraloom-core#1606",
-    "timestamp": "14/11/2026 10:05",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1606",
-    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1606) ➔ Código e proposta enviados"
   }
 ]
