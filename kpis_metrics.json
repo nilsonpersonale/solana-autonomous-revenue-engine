@@ -1,9 +1,9 @@
 {
   "total_servicos_mapeados": 986,
   "total_oportunidades_web_ativas": 594,
-  "servicos_avancados_em_disputa": 347,
+  "servicos_avancados_em_disputa": 348,
   "servicos_aprovados_aguardando_pagamento": 1,
-  "servicos_descartados_sem_retorno": 142,
+  "servicos_descartados_sem_retorno": 143,
   "fechados_com_recebimento": 0,
   "entrantes_por_hora": 35,
   "novos_servicos_hoje": 35,
@@ -15,7 +15,7 @@
   "probabilidade_global_atingimento": "NÃO CALCULÁVEL (sem metodologia verificável)",
   "saldo_liquidado_em_carteira_usd": "$0.00",
   "credito_liquidado_usd": "$0.00",
-  "taxa_conversao_pipeline": "0% (1 aprovado de 348)",
+  "taxa_conversao_pipeline": "0% (1 aprovado de 349)",
   "tempo_medio_resposta_mantenedores": "4h - 18h",
   "datas_aprovacao_previstas": [
     {
@@ -411,5 +411,5 @@
       "status": "Fechamento Mensal Nov/2026"
     }
   ],
-  "updated_at": "16/11/2026 00:23:47"
+  "updated_at": "16/11/2026 00:25:39"
 }

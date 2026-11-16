@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 00:25",
+    "repo": "zhangjiayang6835-cyber/bounty-plaza",
+    "pr_number": 4207,
+    "pr_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4207#issuecomment-6906416295",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4207)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 00:20",
     "repo": "crit-labs/crit",
     "pr_number": 52,
