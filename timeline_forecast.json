@@ -1,5 +1,47 @@
 [
   {
+    "submitted_at": "16/11 00:40",
+    "repo": "Rohank143/BountyScout",
+    "pr_number": 68,
+    "pr_url": "https://github.com/Rohank143/BountyScout/issues/68#issuecomment-6906624493",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#68)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:40",
+    "repo": "highlight/highlight",
+    "pr_number": 8032,
+    "pr_url": "https://github.com/highlight/highlight/issues/8032#issuecomment-6906620995",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#8032)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "16/11 00:39",
+    "repo": "freedom-winds/BountyScout",
+    "pr_number": 1233,
+    "pr_url": "https://github.com/freedom-winds/BountyScout/issues/1233#issuecomment-6906618321",
+    "deliverables": "🎯 Bounty Alert: 13 New Opportunityies found...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1233)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 00:28",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
     "pr_number": 4205,
