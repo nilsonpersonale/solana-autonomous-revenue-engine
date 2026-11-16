@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1794827522",
+    "timestamp": "16/11/2026 08:12:02",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (10 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "out_16/11/2026 00:57_relayhop/sn-monetization-runtime#1357",
     "timestamp": "16/11/2026 00:57",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "arakoodev/EdgeChains#290",
     "summary": "Resposta/Entrega de saída (arakoodev/EdgeChains#290) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:18_WholeTroutMedia/agent-conformance-quaranti...",
-    "timestamp": "15/11/2026 23:18",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "WholeTroutMedia/agent-conformance-quaranti...",
-    "summary": "Resposta/Entrega de saída (WholeTroutMedia/agent-conformance-quaranti...) ➔ Código e proposta enviados"
   }
 ]
