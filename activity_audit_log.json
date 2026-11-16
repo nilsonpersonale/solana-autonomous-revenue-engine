@@ -2988,15 +2988,5 @@
     "platform": "GitHub",
     "ref": "paraloom-labs/paraloom-core",
     "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "rsim_c_BINANCE-DOGEUSDT_03:56:37_STOP_LOSS",
-    "timestamp": "16/11/2026 03:56:37",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-DOGEUSDT",
-    "summary": "[Paper Trading] SELL SHORT [DOGEUSDT] DOWNTREND_5M (EMA9<21 | RSI 46. [STOP_LOSS] ➔ P&L $-0.02"
   }
 ]
