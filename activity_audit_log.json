@@ -1,5 +1,25 @@
 [
   {
+    "id": "map_16/11/2026 10:02_GitLab API v4 Sincronizada (77 frentes)",
+    "timestamp": "16/11/2026 10:02",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (77 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (77 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_16/11/2026 10:01_hanzoai/agents",
+    "timestamp": "16/11/2026 10:01",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "hanzoai/agents",
+    "summary": "E-mail de entrada (hanzoai/agents) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "out_16/11/2026 02:10_hanzoai/cloud#13",
     "timestamp": "16/11/2026 02:10",
     "category": "DELIVERY_OUT",
@@ -2978,25 +2998,5 @@
     "platform": "GitHub",
     "ref": "bshelby88/raen-bounties#20",
     "summary": "Resposta/Entrega de saída (bshelby88/raen-bounties#20) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "rsim_o_BINANCE-BTCUSDT_02:17:25",
-    "timestamp": "16/11/2026 02:17:25",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 37.1 @ $64679.28 (MC 63%)"
-  },
-  {
-    "id": "rsim_o_BINANCE-XRPUSDT_02:16:04",
-    "timestamp": "16/11/2026 02:16:04",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "XRPUSDT",
-    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] DOWNTREND_5M (EMA9<21 | RSI 42.2 @ $0.956 (MC 65%)"
   }
 ]
