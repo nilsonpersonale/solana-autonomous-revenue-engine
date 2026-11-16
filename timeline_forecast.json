@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 18:34",
+    "repo": "alfrexo95/bounty-bot",
+    "pr_number": 92,
+    "pr_url": "https://github.com/alfrexo95/bounty-bot/issues/92#issuecomment-6930071781",
+    "deliverables": "🪙 [Web3] [Wave 2 · Epoch 1: 25 × $1 USDC | 1,000-Slot Progr...",
+    "value_estimate_usd": "$1 USD (Declarado)",
+    "stage": "COMENTÁRIO TÉCNICO (#92)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 17:20",
     "repo": "relayhop/sn-monetization-runtime",
     "pr_number": 1396,
