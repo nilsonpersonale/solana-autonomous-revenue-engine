@@ -1,5 +1,55 @@
 [
   {
+    "id": "out_15/11/2026 23:32_hanzoai/ml#39",
+    "timestamp": "15/11/2026 23:32",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/ml#39",
+    "summary": "Resposta/Entrega de saída (hanzoai/ml#39) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "rsim_c_BINANCE-LINKUSDT_09:03:50_STOP_LOSS",
+    "timestamp": "16/11/2026 09:03:50",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.0x [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "out_15/11/2026 23:32_hanzoai/ml#40",
+    "timestamp": "15/11/2026 23:32",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/ml#40",
+    "summary": "Resposta/Entrega de saída (hanzoai/ml#40) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:31_hanzoai/engine#48",
+    "timestamp": "15/11/2026 23:31",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#48",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#48) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_15/11/2026 23:31_hanzoai/ml#41",
+    "timestamp": "15/11/2026 23:31",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/ml#41",
+    "summary": "Resposta/Entrega de saída (hanzoai/ml#41) ➔ Código e proposta enviados"
+  },
+  {
     "id": "rsim_c_BINANCE-SOLUSDT_09:02:24_STOP_LOSS",
     "timestamp": "16/11/2026 09:02:24",
     "category": "DELIVERY_OUT",
@@ -2948,55 +2998,5 @@
     "platform": "GitHub",
     "ref": "paraloom-labs/paraloom-core#1337",
     "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1337) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:32_zhangjiayang6835-cyber/bounty-plaza#4339",
-    "timestamp": "15/11/2026 23:32",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4339",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4339) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:32_hanzoai/ml#38",
-    "timestamp": "15/11/2026 23:32",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/ml#38",
-    "summary": "Resposta/Entrega de saída (hanzoai/ml#38) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:32_hanzoai/ml#39",
-    "timestamp": "15/11/2026 23:32",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/ml#39",
-    "summary": "Resposta/Entrega de saída (hanzoai/ml#39) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:32_hanzoai/ml#40",
-    "timestamp": "15/11/2026 23:32",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/ml#40",
-    "summary": "Resposta/Entrega de saída (hanzoai/ml#40) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:31_hanzoai/engine#48",
-    "timestamp": "15/11/2026 23:31",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#48",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#48) ➔ Código e proposta enviados"
   }
 ]
