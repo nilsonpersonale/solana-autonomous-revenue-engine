@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794820118",
-    "timestamp": "16/11/2026 06:08:38",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "in_16/11/2026 06:07_IES-BoilerRoom/tcp-bbrv3-pacing-verifier",
     "timestamp": "16/11/2026 06:07",
     "category": "EMAIL_IN",
@@ -2998,5 +2988,15 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid",
     "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "map_14/11/2026 09:25_Codeberg Forgejo Sincronizado (115 frentes...",
+    "timestamp": "14/11/2026 09:25",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (115 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (115 frentes...) ➔ Registrado no painel"
   }
 ]
