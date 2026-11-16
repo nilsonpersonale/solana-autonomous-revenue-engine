@@ -1,5 +1,115 @@
 [
   {
+    "id": "in_16/11/2026 00:34_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 00:34",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 00:34_crit-labs/crit",
+    "timestamp": "16/11/2026 00:34",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "crit-labs/crit",
+    "summary": "E-mail de entrada (crit-labs/crit) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 00:32_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 00:32",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 00:28_zhangjiayang6835-cyber/bounty-plaza#4205",
+    "timestamp": "16/11/2026 00:28",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4205",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4205) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:26_zhangjiayang6835-cyber/bounty-plaza#4206",
+    "timestamp": "16/11/2026 00:26",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4206",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4206) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 13:31_Ikalus1988/MisakaNet#5118",
+    "timestamp": "16/11/2026 13:31",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "Ikalus1988/MisakaNet#5118",
+    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#5118) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 13:31_Ikalus1988/MisakaNet#5119",
+    "timestamp": "16/11/2026 13:31",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "Ikalus1988/MisakaNet#5119",
+    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#5119) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_16/11/2026 00:25_bshelby88/raen-bounties",
+    "timestamp": "16/11/2026 00:25",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "bshelby88/raen-bounties",
+    "summary": "E-mail de entrada (bshelby88/raen-bounties) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 00:25_zhangjiayang6835-cyber/bounty-plaza#4207",
+    "timestamp": "16/11/2026 00:25",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4207",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4207) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_16/11/2026 04:30_ariahendrawan-sudo/project-a",
+    "timestamp": "16/11/2026 04:30",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "ariahendrawan-sudo/project-a",
+    "summary": "E-mail de entrada (ariahendrawan-sudo/project-a) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 00:20_crit-labs/crit#52",
+    "timestamp": "16/11/2026 00:20",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "crit-labs/crit#52",
+    "summary": "Resposta/Entrega de saída (crit-labs/crit#52) ➔ Código e proposta enviados"
+  },
+  {
     "id": "out_16/11/2026 00:20_relayhop/sn-monetization-runtime#1389",
     "timestamp": "16/11/2026 00:20",
     "category": "DELIVERY_OUT",
@@ -2888,115 +2998,5 @@
     "platform": "GitHub",
     "ref": "zoo-apps/papers",
     "summary": "E-mail de entrada (zoo-apps/papers) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "rsim_c_BINANCE-XRPUSDT_04:36:05_STOP_LOSS",
-    "timestamp": "16/11/2026 04:36:05",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-XRPUSDT",
-    "summary": "[Paper Trading] SELL SHORT [XRPUSDT] DOWNTREND_5M (EMA9<21 | RSI 42.2 [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-BTCUSDT_04:33:17_STOP_LOSS",
-    "timestamp": "16/11/2026 04:33:17",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-BTCUSDT",
-    "summary": "[Paper Trading] SELL SHORT [BTCUSDT] DOWNTREND_5M (EMA9<21 | RSI 36.1 [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-AVAXUSDT_04:33:17_STOP_LOSS",
-    "timestamp": "16/11/2026 04:33:17",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-AVAXUSDT",
-    "summary": "[Paper Trading] SELL SHORT [AVAXUSDT] DOWNTREND_5M (EMA9<21 | RSI 40. [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "in_16/11/2026 00:34_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "16/11/2026 00:34",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 00:34_crit-labs/crit",
-    "timestamp": "16/11/2026 00:34",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "crit-labs/crit",
-    "summary": "E-mail de entrada (crit-labs/crit) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 00:32_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "16/11/2026 00:32",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_16/11/2026 00:28_zhangjiayang6835-cyber/bounty-plaza#4205",
-    "timestamp": "16/11/2026 00:28",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4205",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4205) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_15/11/2026 14:25_Codeberg Forgejo Sincronizado (127 frentes...",
-    "timestamp": "15/11/2026 14:25",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (127 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (127 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "out_16/11/2026 00:26_zhangjiayang6835-cyber/bounty-plaza#4206",
-    "timestamp": "16/11/2026 00:26",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4206",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4206) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 00:25_bshelby88/raen-bounties",
-    "timestamp": "16/11/2026 00:25",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "bshelby88/raen-bounties",
-    "summary": "E-mail de entrada (bshelby88/raen-bounties) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_16/11/2026 00:25_zhangjiayang6835-cyber/bounty-plaza#4207",
-    "timestamp": "16/11/2026 00:25",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4207",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4207) ➔ Código e proposta enviados"
   }
 ]
