@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "15/11 23:35",
+    "repo": "lablab-ai/community-content",
+    "pr_number": 462,
+    "pr_url": "https://github.com/lablab-ai/community-content/issues/462#issuecomment-6905715179",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#462)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "15/11 23:34",
+    "repo": "zhangjiayang6835-cyber/bounty-plaza",
+    "pr_number": 4347,
+    "pr_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4347#issuecomment-6905703744",
+    "deliverables": "[Bounty] [Arena 35pts / $0.035] fix(soroban): replace raw fee arithmet...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4347)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "15/11 23:33",
     "repo": "paraloom-labs/paraloom-core",
     "pr_number": 1337,
