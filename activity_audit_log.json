@@ -1,15 +1,5 @@
 [
   {
-    "id": "cloud_1794847591",
-    "timestamp": "16/11/2026 13:46:31",
-    "category": "SERVICE_MAPPED",
-    "badge": "☁️ NUVEM 24/7",
-    "badge_color": "#0284c7",
-    "platform": "Consolidado",
-    "ref": "Ciclo Cloud (10 PRs)",
-    "summary": "Varredura 24/7 na nuvem concluída (SENTINEL_STANDBY (PC Local ATIVO há 0m)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
-  },
-  {
     "id": "in_16/11/2026 04:42_hanzoai/cloud",
     "timestamp": "16/11/2026 04:42",
     "category": "EMAIL_IN",
@@ -2998,5 +2988,15 @@
     "platform": "GitHub",
     "ref": "highlight/highlight#8032",
     "summary": "Resposta/Entrega de saída (highlight/highlight#8032) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 00:39_freedom-winds/BountyScout#1233",
+    "timestamp": "16/11/2026 00:39",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "freedom-winds/BountyScout#1233",
+    "summary": "Resposta/Entrega de saída (freedom-winds/BountyScout#1233) ➔ Código e proposta enviados"
   }
 ]
