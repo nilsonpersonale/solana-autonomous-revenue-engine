@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 16:28",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 3801,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/3801#issuecomment-6958593307",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#3801)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 16:27",
     "repo": "Rohank143/BountyScout",
     "pr_number": 70,
