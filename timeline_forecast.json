@@ -1,5 +1,47 @@
 [
   {
+    "submitted_at": "17/11 16:06",
+    "repo": "Ikalus1988/MisakaNet",
+    "pr_number": 5191,
+    "pr_url": "https://github.com/Ikalus1988/MisakaNet/issues/5191#issuecomment-6958047216",
+    "deliverables": "[Bounty] Answer the 2 linked question(s)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#5191)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "17/11 16:06",
+    "repo": "Ikalus1988/MisakaNet",
+    "pr_number": 5192,
+    "pr_url": "https://github.com/Ikalus1988/MisakaNet/issues/5192#issuecomment-6958041249",
+    "deliverables": "[Bounty] Answer the 2 linked question(s)...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#5192)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "17/11 16:06",
+    "repo": "IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix",
+    "pr_number": 2,
+    "pr_url": "https://github.com/IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix/issues/2#issuecomment-6958035144",
+    "deliverables": "[Escrowed $600 USDC] Eliminate ABA generation counter skew across hete...",
+    "value_estimate_usd": "$600 USD (Declarado)",
+    "stage": "COMENTÁRIO TÉCNICO (#2)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 16:00",
     "repo": "IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix",
     "pr_number": 1,

@@ -1,5 +1,65 @@
 [
   {
+    "id": "out_17/11/2026 16:12_[GitLab] gitlab-com/gl-security/product-se...",
+    "timestamp": "17/11/2026 16:12",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitLab",
+    "ref": "[GitLab] gitlab-com/gl-security/product-se...",
+    "summary": "Resposta/Entrega de saída ([GitLab] gitlab-com/gl-security/product-se...) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:12_[GitLab] blazephoenix-group/dex",
+    "timestamp": "17/11/2026 16:12",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitLab",
+    "ref": "[GitLab] blazephoenix-group/dex",
+    "summary": "Resposta/Entrega de saída ([GitLab] blazephoenix-group/dex) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:12_[GitLab] OpenMW/openmw",
+    "timestamp": "17/11/2026 16:12",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitLab",
+    "ref": "[GitLab] OpenMW/openmw",
+    "summary": "Resposta/Entrega de saída ([GitLab] OpenMW/openmw) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_17/11/2026 16:12_GitLab API v4 Sincronizada (86 frentes)",
+    "timestamp": "17/11/2026 16:12",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (86 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (86 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "out_17/11/2026 16:11_zhangjiayang6835-cyber/bounty-plaza#4224",
+    "timestamp": "17/11/2026 16:11",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4224",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4224) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:09_limitlessprojects/Go-Hybrid#4550",
+    "timestamp": "17/11/2026 16:09",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4550",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4550) ➔ Código e proposta enviados"
+  },
+  {
     "id": "out_17/11/2026 16:06_Ikalus1988/MisakaNet#5191",
     "timestamp": "17/11/2026 16:06",
     "category": "DELIVERY_OUT",
@@ -2938,65 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4532",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4532) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4531_2",
-    "timestamp": "17/11 08:47",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4531",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4531) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4530_3",
-    "timestamp": "17/11 08:43",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4530",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4530) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1997_4",
-    "timestamp": "17/11 08:37",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1997",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1997) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1979_5",
-    "timestamp": "17/11 08:09",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1979",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1979) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1964_6",
-    "timestamp": "17/11 07:51",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1964",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1964) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1946_7",
-    "timestamp": "17/11 07:23",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1946",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1946) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
