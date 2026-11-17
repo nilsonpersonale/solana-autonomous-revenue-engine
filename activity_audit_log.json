@@ -1,5 +1,15 @@
 [
   {
+    "id": "out_17/11/2026 16:17_zhangjiayang6835-cyber/bounty-plaza#4223",
+    "timestamp": "17/11/2026 16:17",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza#4223",
+    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4223) ➔ Código e proposta enviados"
+  },
+  {
     "id": "out_17/11/2026 16:14_Ikalus1988/MisakaNet#5190",
     "timestamp": "17/11/2026 16:14",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "Go-Hybrid#3673 (Aprovado)",
     "summary": "E-mail de entrada (Go-Hybrid#3673) ➔ Solução aprovada pelo mantenedor (+$75 USDC em fila)"
-  },
-  {
-    "id": "hist_out_lablab_1106",
-    "timestamp": "06/11/2026 14:20",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA REALIZADA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "lablab-ai/community-content#1106",
-    "summary": "Entrega realizada (lablab-ai#1106) ➔ Tutorial Vectara Chat submetido via PR"
   }
 ]
