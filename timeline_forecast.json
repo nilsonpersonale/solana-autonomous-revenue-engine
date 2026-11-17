@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "16/11 23:28",
+    "repo": "hanzoai/hips",
+    "pr_number": 17,
+    "pr_url": "https://github.com/hanzoai/hips/issues/17#issuecomment-6936124212",
+    "deliverables": "[HIP-1347] Umbrella Research Bounties: Event-Driven Agent Reliability...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#17)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "16/11 23:18",
     "repo": "hanzoai/ml",
     "pr_number": 49,
