@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 16:21",
+    "repo": "zhangjiayang6835-cyber/bounty-plaza",
+    "pr_number": 4222,
+    "pr_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4222#issuecomment-6958405385",
+    "deliverables": "...",
+    "value_estimate_usd": "$450 USD (Declarado)",
+    "stage": "COMENTÁRIO TÉCNICO (#4222)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 16:19",
     "repo": "zhangjiayang6835-cyber/bounty-plaza",
     "pr_number": 4221,
