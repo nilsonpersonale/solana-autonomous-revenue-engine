@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_17/11/2026 03:31_hanzoai/engine",
+    "timestamp": "17/11/2026 03:31",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine",
+    "summary": "E-mail de entrada (hanzoai/engine) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "map_17/11/2026 03:07_GitLab API v4 Sincronizada (80 frentes)",
     "timestamp": "17/11/2026 03:07",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "zhangjiayang6835-cyber/bounty-plaza#4251",
     "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4251) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:18_IES-BoilerRoom/solana-svm-cpi-conformance#...",
-    "timestamp": "15/11/2026 23:18",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "IES-BoilerRoom/solana-svm-cpi-conformance#...",
-    "summary": "Resposta/Entrega de saída (IES-BoilerRoom/solana-svm-cpi-conformance#...) ➔ Código e proposta enviados"
   }
 ]
