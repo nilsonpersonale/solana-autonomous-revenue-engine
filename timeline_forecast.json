@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 08:37",
+    "repo": "OphirPay/OphirPay",
+    "pr_number": 1997,
+    "pr_url": "https://github.com/OphirPay/OphirPay/issues/1997#issuecomment-6946930889",
+    "deliverables": "docs(setup): add step-by-step instructions for running a local Stellar...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1997)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 08:09",
     "repo": "OphirPay/OphirPay",
     "pr_number": 1979,
