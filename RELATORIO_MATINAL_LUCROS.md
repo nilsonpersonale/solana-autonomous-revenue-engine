@@ -1,5 +1,5 @@
 # 🌅 Relatório Matinal Executivo — Operações Noturnas & Lucros
-**Data e Hora do Relatório:** 17/11/2026 16:15:31  
+**Data e Hora do Relatório:** 17/11/2026 16:17:20  
 **Status do Sistema:** 🟢 100% Autônomo e Ativo (Local + Nuvem GitHub Actions)  
 **Túnel Celular 5G:** [https://injuries-barnes-tigers-salt.trycloudflare.com](https://injuries-barnes-tigers-salt.trycloudflare.com)  
 
@@ -16,8 +16,8 @@
 
 ## 2. 📊 Métricas Consolidadas do Pipeline
 * **Total de Oportunidades Mapeadas:** **1125**
-* **Frentes Ativas em Disputa Aberta:** **513**
-* **Valor Financeiro Total em Disputa:** **$4.451,00 USD**
+* **Frentes Ativas em Disputa Aberta:** **514**
+* **Valor Financeiro Total em Disputa:** **$5.051,00 USD**
 * **Entregas de Código & Submissões Hoje:** **41**
 * **Oportunidades Web3 Elegíveis Mapeadas:** **672**
 
