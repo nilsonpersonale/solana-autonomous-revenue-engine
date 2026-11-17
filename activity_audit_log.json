@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_17/11/2026 11:50_OphirPay/OphirPay",
+    "timestamp": "17/11/2026 11:50",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay",
+    "summary": "E-mail de entrada (OphirPay/OphirPay) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "in_16/11/2026 09:10_limitlessprojects/Go-Hybrid",
     "timestamp": "16/11/2026 09:10",
     "category": "EMAIL_IN",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "OphirPay/OphirPay#1964",
     "summary": "Serviço entregue (OphirPay/OphirPay#1964) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1946_7",
-    "timestamp": "17/11 07:23",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1946",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1946) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
