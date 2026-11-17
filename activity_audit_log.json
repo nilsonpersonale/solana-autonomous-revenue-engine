@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_17/11/2026 16:34_IES-BoilerRoom/tokio-ringbuffer-seqcst-mat...",
+    "timestamp": "17/11/2026 16:34",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/tokio-ringbuffer-seqcst-mat...",
+    "summary": "E-mail de entrada (IES-BoilerRoom/tokio-ringbuffer-seqcst-mat...) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "out_16/11/2026 15:23_limitlessprojects/Go-Hybrid#4513",
     "timestamp": "16/11/2026 15:23",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "OphirPay/OphirPay#1946",
     "summary": "Serviço entregue (OphirPay/OphirPay#1946) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1919_26",
-    "timestamp": "17/11 06:54",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1919",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1919) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
