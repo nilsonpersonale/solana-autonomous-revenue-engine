@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 08:58",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4532,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4532#issuecomment-6947380146",
+    "deliverables": "[soundness] hy-check: prelude-private fields of set[T] / option[T] (s....",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4532)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 08:47",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4531,
