@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 16:27",
+    "repo": "Rohank143/BountyScout",
+    "pr_number": 70,
+    "pr_url": "https://github.com/Rohank143/BountyScout/issues/70#issuecomment-6958560558",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#70)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 16:25",
     "repo": "consenlabs/tokenlon-contracts",
     "pr_number": 350,
