@@ -1,5 +1,35 @@
 [
   {
+    "id": "out_16/11/2026 08:57_limitlessprojects/Go-Hybrid#4511",
+    "timestamp": "16/11/2026 08:57",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4511",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4511) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_16/11/2026 01:00_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 01:00",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_17/11/2026 10:42_limitlessprojects/Go-Hybrid#4537",
+    "timestamp": "17/11/2026 10:42",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4537",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4537) ➔ Código e proposta enviados"
+  },
+  {
     "id": "in_17/11/2026 09:23_OphirPay/OphirPay",
     "timestamp": "17/11/2026 09:23",
     "category": "EMAIL_IN",
@@ -2968,35 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-SOLUSDT",
     "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.3x) [STOP_LOSS] ➔ P&L $-0.03"
-  },
-  {
-    "id": "rsim_o_BINANCE-SOLUSDT_09:02:24",
-    "timestamp": "16/11/2026 09:02:24",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "SOLUSDT",
-    "summary": "[Paper Trading] BUY LONG [SOLUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI @ $71.21 (MC 63%)"
-  },
-  {
-    "id": "out_16/11/2026 08:57_limitlessprojects/Go-Hybrid#4511",
-    "timestamp": "16/11/2026 08:57",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4511",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4511) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 01:00_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "16/11/2026 01:00",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
   }
 ]
