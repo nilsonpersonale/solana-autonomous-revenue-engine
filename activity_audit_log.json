@@ -1,5 +1,15 @@
 [
   {
+    "id": "map_16/11/2026 21:26_Codeberg Forgejo Sincronizado (136 frentes...",
+    "timestamp": "16/11/2026 21:26",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (136 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (136 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "out_16/11/2026 00:55_zhangjiayang6835-cyber/bounty-plaza#4254",
     "timestamp": "16/11/2026 00:55",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "Binance 5m (Simulação)",
     "ref": "BINANCE-ETHUSDT",
     "summary": "[Paper Trading] SELL SHORT [ETHUSDT] BREAKDOWN_5M (EMA9<21 | RSI 20.1 [STOP_LOSS] ➔ P&L $-0.02"
-  },
-  {
-    "id": "rsim_c_BINANCE-SOLUSDT_07:27:56_STOP_LOSS",
-    "timestamp": "16/11/2026 07:27:56",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-SOLUSDT",
-    "summary": "[Paper Trading] SELL SHORT [SOLUSDT] DOWNTREND_5M (EMA9<21 | RSI 44.4 [STOP_LOSS] ➔ P&L $-0.02"
   }
 ]
