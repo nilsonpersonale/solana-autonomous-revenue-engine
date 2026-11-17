@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "17/11 05:28",
+    "repo": "OphirPay/OphirPay",
+    "pr_number": 1894,
+    "pr_url": "https://github.com/OphirPay/OphirPay/issues/1894#issuecomment-6942819230",
+    "deliverables": "feat(ui): add copy-to-clipboard feedback tooltip on recipient addresse...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1894)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "17/11 05:28",
+    "repo": "OphirPay/OphirPay",
+    "pr_number": 1895,
+    "pr_url": "https://github.com/OphirPay/OphirPay/issues/1895#issuecomment-6942815984",
+    "deliverables": "feat(ui): add search and memo filter in ScheduledPaymentsList...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1895)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 05:26",
     "repo": "OphirPay/OphirPay",
     "pr_number": 1893,
