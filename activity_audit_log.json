@@ -1,5 +1,335 @@
 [
   {
+    "id": "in_16/11/2026 09:10_limitlessprojects/Go-Hybrid",
+    "timestamp": "16/11/2026 09:10",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid",
+    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 02:01_zoo-apps/papers#2",
+    "timestamp": "16/11/2026 02:01",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#2",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#2) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:01_zoo-apps/papers#3",
+    "timestamp": "16/11/2026 02:01",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#3",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#3) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:01_hanzoai/engine#64",
+    "timestamp": "16/11/2026 02:01",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#64",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#64) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_16/11/2026 02:00_zoo-apps/gym",
+    "timestamp": "16/11/2026 02:00",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym",
+    "summary": "E-mail de entrada (zoo-apps/gym) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 01:59_zoo-apps/papers#4",
+    "timestamp": "16/11/2026 01:59",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#4",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#4) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:59_zoo-apps/papers#5",
+    "timestamp": "16/11/2026 01:59",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#5",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#5) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:59_zoo-apps/papers#6",
+    "timestamp": "16/11/2026 01:59",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#6",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#6) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:58_zoo-apps/papers#7",
+    "timestamp": "16/11/2026 01:58",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#7",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#7) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:58_zoo-apps/papers#8",
+    "timestamp": "16/11/2026 01:58",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#8",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#8) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:58_zoo-apps/papers#9",
+    "timestamp": "16/11/2026 01:58",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#9",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#9) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_16/11/2026 01:57_zoo-apps/gym",
+    "timestamp": "16/11/2026 01:57",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym",
+    "summary": "E-mail de entrada (zoo-apps/gym) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/papers#10",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#10",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#10) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/papers#11",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#11",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#11) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/gym#3",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym#3",
+    "summary": "Resposta/Entrega de saída (zoo-apps/gym#3) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/gym#4",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym#4",
+    "summary": "Resposta/Entrega de saída (zoo-apps/gym#4) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:56_zoo-apps/gym#5",
+    "timestamp": "16/11/2026 01:56",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym#5",
+    "summary": "Resposta/Entrega de saída (zoo-apps/gym#5) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_16/11/2026 01:55_zoo-apps/gym",
+    "timestamp": "16/11/2026 01:55",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym",
+    "summary": "E-mail de entrada (zoo-apps/gym) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 01:54_zoo-apps/gym#7",
+    "timestamp": "16/11/2026 01:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/gym#7",
+    "summary": "Resposta/Entrega de saída (zoo-apps/gym#7) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:54_zoo-apps/papers#12",
+    "timestamp": "16/11/2026 01:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#12",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#12) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:54_zoo-apps/papers#13",
+    "timestamp": "16/11/2026 01:54",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#13",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#13) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:53_zoo-apps/papers#14",
+    "timestamp": "16/11/2026 01:53",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#14",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#14) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:53_zoo-apps/papers#15",
+    "timestamp": "16/11/2026 01:53",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#15",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#15) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 01:53_zoo-apps/papers#16",
+    "timestamp": "16/11/2026 01:53",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers#16",
+    "summary": "Resposta/Entrega de saída (zoo-apps/papers#16) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_16/11/2026 01:19_GitLab API v4 Sincronizada (76 frentes)",
+    "timestamp": "16/11/2026 01:19",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (76 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (76 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_16/11/2026 01:04_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 01:04",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 01:04_relayhop/sn-monetization-runtime",
+    "timestamp": "16/11/2026 01:04",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime",
+    "summary": "E-mail de entrada (relayhop/sn-monetization-runtime) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 01:02_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 01:02",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 01:02_relayhop/sn-monetization-runtime",
+    "timestamp": "16/11/2026 01:02",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "relayhop/sn-monetization-runtime",
+    "summary": "E-mail de entrada (relayhop/sn-monetization-runtime) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 01:01_zhangjiayang6835-cyber/bounty-plaza",
+    "timestamp": "16/11/2026 01:01",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zhangjiayang6835-cyber/bounty-plaza",
+    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "rsim_c_BINANCE-SOLUSDT_09:13:47_STOP_LOSS",
+    "timestamp": "17/11/2026 09:13:47",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-SOLUSDT",
+    "summary": "[Paper Trading] BUY LONG [SOLUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "rsim_c_BINANCE-LINKUSDT_09:03:50_STOP_LOSS",
+    "timestamp": "17/11/2026 09:03:50",
+    "category": "DELIVERY_OUT",
+    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
+    "badge_color": "#f59e0b",
+    "platform": "Binance 5m (Simulação)",
+    "ref": "BINANCE-LINKUSDT",
+    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.0x [STOP_LOSS] ➔ P&L $-0.03"
+  },
+  {
+    "id": "POLYMARKET-GROK-CzpEzSIRnp-2026-11-17 11",
+    "timestamp": "2026-11-17 11:29:24",
+    "type": "SERVICO_MAPEADO",
+    "portal": "Polymarket",
+    "repo": "Polymarket/WEATHER_NOAA",
+    "summary": "🎯 [Grok/Argona Survival Bot] Assimetria detectada: 'Will United States combat climate change before 2040?...' | BUY YES @ q=50% vs Fair p=58% (Edge +8.07% | Kelly 5.65%)",
+    "status_action": "Auditado pelos 6 Agentes (HOLT->BRAM->ILSA->KETT->RIGO->TESS) • Estratégia: MULTI-MARKET KELLY + CLOB SPREAD CAPTURE",
+    "url": "https://manifold.markets/DudleyDOODOO/will-united-states-combat-climate-c"
+  },
+  {
     "id": "rsim_c_BINANCE-SOLUSDT_09:02:24_STOP_LOSS",
     "timestamp": "17/11/2026 09:02:24",
     "category": "DELIVERY_OUT",
@@ -2490,513 +2820,183 @@
     "summary": "Resposta/Entrega de saída (hellonearportal-dotcom/nearportal-demo-tas...) ➔ Código e proposta enviados"
   },
   {
-    "id": "out_15/11/2026 23:57_Ikalus1988/MisakaNet#4998",
-    "timestamp": "15/11/2026 23:57",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
+    "id": "hist_out_abby_215",
+    "timestamp": "07/11/2026 11:20",
+    "category": "EMAIL_OUT",
+    "badge": "📤 E-MAIL / RESPOSTA SAÍDA",
     "badge_color": "#10b981",
     "platform": "GitHub",
-    "ref": "Ikalus1988/MisakaNet#4998",
-    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#4998) ➔ Código e proposta enviados"
+    "ref": "tryabby/abby#215",
+    "summary": "E-mail de entrada #215 respondido ➔ Correção @tryabby/vue (commit 8069ac8) enviada"
   },
   {
-    "id": "out_16/11/2026 02:01_zoo-apps/papers#2",
-    "timestamp": "16/11/2026 02:01",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#2",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#2) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:01_zoo-apps/papers#3",
-    "timestamp": "16/11/2026 02:01",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#3",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#3) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "rsim_c_BINANCE-SOLUSDT_09:13:47_STOP_LOSS",
-    "timestamp": "16/11/2026 09:13:47",
-    "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-SOLUSDT",
-    "summary": "[Paper Trading] BUY LONG [SOLUSDT] TREND_PULLBACK_5M (EMA9>21 | RSI [STOP_LOSS] ➔ P&L $-0.03"
-  },
-  {
-    "id": "out_16/11/2026 02:01_hanzoai/engine#64",
-    "timestamp": "16/11/2026 02:01",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#64",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#64) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 02:00_zoo-apps/gym",
-    "timestamp": "16/11/2026 02:00",
+    "id": "hist_in_abby_215",
+    "timestamp": "07/11/2026 11:14",
     "category": "EMAIL_IN",
     "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
+    "badge_color": "#0284c7",
     "platform": "GitHub",
-    "ref": "zoo-apps/gym",
-    "summary": "E-mail de entrada (zoo-apps/gym) ➔ Analisado: Sem necessidade de resposta"
+    "ref": "tryabby/abby#215 (CodeRabbit)",
+    "summary": "E-mail de entrada (tryabby/abby#215) ➔ Solicitação de ajuste técnico: Respondido"
   },
   {
-    "id": "out_16/11/2026 01:59_zoo-apps/papers#4",
-    "timestamp": "16/11/2026 01:59",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#4",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#4) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:59_zoo-apps/papers#5",
-    "timestamp": "16/11/2026 01:59",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#5",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#5) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:59_zoo-apps/papers#6",
-    "timestamp": "16/11/2026 01:59",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#6",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#6) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:58_zoo-apps/papers#7",
-    "timestamp": "16/11/2026 01:58",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#7",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#7) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:58_zoo-apps/papers#8",
-    "timestamp": "16/11/2026 01:58",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#8",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#8) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:58_zoo-apps/papers#9",
-    "timestamp": "16/11/2026 01:58",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#9",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#9) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 01:57_zoo-apps/gym",
-    "timestamp": "16/11/2026 01:57",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zoo-apps/gym",
-    "summary": "E-mail de entrada (zoo-apps/gym) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_15/11/2026 23:55_Ikalus1988/MisakaNet#5000",
-    "timestamp": "15/11/2026 23:55",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Ikalus1988/MisakaNet#5000",
-    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#5000) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:56_zoo-apps/papers#10",
-    "timestamp": "16/11/2026 01:56",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#10",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#10) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:56_zoo-apps/papers#11",
-    "timestamp": "16/11/2026 01:56",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#11",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#11) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:56_zoo-apps/gym#3",
-    "timestamp": "16/11/2026 01:56",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/gym#3",
-    "summary": "Resposta/Entrega de saída (zoo-apps/gym#3) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:56_zoo-apps/gym#4",
-    "timestamp": "16/11/2026 01:56",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/gym#4",
-    "summary": "Resposta/Entrega de saída (zoo-apps/gym#4) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:56_zoo-apps/gym#5",
-    "timestamp": "16/11/2026 01:56",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/gym#5",
-    "summary": "Resposta/Entrega de saída (zoo-apps/gym#5) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 01:55_zoo-apps/gym",
-    "timestamp": "16/11/2026 01:55",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zoo-apps/gym",
-    "summary": "E-mail de entrada (zoo-apps/gym) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 09:10_limitlessprojects/Go-Hybrid",
-    "timestamp": "16/11/2026 09:10",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid",
-    "summary": "E-mail de entrada (limitlessprojects/Go-Hybrid) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_16/11/2026 01:54_zoo-apps/gym#7",
-    "timestamp": "16/11/2026 01:54",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/gym#7",
-    "summary": "Resposta/Entrega de saída (zoo-apps/gym#7) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:54_zoo-apps/papers#12",
-    "timestamp": "16/11/2026 01:54",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#12",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#12) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:54_zoo-apps/papers#13",
-    "timestamp": "16/11/2026 01:54",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#13",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#13) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:53_zoo-apps/papers#14",
-    "timestamp": "16/11/2026 01:53",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#14",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#14) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:53_zoo-apps/papers#15",
-    "timestamp": "16/11/2026 01:53",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#15",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#15) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 01:53_zoo-apps/papers#16",
-    "timestamp": "16/11/2026 01:53",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers#16",
-    "summary": "Resposta/Entrega de saída (zoo-apps/papers#16) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:51_Tyaoo/picker#1562",
-    "timestamp": "15/11/2026 23:51",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Tyaoo/picker#1562",
-    "summary": "Resposta/Entrega de saída (Tyaoo/picker#1562) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:51_alfrexo95/bounty-bot#85",
-    "timestamp": "15/11/2026 23:51",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "alfrexo95/bounty-bot#85",
-    "summary": "Resposta/Entrega de saída (alfrexo95/bounty-bot#85) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:45_Ikalus1988/MisakaNet#5003",
-    "timestamp": "15/11/2026 23:45",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Ikalus1988/MisakaNet#5003",
-    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#5003) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:43_PhanKhoa95/oss-bot-trap-benchmark#100",
-    "timestamp": "15/11/2026 23:43",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "PhanKhoa95/oss-bot-trap-benchmark#100",
-    "summary": "Resposta/Entrega de saída (PhanKhoa95/oss-bot-trap-benchmark#100) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:41_PhanKhoa95/oss-bot-trap-benchmark#101",
-    "timestamp": "15/11/2026 23:41",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "PhanKhoa95/oss-bot-trap-benchmark#101",
-    "summary": "Resposta/Entrega de saída (PhanKhoa95/oss-bot-trap-benchmark#101) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_16/11/2026 01:19_GitLab API v4 Sincronizada (76 frentes)",
-    "timestamp": "16/11/2026 01:19",
+    "id": "hist_map_radicle_init",
+    "timestamp": "07/11/2026 19:06",
     "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
+    "badge": "🔍 NOVO SERVIÇO",
+    "badge_color": "#a855f7",
+    "platform": "Radicle",
+    "ref": "Radicle Heartwood P2P (8 serviços)",
+    "summary": "Novos serviços mapeados no Radicle P2P ➔ Identidade DID ativa e 8 frentes registradas"
+  },
+  {
+    "id": "hist_map_gitlab_init",
+    "timestamp": "07/11/2026 19:06",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 NOVO SERVIÇO",
+    "badge_color": "#fc6d26",
     "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (76 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (76 frentes)) ➔ Registrado no painel"
+    "ref": "GitLab API v4 (8 bounties)",
+    "summary": "Novos serviços mapeados no GitLab ➔ 8 issues de recompensa adicionadas à fila"
   },
   {
-    "id": "in_16/11/2026 01:04_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "16/11/2026 01:04",
+    "id": "hist_map_codeberg_init",
+    "timestamp": "07/11/2026 19:06",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 NOVO SERVIÇO",
+    "badge_color": "#2185d0",
+    "platform": "Codeberg",
+    "ref": "Codeberg FOSS (4 projetos)",
+    "summary": "Novos serviços mapeados no Codeberg ➔ 4 projetos FOSS (No-Crypto) catalogados"
+  },
+  {
+    "id": "hist_map_bitbucket_init",
+    "timestamp": "07/11/2026 19:06",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 NOVO SERVIÇO",
+    "badge_color": "#3b82f6",
+    "platform": "Bitbucket",
+    "ref": "Bitbucket Cloud (9 repos)",
+    "summary": "Novos serviços mapeados no Bitbucket ➔ 9 repositórios Atlassian monitorados"
+  },
+  {
+    "id": "hist_out_gohybrid_3782",
+    "timestamp": "07/11/2026 02:15",
+    "category": "EMAIL_OUT",
+    "badge": "📤 E-MAIL / RESPOSTA SAÍDA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "Go-Hybrid#3782 (Discussion #295)",
+    "summary": "E-mail/Resposta de saída (Go-Hybrid#3782) ➔ Fix SemVer submetido e carteira registrada"
+  },
+  {
+    "id": "hist_in_gohybrid_3673",
+    "timestamp": "06/11/2026 18:40",
     "category": "EMAIL_IN",
     "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_15/11/2026 23:39_PhanKhoa95/oss-bot-trap-benchmark#102",
-    "timestamp": "15/11/2026 23:39",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
     "badge_color": "#10b981",
     "platform": "GitHub",
-    "ref": "PhanKhoa95/oss-bot-trap-benchmark#102",
-    "summary": "Resposta/Entrega de saída (PhanKhoa95/oss-bot-trap-benchmark#102) ➔ Código e proposta enviados"
+    "ref": "Go-Hybrid#3673 (Aprovado)",
+    "summary": "E-mail de entrada (Go-Hybrid#3673) ➔ Solução aprovada pelo mantenedor (+$75 USDC em fila)"
   },
   {
-    "id": "in_16/11/2026 01:04_relayhop/sn-monetization-runtime",
-    "timestamp": "16/11/2026 01:04",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "relayhop/sn-monetization-runtime",
-    "summary": "E-mail de entrada (relayhop/sn-monetization-runtime) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_15/11/2026 23:37_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "15/11/2026 23:37",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 01:02_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "16/11/2026 01:02",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_15/11/2026 23:37_PhanKhoa95/oss-bot-trap-benchmark#103",
-    "timestamp": "15/11/2026 23:37",
+    "id": "hist_out_lablab_1106",
+    "timestamp": "06/11/2026 14:20",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge": "⚡ ENTREGA REALIZADA",
     "badge_color": "#10b981",
     "platform": "GitHub",
-    "ref": "PhanKhoa95/oss-bot-trap-benchmark#103",
-    "summary": "Resposta/Entrega de saída (PhanKhoa95/oss-bot-trap-benchmark#103) ➔ Código e proposta enviados"
+    "ref": "lablab-ai/community-content#1106",
+    "summary": "Entrega realizada (lablab-ai#1106) ➔ Tutorial Vectara Chat submetido via PR"
   },
   {
-    "id": "in_16/11/2026 01:02_relayhop/sn-monetization-runtime",
-    "timestamp": "16/11/2026 01:02",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "relayhop/sn-monetization-runtime",
-    "summary": "E-mail de entrada (relayhop/sn-monetization-runtime) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 01:01_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "16/11/2026 01:01",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_15/11/2026 23:35_zhangjiayang6835-cyber/bounty-plaza",
-    "timestamp": "15/11/2026 23:35",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza",
-    "summary": "E-mail de entrada (zhangjiayang6835-cyber/bounty-plaza) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_15/11/2026 23:35_lablab-ai/community-content#462",
-    "timestamp": "15/11/2026 23:35",
+    "id": "hist_out_superteam_repos",
+    "timestamp": "05/11/2026 16:30",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge": "⚡ ENTREGA REALIZADA",
     "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "lablab-ai/community-content#462",
-    "summary": "Resposta/Entrega de saída (lablab-ai/community-content#462) ➔ Código e proposta enviados"
+    "platform": "Superteam",
+    "ref": "Solana Multihopper & Block Ordering",
+    "summary": "Entrega realizada (Superteam Solana) ➔ 3 repositórios públicos construídos e publicados"
   },
   {
-    "id": "out_15/11/2026 23:34_zhangjiayang6835-cyber/bounty-plaza#4347",
-    "timestamp": "15/11/2026 23:34",
+    "id": "tl_limitlessprojects/Go-Hybrid_4537_0",
+    "timestamp": "17/11 10:42",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
     "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4347",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4347) ➔ Código e proposta enviados"
+    "ref": "limitlessprojects/Go-Hybrid#4537",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4537) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "out_15/11/2026 23:33_paraloom-labs/paraloom-core#1337",
-    "timestamp": "15/11/2026 23:33",
+    "id": "tl_limitlessprojects/Go-Hybrid_4532_1",
+    "timestamp": "17/11 08:58",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
     "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core#1337",
-    "summary": "Resposta/Entrega de saída (paraloom-labs/paraloom-core#1337) ➔ Código e proposta enviados"
+    "ref": "limitlessprojects/Go-Hybrid#4532",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4532) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "out_15/11/2026 23:32_zhangjiayang6835-cyber/bounty-plaza#4339",
-    "timestamp": "15/11/2026 23:32",
+    "id": "tl_limitlessprojects/Go-Hybrid_4531_2",
+    "timestamp": "17/11 08:47",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
     "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4339",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4339) ➔ Código e proposta enviados"
+    "ref": "limitlessprojects/Go-Hybrid#4531",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4531) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "out_15/11/2026 23:32_hanzoai/ml#38",
-    "timestamp": "15/11/2026 23:32",
+    "id": "tl_limitlessprojects/Go-Hybrid_4530_3",
+    "timestamp": "17/11 08:43",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
     "platform": "GitHub",
-    "ref": "hanzoai/ml#38",
-    "summary": "Resposta/Entrega de saída (hanzoai/ml#38) ➔ Código e proposta enviados"
+    "ref": "limitlessprojects/Go-Hybrid#4530",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4530) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "out_15/11/2026 23:32_hanzoai/ml#39",
-    "timestamp": "15/11/2026 23:32",
+    "id": "tl_OphirPay/OphirPay_1997_4",
+    "timestamp": "17/11 08:37",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
     "platform": "GitHub",
-    "ref": "hanzoai/ml#39",
-    "summary": "Resposta/Entrega de saída (hanzoai/ml#39) ➔ Código e proposta enviados"
+    "ref": "OphirPay/OphirPay#1997",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1997) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "rsim_c_BINANCE-LINKUSDT_09:03:50_STOP_LOSS",
-    "timestamp": "16/11/2026 09:03:50",
+    "id": "tl_OphirPay/OphirPay_1979_5",
+    "timestamp": "17/11 08:09",
     "category": "DELIVERY_OUT",
-    "badge": "🧪 [SIMULAÇÃO] STOP / EXIT",
-    "badge_color": "#f59e0b",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "BINANCE-LINKUSDT",
-    "summary": "[Paper Trading] BUY LONG [LINKUSDT] BREAKOUT_5M (EMA9>21 | Vol 1.0x [STOP_LOSS] ➔ P&L $-0.03"
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1979",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1979) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "out_15/11/2026 23:32_hanzoai/ml#40",
-    "timestamp": "15/11/2026 23:32",
+    "id": "tl_OphirPay/OphirPay_1964_6",
+    "timestamp": "17/11 07:51",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
     "platform": "GitHub",
-    "ref": "hanzoai/ml#40",
-    "summary": "Resposta/Entrega de saída (hanzoai/ml#40) ➔ Código e proposta enviados"
+    "ref": "OphirPay/OphirPay#1964",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1964) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   },
   {
-    "id": "out_15/11/2026 23:31_hanzoai/engine#48",
-    "timestamp": "15/11/2026 23:31",
+    "id": "tl_OphirPay/OphirPay_1946_7",
+    "timestamp": "17/11 07:23",
     "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
     "platform": "GitHub",
-    "ref": "hanzoai/engine#48",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#48) ➔ Código e proposta enviados"
+    "ref": "OphirPay/OphirPay#1946",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1946) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
