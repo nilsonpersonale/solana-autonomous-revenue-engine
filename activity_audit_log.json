@@ -1,5 +1,15 @@
 [
   {
+    "id": "map_17/11/2026 14:38_Codeberg Forgejo Sincronizado (155 frentes...",
+    "timestamp": "17/11/2026 14:38",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (155 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (155 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "map_17/11/2026 14:03_Codeberg Forgejo Sincronizado (154 frentes...",
     "timestamp": "17/11/2026 14:03",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "hanzoai/hips#15",
     "summary": "Serviço entregue (hanzoai/hips#15) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4524_16",
-    "timestamp": "17/11 05:03",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4524",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4524) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
