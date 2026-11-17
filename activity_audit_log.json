@@ -1,5 +1,285 @@
 [
   {
+    "id": "in_16/11/2026 11:49_hanzoai/cloud",
+    "timestamp": "16/11/2026 11:49",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud",
+    "summary": "E-mail de entrada (hanzoai/cloud) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "in_16/11/2026 11:45_hanzoai/cloud",
+    "timestamp": "16/11/2026 11:45",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud",
+    "summary": "E-mail de entrada (hanzoai/cloud) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 11:17_SPLURT-Station/S.P.L.U.R.T-tg#1410",
+    "timestamp": "16/11/2026 11:17",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "SPLURT-Station/S.P.L.U.R.T-tg#1410",
+    "summary": "Resposta/Entrega de saída (SPLURT-Station/S.P.L.U.R.T-tg#1410) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_16/11/2026 11:04_Codeberg Forgejo Sincronizado (134 frentes...",
+    "timestamp": "16/11/2026 11:04",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (134 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (134 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_16/11/2026 10:02_GitLab API v4 Sincronizada (77 frentes)",
+    "timestamp": "16/11/2026 10:02",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (77 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (77 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "in_16/11/2026 10:01_hanzoai/agents",
+    "timestamp": "16/11/2026 10:01",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "hanzoai/agents",
+    "summary": "E-mail de entrada (hanzoai/agents) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 02:10_hanzoai/cloud#13",
+    "timestamp": "16/11/2026 02:10",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud#13",
+    "summary": "Resposta/Entrega de saída (hanzoai/cloud#13) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:09_hanzoai/cloud#14",
+    "timestamp": "16/11/2026 02:09",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud#14",
+    "summary": "Resposta/Entrega de saída (hanzoai/cloud#14) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:09_hanzoai/vfs#38",
+    "timestamp": "16/11/2026 02:09",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/vfs#38",
+    "summary": "Resposta/Entrega de saída (hanzoai/vfs#38) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:08_hanzoai/cloud#15",
+    "timestamp": "16/11/2026 02:08",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud#15",
+    "summary": "Resposta/Entrega de saída (hanzoai/cloud#15) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:08_hanzoai/engine#65",
+    "timestamp": "16/11/2026 02:08",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#65",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#65) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:08_hanzoai/engine#66",
+    "timestamp": "16/11/2026 02:08",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#66",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#66) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:08_hanzoai/engine#67",
+    "timestamp": "16/11/2026 02:08",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#67",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#67) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:06_hanzoai/engine#68",
+    "timestamp": "16/11/2026 02:06",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#68",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#68) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:06_hanzoai/engine#69",
+    "timestamp": "16/11/2026 02:06",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#69",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#69) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:06_hanzoai/engine#70",
+    "timestamp": "16/11/2026 02:06",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#70",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#70) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:06_hanzoai/engine#71",
+    "timestamp": "16/11/2026 02:06",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#71",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#71) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:06_hanzoai/engine#72",
+    "timestamp": "16/11/2026 02:06",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#72",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#72) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:05_hanzoai/engine#73",
+    "timestamp": "16/11/2026 02:05",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/engine#73",
+    "summary": "Resposta/Entrega de saída (hanzoai/engine#73) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "in_16/11/2026 02:04_zoo-apps/papers",
+    "timestamp": "16/11/2026 02:04",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "zoo-apps/papers",
+    "summary": "E-mail de entrada (zoo-apps/papers) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
+    "id": "out_16/11/2026 02:04_hanzoai/vfs#39",
+    "timestamp": "16/11/2026 02:04",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/vfs#39",
+    "summary": "Resposta/Entrega de saída (hanzoai/vfs#39) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:04_hanzoai/cloud#16",
+    "timestamp": "16/11/2026 02:04",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud#16",
+    "summary": "Resposta/Entrega de saída (hanzoai/cloud#16) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:03_hanzoai/cloud#17",
+    "timestamp": "16/11/2026 02:03",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud#17",
+    "summary": "Resposta/Entrega de saída (hanzoai/cloud#17) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:03_hanzoai/cloud#18",
+    "timestamp": "16/11/2026 02:03",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud#18",
+    "summary": "Resposta/Entrega de saída (hanzoai/cloud#18) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:03_hanzoai/cloud#19",
+    "timestamp": "16/11/2026 02:03",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud#19",
+    "summary": "Resposta/Entrega de saída (hanzoai/cloud#19) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:03_hanzoai/cloud#20",
+    "timestamp": "16/11/2026 02:03",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "hanzoai/cloud#20",
+    "summary": "Resposta/Entrega de saída (hanzoai/cloud#20) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_16/11/2026 02:03_limitlessprojects/Go-Hybrid#4506",
+    "timestamp": "16/11/2026 02:03",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4506",
+    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4506) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "POLYMARKET-GROK-CzpEzSIRnp-2026-11-17 12",
+    "timestamp": "2026-11-17 12:37:05",
+    "type": "SERVICO_MAPEADO",
+    "portal": "Polymarket",
+    "repo": "Polymarket/WEATHER_NOAA",
+    "summary": "🎯 [Grok/Argona Survival Bot] Assimetria detectada: 'Will United States combat climate change before 2040?...' | BUY YES @ q=50% vs Fair p=58% (Edge +8.23% | Kelly 5.76%)",
+    "status_action": "Auditado pelos 6 Agentes (HOLT->BRAM->ILSA->KETT->RIGO->TESS) • Estratégia: MULTI-MARKET KELLY + CLOB SPREAD CAPTURE",
+    "url": "https://manifold.markets/DudleyDOODOO/will-united-states-combat-climate-c"
+  },
+  {
     "id": "map_17/11/2026 11:55_Nó Radicle P2P Sincronizado (32 frentes)",
     "timestamp": "17/11/2026 11:55",
     "category": "SERVICE_MAPPED",
@@ -2490,376 +2770,6 @@
     "summary": "E-mail de entrada (bshelby88/raen-bounties) ➔ Analisado e Respondido"
   },
   {
-    "id": "in_16/11/2026 11:49_hanzoai/cloud",
-    "timestamp": "16/11/2026 11:49",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud",
-    "summary": "E-mail de entrada (hanzoai/cloud) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_16/11/2026 11:45_hanzoai/cloud",
-    "timestamp": "16/11/2026 11:45",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud",
-    "summary": "E-mail de entrada (hanzoai/cloud) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_16/11/2026 11:17_SPLURT-Station/S.P.L.U.R.T-tg#1410",
-    "timestamp": "16/11/2026 11:17",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "SPLURT-Station/S.P.L.U.R.T-tg#1410",
-    "summary": "Resposta/Entrega de saída (SPLURT-Station/S.P.L.U.R.T-tg#1410) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:10_bshelby88/raen-bounties#18",
-    "timestamp": "16/11/2026 00:10",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "bshelby88/raen-bounties#18",
-    "summary": "Resposta/Entrega de saída (bshelby88/raen-bounties#18) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:10_bshelby88/raen-bounties#19",
-    "timestamp": "16/11/2026 00:10",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "bshelby88/raen-bounties#19",
-    "summary": "Resposta/Entrega de saída (bshelby88/raen-bounties#19) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:10_bshelby88/raen-bounties#20",
-    "timestamp": "16/11/2026 00:10",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "bshelby88/raen-bounties#20",
-    "summary": "Resposta/Entrega de saída (bshelby88/raen-bounties#20) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "map_16/11/2026 11:04_Codeberg Forgejo Sincronizado (134 frentes...",
-    "timestamp": "16/11/2026 11:04",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (134 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (134 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_16/11/2026 10:02_GitLab API v4 Sincronizada (77 frentes)",
-    "timestamp": "16/11/2026 10:02",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (77 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (77 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "in_16/11/2026 10:01_hanzoai/agents",
-    "timestamp": "16/11/2026 10:01",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "hanzoai/agents",
-    "summary": "E-mail de entrada (hanzoai/agents) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_16/11/2026 02:10_hanzoai/cloud#13",
-    "timestamp": "16/11/2026 02:10",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud#13",
-    "summary": "Resposta/Entrega de saída (hanzoai/cloud#13) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:09_hanzoai/cloud#14",
-    "timestamp": "16/11/2026 02:09",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud#14",
-    "summary": "Resposta/Entrega de saída (hanzoai/cloud#14) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:09_hanzoai/vfs#38",
-    "timestamp": "16/11/2026 02:09",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/vfs#38",
-    "summary": "Resposta/Entrega de saída (hanzoai/vfs#38) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:08_hanzoai/cloud#15",
-    "timestamp": "16/11/2026 02:08",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud#15",
-    "summary": "Resposta/Entrega de saída (hanzoai/cloud#15) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:08_hanzoai/engine#65",
-    "timestamp": "16/11/2026 02:08",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#65",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#65) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:08_hanzoai/engine#66",
-    "timestamp": "16/11/2026 02:08",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#66",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#66) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:08_hanzoai/engine#67",
-    "timestamp": "16/11/2026 02:08",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#67",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#67) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:06_hanzoai/engine#68",
-    "timestamp": "16/11/2026 02:06",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#68",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#68) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:06_hanzoai/engine#69",
-    "timestamp": "16/11/2026 02:06",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#69",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#69) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:06_hanzoai/engine#70",
-    "timestamp": "16/11/2026 02:06",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#70",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#70) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:06_hanzoai/engine#71",
-    "timestamp": "16/11/2026 02:06",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#71",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#71) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:06_hanzoai/engine#72",
-    "timestamp": "16/11/2026 02:06",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#72",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#72) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:05_hanzoai/engine#73",
-    "timestamp": "16/11/2026 02:05",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#73",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#73) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "in_16/11/2026 02:04_zoo-apps/papers",
-    "timestamp": "16/11/2026 02:04",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "zoo-apps/papers",
-    "summary": "E-mail de entrada (zoo-apps/papers) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "out_16/11/2026 00:05_Ikalus1988/MisakaNet#4907",
-    "timestamp": "16/11/2026 00:05",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Ikalus1988/MisakaNet#4907",
-    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#4907) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:04_hanzoai/vfs#39",
-    "timestamp": "16/11/2026 02:04",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/vfs#39",
-    "summary": "Resposta/Entrega de saída (hanzoai/vfs#39) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:04_hanzoai/cloud#16",
-    "timestamp": "16/11/2026 02:04",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud#16",
-    "summary": "Resposta/Entrega de saída (hanzoai/cloud#16) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:03_hanzoai/cloud#17",
-    "timestamp": "16/11/2026 02:03",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud#17",
-    "summary": "Resposta/Entrega de saída (hanzoai/cloud#17) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:03_hanzoai/cloud#18",
-    "timestamp": "16/11/2026 02:03",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud#18",
-    "summary": "Resposta/Entrega de saída (hanzoai/cloud#18) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:03_hanzoai/cloud#19",
-    "timestamp": "16/11/2026 02:03",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud#19",
-    "summary": "Resposta/Entrega de saída (hanzoai/cloud#19) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:03_hanzoai/cloud#20",
-    "timestamp": "16/11/2026 02:03",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/cloud#20",
-    "summary": "Resposta/Entrega de saída (hanzoai/cloud#20) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 02:03_limitlessprojects/Go-Hybrid#4506",
-    "timestamp": "16/11/2026 02:03",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4506",
-    "summary": "Resposta/Entrega de saída (limitlessprojects/Go-Hybrid#4506) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:03_spl1ce0/spl1ceAI#5",
-    "timestamp": "16/11/2026 00:03",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "spl1ce0/spl1ceAI#5",
-    "summary": "Resposta/Entrega de saída (spl1ce0/spl1ceAI#5) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:03_Ikalus1988/MisakaNet#4996",
-    "timestamp": "16/11/2026 00:03",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Ikalus1988/MisakaNet#4996",
-    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#4996) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:03_Ikalus1988/MisakaNet#5002",
-    "timestamp": "16/11/2026 00:03",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Ikalus1988/MisakaNet#5002",
-    "summary": "Resposta/Entrega de saída (Ikalus1988/MisakaNet#5002) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:01_MrDecryptDecipher/2026-04-monetrix-submiss...",
-    "timestamp": "16/11/2026 00:01",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "MrDecryptDecipher/2026-04-monetrix-submiss...",
-    "summary": "Resposta/Entrega de saída (MrDecryptDecipher/2026-04-monetrix-submiss...) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_16/11/2026 00:01_alfrexo95/bounty-bot#75",
-    "timestamp": "16/11/2026 00:01",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "alfrexo95/bounty-bot#75",
-    "summary": "Resposta/Entrega de saída (alfrexo95/bounty-bot#75) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:59_hellonearportal-dotcom/nearportal-demo-tas...",
-    "timestamp": "15/11/2026 23:59",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hellonearportal-dotcom/nearportal-demo-tas...",
-    "summary": "Resposta/Entrega de saída (hellonearportal-dotcom/nearportal-demo-tas...) ➔ Código e proposta enviados"
-  },
-  {
     "id": "hist_out_abby_215",
     "timestamp": "07/11/2026 11:20",
     "category": "EMAIL_OUT",
@@ -2998,5 +2908,95 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4530",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4530) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_OphirPay/OphirPay_1997_4",
+    "timestamp": "17/11 08:37",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1997",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1997) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_OphirPay/OphirPay_1979_5",
+    "timestamp": "17/11 08:09",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1979",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1979) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_OphirPay/OphirPay_1964_6",
+    "timestamp": "17/11 07:51",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1964",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1964) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_OphirPay/OphirPay_1946_7",
+    "timestamp": "17/11 07:23",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1946",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1946) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_OphirPay/OphirPay_1919_8",
+    "timestamp": "17/11 06:54",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1919",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1919) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_limitlessprojects/Go-Hybrid_4528_9",
+    "timestamp": "17/11 06:54",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "limitlessprojects/Go-Hybrid#4528",
+    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4528) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_OphirPay/OphirPay_1894_10",
+    "timestamp": "17/11 05:28",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1894",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1894) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_OphirPay/OphirPay_1895_11",
+    "timestamp": "17/11 05:28",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1895",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1895) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
+  },
+  {
+    "id": "tl_OphirPay/OphirPay_1893_12",
+    "timestamp": "17/11 05:26",
+    "category": "DELIVERY_OUT",
+    "badge": "⚡ ENTREGA / SUBMISSÃO",
+    "badge_color": "#059669",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1893",
+    "summary": "Serviço entregue (OphirPay/OphirPay#1893) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
