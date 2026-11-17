@@ -1,5 +1,25 @@
 [
   {
+    "id": "map_16/11/2026 23:01_Codeberg Forgejo Sincronizado (137 frentes...",
+    "timestamp": "16/11/2026 23:01",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (137 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (137 frentes...) ➔ Registrado no painel"
+  },
+  {
+    "id": "map_16/11/2026 23:01_GitLab API v4 Sincronizada (79 frentes)",
+    "timestamp": "16/11/2026 23:01",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "GitLab",
+    "ref": "GitLab API v4 Sincronizada (79 frentes)",
+    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (79 frentes)) ➔ Registrado no painel"
+  },
+  {
     "id": "in_16/11/2026 22:15_zoo-apps/papers",
     "timestamp": "16/11/2026 22:15",
     "category": "EMAIL_IN",
@@ -2978,25 +2998,5 @@
     "platform": "GitHub",
     "ref": "hanzoai/agents#66",
     "summary": "Resposta/Entrega de saída (hanzoai/agents#66) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "rsim_o_BINANCE-SOLUSDT_08:00:49",
-    "timestamp": "16/11/2026 08:00:49",
-    "category": "SERVICE_MAPPED",
-    "badge": "🧪 [SIMULAÇÃO] POSIÇÃO ABERTA",
-    "badge_color": "#0284c7",
-    "platform": "Binance 5m (Simulação)",
-    "ref": "SOLUSDT",
-    "summary": "[Paper Trading] BUY LONG [SOLUSDT] BREAKOUT_5M (EMA9>21 | Vol 0.3x) @ $71.71 (MC 62%)"
-  },
-  {
-    "id": "out_15/11/2026 23:14_onyx-dot-app/onyx#2281",
-    "timestamp": "15/11/2026 23:14",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "onyx-dot-app/onyx#2281",
-    "summary": "Resposta/Entrega de saída (onyx-dot-app/onyx#2281) ➔ Código e proposta enviados"
   }
 ]
