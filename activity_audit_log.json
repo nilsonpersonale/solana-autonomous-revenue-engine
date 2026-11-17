@@ -1,5 +1,105 @@
 [
   {
+    "id": "out_17/11/2026 16:40_[Radicle] radicle-job (rad:z2UcCU)",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Radicle",
+    "ref": "[Radicle] radicle-job (rad:z2UcCU)",
+    "summary": "Resposta/Entrega de saída ([Radicle] radicle-job (rad:z2UcCU)) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:40_[Radicle] radicle-infra (rad:z254T5)",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Radicle",
+    "ref": "[Radicle] radicle-infra (rad:z254T5)",
+    "summary": "Resposta/Entrega de saída ([Radicle] radicle-infra (rad:z254T5)) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:40_[Radicle] radicle-ci-broker (rad:zwTxyg)",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Radicle",
+    "ref": "[Radicle] radicle-ci-broker (rad:zwTxyg)",
+    "summary": "Resposta/Entrega de saída ([Radicle] radicle-ci-broker (rad:zwTxyg)) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:40_[Bitbucket] atlassian/atlassian-refapp",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Bitbucket",
+    "ref": "[Bitbucket] atlassian/atlassian-refapp",
+    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-refapp) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:40_[Bitbucket] atlassian/atlassian-plugins",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Bitbucket",
+    "ref": "[Bitbucket] atlassian/atlassian-plugins",
+    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-plugins) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:40_[Bitbucket] atlassian/atlassian-event",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Bitbucket",
+    "ref": "[Bitbucket] atlassian/atlassian-event",
+    "summary": "Resposta/Entrega de saída ([Bitbucket] atlassian/atlassian-event) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "map_17/11/2026 16:40_Bitbucket Cloud Sincronizado (10 frentes)",
+    "timestamp": "17/11/2026 16:40",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Bitbucket",
+    "ref": "Bitbucket Cloud Sincronizado (10 frentes)",
+    "summary": "Novo serviço mapeado (Bitbucket Cloud Sincronizado (10 frentes)) ➔ Registrado no painel"
+  },
+  {
+    "id": "out_17/11/2026 16:40_[Codeberg] maxkeyscore/10000",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Codeberg",
+    "ref": "[Codeberg] maxkeyscore/10000",
+    "summary": "Resposta/Entrega de saída ([Codeberg] maxkeyscore/10000) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:40_[Codeberg] MorsMortium/0x0Uploader",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Codeberg",
+    "ref": "[Codeberg] MorsMortium/0x0Uploader",
+    "summary": "Resposta/Entrega de saída ([Codeberg] MorsMortium/0x0Uploader) ➔ Código e proposta enviados"
+  },
+  {
+    "id": "out_17/11/2026 16:40_[Codeberg] import-benjamin/.dotfiles",
+    "timestamp": "17/11/2026 16:40",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "Codeberg",
+    "ref": "[Codeberg] import-benjamin/.dotfiles",
+    "summary": "Resposta/Entrega de saída ([Codeberg] import-benjamin/.dotfiles) ➔ Código e proposta enviados"
+  },
+  {
     "id": "in_17/11/2026 16:34_IES-BoilerRoom/tokio-ringbuffer-seqcst-mat...",
     "timestamp": "17/11/2026 16:34",
     "category": "EMAIL_IN",
@@ -2898,105 +2998,5 @@
     "platform": "GitHub",
     "ref": "IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix#2",
     "summary": "Serviço entregue (IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix#2) ➔ Proposta e código registrados ($600 USD (Declarado))"
-  },
-  {
-    "id": "tl_IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix_1_16",
-    "timestamp": "17/11 16:00",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix#1",
-    "summary": "Serviço entregue (IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix#1) ➔ Proposta e código registrados ($450 USD (Declarado))"
-  },
-  {
-    "id": "tl_IES-BoilerRoom/wgsl-transcendental-math-core_1_17",
-    "timestamp": "17/11 14:40",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "IES-BoilerRoom/wgsl-transcendental-math-core#1",
-    "summary": "Serviço entregue (IES-BoilerRoom/wgsl-transcendental-math-core#1) ➔ Proposta e código registrados ($450 USD (Declarado))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4537_18",
-    "timestamp": "17/11 10:42",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4537",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4537) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4532_19",
-    "timestamp": "17/11 08:58",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4532",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4532) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4531_20",
-    "timestamp": "17/11 08:47",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4531",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4531) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4530_21",
-    "timestamp": "17/11 08:43",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4530",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4530) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1997_22",
-    "timestamp": "17/11 08:37",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1997",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1997) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1979_23",
-    "timestamp": "17/11 08:09",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1979",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1979) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1964_24",
-    "timestamp": "17/11 07:51",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1964",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1964) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1946_25",
-    "timestamp": "17/11 07:23",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1946",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1946) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
