@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 08:43",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4530,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4530#issuecomment-6947059579",
+    "deliverables": "[soundness] hy-check(foreign): in-place foreign mutators are not model...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4530)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 08:37",
     "repo": "OphirPay/OphirPay",
     "pr_number": 1997,
