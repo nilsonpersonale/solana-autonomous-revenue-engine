@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 14:40",
+    "repo": "IES-BoilerRoom/wgsl-transcendental-math-core",
+    "pr_number": 1,
+    "pr_url": "https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1#issuecomment-6955991100",
+    "deliverables": "[Escrowed $450 USDC] Correct packet frame boundary clamp and 0.5-ULP F...",
+    "value_estimate_usd": "$450 USD (Declarado)",
+    "stage": "COMENTÁRIO TÉCNICO (#1)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 10:42",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4537,
