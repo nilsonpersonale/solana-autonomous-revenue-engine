@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_17/11/2026 00:14_hanzoai/ml",
+    "timestamp": "17/11/2026 00:14",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "hanzoai/ml",
+    "summary": "E-mail de entrada (hanzoai/ml) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "out_16/11/2026 23:38_hanzoai/hips#16",
     "timestamp": "16/11/2026 23:38",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "zhangjiayang6835-cyber/bounty-plaza#4340",
     "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4340) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:17_zhangjiayang6835-cyber/bounty-plaza#4341",
-    "timestamp": "15/11/2026 23:17",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "zhangjiayang6835-cyber/bounty-plaza#4341",
-    "summary": "Resposta/Entrega de saída (zhangjiayang6835-cyber/bounty-plaza#4341) ➔ Código e proposta enviados"
   }
 ]
