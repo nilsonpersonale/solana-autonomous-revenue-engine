@@ -1,5 +1,15 @@
 [
   {
+    "id": "out_17/11/2026 08:09_OphirPay/OphirPay#1979",
+    "timestamp": "17/11/2026 08:09",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "OphirPay/OphirPay#1979",
+    "summary": "Resposta/Entrega de saída (OphirPay/OphirPay#1979) ➔ Código e proposta enviados"
+  },
+  {
     "id": "out_17/11/2026 07:51_OphirPay/OphirPay#1964",
     "timestamp": "17/11/2026 07:51",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "ttswap/ttswap-core#308",
     "summary": "Resposta/Entrega de saída (ttswap/ttswap-core#308) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:27_hanzoai/engine#53",
-    "timestamp": "15/11/2026 23:27",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "hanzoai/engine#53",
-    "summary": "Resposta/Entrega de saída (hanzoai/engine#53) ➔ Código e proposta enviados"
   }
 ]
