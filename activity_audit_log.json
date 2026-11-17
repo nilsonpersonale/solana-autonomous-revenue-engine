@@ -1,5 +1,15 @@
 [
   {
+    "id": "map_17/11/2026 09:15_Codeberg Forgejo Sincronizado (149 frentes...",
+    "timestamp": "17/11/2026 09:15",
+    "category": "SERVICE_MAPPED",
+    "badge": "🔍 SERVIÇO MAPEADO",
+    "badge_color": "#f59e0b",
+    "platform": "Codeberg",
+    "ref": "Codeberg Forgejo Sincronizado (149 frentes...",
+    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (149 frentes...) ➔ Registrado no painel"
+  },
+  {
     "id": "out_17/11/2026 08:58_limitlessprojects/Go-Hybrid#4532",
     "timestamp": "17/11/2026 08:58",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "dev-kp-eloper/BountyScout#1729",
     "summary": "Resposta/Entrega de saída (dev-kp-eloper/BountyScout#1729) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "out_15/11/2026 23:30_WholeTroutMedia/agent-conformance-quaranti...",
-    "timestamp": "15/11/2026 23:30",
-    "category": "DELIVERY_OUT",
-    "badge": "📤 RESPOSTA / ENTREGA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "WholeTroutMedia/agent-conformance-quaranti...",
-    "summary": "Resposta/Entrega de saída (WholeTroutMedia/agent-conformance-quaranti...) ➔ Código e proposta enviados"
   }
 ]
