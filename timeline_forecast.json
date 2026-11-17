@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 10:42",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4537,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4537#issuecomment-6949754589",
+    "deliverables": "[soundness] hy-check(channel_liveness): tx.send(...) on hy.send_cap[T]...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4537)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 08:58",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4532,
