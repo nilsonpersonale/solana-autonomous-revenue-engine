@@ -1,5 +1,15 @@
 [
   {
+    "id": "in_17/11/2026 16:58_arakoodev/EdgeChains",
+    "timestamp": "17/11/2026 16:58",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#475569",
+    "platform": "GitHub",
+    "ref": "arakoodev/EdgeChains",
+    "summary": "E-mail de entrada (arakoodev/EdgeChains) ➔ Analisado: Sem necessidade de resposta"
+  },
+  {
     "id": "out_17/11/2026 16:40_[Radicle] radicle-job (rad:z2UcCU)",
     "timestamp": "17/11/2026 16:40",
     "category": "DELIVERY_OUT",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "Ikalus1988/MisakaNet#5192",
     "summary": "Serviço entregue (Ikalus1988/MisakaNet#5192) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix_2_15",
-    "timestamp": "17/11 16:06",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix#2",
-    "summary": "Serviço entregue (IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix#2) ➔ Proposta e código registrados ($600 USD (Declarado))"
   }
 ]
