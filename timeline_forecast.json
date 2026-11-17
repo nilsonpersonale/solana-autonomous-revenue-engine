@@ -1,5 +1,19 @@
 [
   {
+    "submitted_at": "17/11 16:24",
+    "repo": "jdowning100/noxa-contracts",
+    "pr_number": 2,
+    "pr_url": "https://github.com/jdowning100/noxa-contracts/issues/2#issuecomment-6958491332",
+    "deliverables": "...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#2)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 16:22",
     "repo": "limitlessprojects/Go-Hybrid",
     "pr_number": 4541,
