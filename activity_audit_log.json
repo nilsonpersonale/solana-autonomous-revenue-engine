@@ -1,5 +1,25 @@
 [
   {
+    "id": "in_17/11/2026 16:03_lablab-ai/community-content",
+    "timestamp": "17/11/2026 16:03",
+    "category": "EMAIL_IN",
+    "badge": "📩 E-MAIL ENTRADA",
+    "badge_color": "#0284c7",
+    "platform": "GitHub",
+    "ref": "lablab-ai/community-content",
+    "summary": "E-mail de entrada (lablab-ai/community-content) ➔ Analisado e Respondido"
+  },
+  {
+    "id": "out_17/11/2026 16:00_IES-BoilerRoom/tokio-ringbuffer-seqcst-mat...",
+    "timestamp": "17/11/2026 16:00",
+    "category": "DELIVERY_OUT",
+    "badge": "📤 RESPOSTA / ENTREGA",
+    "badge_color": "#10b981",
+    "platform": "GitHub",
+    "ref": "IES-BoilerRoom/tokio-ringbuffer-seqcst-mat...",
+    "summary": "Resposta/Entrega de saída (IES-BoilerRoom/tokio-ringbuffer-seqcst-mat...) ➔ Código e proposta enviados"
+  },
+  {
     "id": "map_17/11/2026 15:07_Codeberg Forgejo Sincronizado (156 frentes...",
     "timestamp": "17/11/2026 15:07",
     "category": "SERVICE_MAPPED",
@@ -2978,25 +2998,5 @@
     "platform": "GitHub",
     "ref": "OphirPay/OphirPay#1894",
     "summary": "Serviço entregue (OphirPay/OphirPay#1894) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1895_11",
-    "timestamp": "17/11 05:28",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1895",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1895) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_OphirPay/OphirPay_1893_12",
-    "timestamp": "17/11 05:26",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "OphirPay/OphirPay#1893",
-    "summary": "Serviço entregue (OphirPay/OphirPay#1893) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
