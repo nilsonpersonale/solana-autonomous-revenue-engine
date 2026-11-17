@@ -1,5 +1,33 @@
 [
   {
+    "submitted_at": "17/11 06:54",
+    "repo": "OphirPay/OphirPay",
+    "pr_number": 1919,
+    "pr_url": "https://github.com/OphirPay/OphirPay/issues/1919#issuecomment-6944665196",
+    "deliverables": "test(format): add unit tests for `formatStellarAmount` boundary values...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#1919)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "17/11 06:54",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4528,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4528#issuecomment-6944657259",
+    "deliverables": "[soundness] hy-check(loans): auto-addressed, captured, const, and poin...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4528)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 05:28",
     "repo": "OphirPay/OphirPay",
     "pr_number": 1894,
