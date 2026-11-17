@@ -1,5 +1,47 @@
 [
   {
+    "submitted_at": "17/11 05:03",
+    "repo": "hanzoai/hips",
+    "pr_number": 15,
+    "pr_url": "https://github.com/hanzoai/hips/issues/15#issuecomment-6942322659",
+    "deliverables": "[HIP-1345] Umbrella Research Bounties: Agent-Aware Model Serving and C...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#15)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "17/11 05:03",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4524,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4524#issuecomment-6942319253",
+    "deliverables": "[soundness] hy-check(buildable): math package call arity bypass and no...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4524)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
+    "submitted_at": "17/11 05:03",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "pr_number": 4525,
+    "pr_url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4525#issuecomment-6942312621",
+    "deliverables": "[soundness] hy-check(buildable): context package call arity bypass and...",
+    "value_estimate_usd": "Pool compartilhado (não estimável)",
+    "stage": "COMENTÁRIO TÉCNICO (#4525)",
+    "payout_forecast": "Aguardando avaliação do mantenedor",
+    "payout_destination": "Base (0x3a391d8a...)",
+    "probability": "Não estimável (sem histórico calibrado)",
+    "status": "🟢 ATUADO (SUBMETIDO NA PLATAFORMA)",
+    "elapsed_time": "Recém Submetido"
+  },
+  {
     "submitted_at": "17/11 05:00",
     "repo": "hanzoai/ml",
     "pr_number": 48,
