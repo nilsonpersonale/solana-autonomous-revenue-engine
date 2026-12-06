@@ -18,12 +18,15 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Preparar site (apenas o rastreador deste agente)
+      - name: Preparar site (Painel Executivo 8088 + dinheiro.html)
         run: |
           mkdir -p _site
+          cp index.html _site/index.html
           cp dinheiro.html _site/dinheiro.html
-          printf '<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=dinheiro.html"><p>Redirecionando para o <a href="dinheiro.html">Rastreador do Agente</a>…</p>' > _site/index.html
-          ls -la _site
+          for f in apexcharts.min.js dashboard_state.json kpis_metrics.json activity_audit_log.json multi_platform_state.json RELATORIO_MATINAL_LUCROS.md; do
+            [ -f "$f" ] && cp "$f" "_site/$f" || true
+          done
+          ls -lh _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

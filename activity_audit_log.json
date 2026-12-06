@@ -2460,56 +2460,6 @@
     "summary": "Resposta/Entrega de saída ([Codeberg] import-benjamin/.dotfiles) ➔ Código e proposta enviados"
   },
   {
-    "id": "map_05/12/2026 20:19_Codeberg Forgejo Sincronizado (347 frentes...",
-    "timestamp": "05/12/2026 20:19",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (347 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (347 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_17/11/2026 18:39_Codeberg Forgejo Sincronizado (159 frentes...",
-    "timestamp": "17/11/2026 18:39",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (159 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (159 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_17/11/2026 18:14_GitLab API v4 Sincronizada (87 frentes)",
-    "timestamp": "17/11/2026 18:14",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "GitLab",
-    "ref": "GitLab API v4 Sincronizada (87 frentes)",
-    "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (87 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "in_17/11/2026 17:54_IES-BoilerRoom/wgsl-transcendental-math-co...",
-    "timestamp": "17/11/2026 17:54",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "IES-BoilerRoom/wgsl-transcendental-math-co...",
-    "summary": "E-mail de entrada (IES-BoilerRoom/wgsl-transcendental-math-co...) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_17/11/2026 16:58_arakoodev/EdgeChains",
-    "timestamp": "17/11/2026 16:58",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "arakoodev/EdgeChains",
-    "summary": "E-mail de entrada (arakoodev/EdgeChains) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
     "id": "hist_out_abby_215",
     "timestamp": "07/11/2026 11:20",
     "category": "EMAIL_OUT",
