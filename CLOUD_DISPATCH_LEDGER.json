@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-16 18:35:47 UTC",
+  "timestamp": "2026-12-06 17:29:52 UTC",
   "agent": "Argon Cloud Hunter (Web3 Autonomous Revenue Agent v2.0)",
-  "handover_mode": "SENTINEL_STANDBY (PC Local ATIVO há 0m)",
-  "is_cloud_primary": false,
-  "ai_cloud_status": "Gemini Brain Ativo na Nuvem",
+  "handover_mode": "ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 27198m — Nuvem Assumiu Comando Total)",
+  "is_cloud_primary": true,
+  "ai_cloud_status": "Standby Sem Chave",
   "wallets": {
     "solana_primary": {
       "address": "Gu8RhvagFJVZar4NvWdcD1Q4m2GXMXZca271q8iU79B3",
@@ -23,79 +23,8 @@
       "key": "11947600504"
     }
   },
-  "dispatched_prs_count": 10,
-  "dispatched_prs": [
-    {
-      "title": "fix(installer): include plus sign in latest release tag extraction (fixes #3778)",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/3782",
-      "state": "open",
-      "created_at": "2026-11-06T01:47:56Z",
-      "closed_at": null
-    },
-    {
-      "title": "test: add offline judge payout-rule scenario test suite (#10)",
-      "url": "https://github.com/Vasqq/BounTEE/pull/41",
-      "state": "closed",
-      "created_at": "2026-11-04T18:37:23Z",
-      "closed_at": "2026-11-04T18:53:48Z"
-    },
-    {
-      "title": "docs: add README, threat model and automated step checker script (#34)",
-      "url": "https://github.com/Vasqq/BounTEE/pull/40",
-      "state": "closed",
-      "created_at": "2026-11-04T18:36:29Z",
-      "closed_at": "2026-11-04T18:53:46Z"
-    },
-    {
-      "title": "docs(agents): add instructions file for coding agents and autonomous claim key run (#33)",
-      "url": "https://github.com/Vasqq/BounTEE/pull/39",
-      "state": "closed",
-      "created_at": "2026-11-04T18:10:08Z",
-      "closed_at": "2026-11-04T18:53:44Z"
-    },
-    {
-      "title": "hy-emit: resolve generic struct fields in type_of_place, user_struct_name_of_place, and binding_kind_of (fixes #3672)",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/pull/3673",
-      "state": "closed",
-      "created_at": "2026-11-04T15:37:28Z",
-      "closed_at": "2026-11-05T12:19:06Z"
-    },
-    {
-      "title": "docs(tutorials): add comprehensive Vectara Chat tutorial (#462)",
-      "url": "https://github.com/lablab-ai/community-content/pull/1106",
-      "state": "open",
-      "created_at": "2026-11-04T12:46:51Z",
-      "closed_at": null
-    },
-    {
-      "title": "fix(s3,civil-id): add S3ResourceManager::fileExists wrapper and fix civil-id S3 prefix (#55)",
-      "url": "https://github.com/BAWES-Universe/studenthub/pull/134",
-      "state": "open",
-      "created_at": "2026-11-04T04:39:51Z",
-      "closed_at": null
-    },
-    {
-      "title": "feat(vue): add @tryabby/vue composables (useAbby, useFeatureFlag, useRemoteConfig) (#68)",
-      "url": "https://github.com/tryabby/abby/pull/215",
-      "state": "open",
-      "created_at": "2026-11-04T04:39:49Z",
-      "closed_at": null
-    },
-    {
-      "title": "test(literest): add Vitest coverage suite for LiteREST table and boundary cases (#71)",
-      "url": "https://github.com/outerbase/starbasedb/pull/323",
-      "state": "open",
-      "created_at": "2026-11-04T04:39:47Z",
-      "closed_at": null
-    },
-    {
-      "title": "feat(algora): add Algora.io bounty connector, sync, and categorization (#83)",
-      "url": "https://github.com/appmeee/ClawFreelance/pull/279",
-      "state": "open",
-      "created_at": "2026-11-04T04:39:45Z",
-      "closed_at": null
-    }
-  ],
+  "dispatched_prs_count": 0,
+  "dispatched_prs": [],
   "protocol_compliance_rules": {
     "Go-Hybrid": {
       "repo": "limitlessprojects/Go-Hybrid",

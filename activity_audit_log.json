@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1796578192",
+    "timestamp": "06/12/2026 14:29:52",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 27198m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "POLYMARKET-GROK-Q29chPCq2d-2026-12-06 13",
     "timestamp": "2026-12-06 13:02:38",
     "type": "SERVICO_MAPEADO",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "hanzoai/hips#17",
     "summary": "Serviço entregue (hanzoai/hips#17) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_hanzoai/ml_49_39",
-    "timestamp": "16/11 23:18",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "hanzoai/ml#49",
-    "summary": "Serviço entregue (hanzoai/ml#49) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
