@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1796788726",
+    "timestamp": "09/12/2026 00:58:46",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 30707m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1796756059",
     "timestamp": "08/12/2026 15:54:18",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "hanzoai/ml#48",
     "summary": "Serviço entregue (hanzoai/ml#48) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_hanzoai/hips_16_37",
-    "timestamp": "16/11 23:38",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "hanzoai/hips#16",
-    "summary": "Serviço entregue (hanzoai/hips#16) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
