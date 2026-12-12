@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1797119092",
+    "timestamp": "12/12/2026 20:44:52",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 36213m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1797062281",
     "timestamp": "12/12/2026 04:58:01",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "OphirPay/OphirPay#1893",
     "summary": "Serviço entregue (OphirPay/OphirPay#1893) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_hanzoai/s3_33_31",
-    "timestamp": "17/11 05:19",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "hanzoai/s3#33",
-    "summary": "Serviço entregue (hanzoai/s3#33) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
