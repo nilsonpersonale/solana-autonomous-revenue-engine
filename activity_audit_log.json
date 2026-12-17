@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1797547087",
+    "timestamp": "17/12/2026 19:38:07",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 43346m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1797533222",
     "timestamp": "17/12/2026 15:47:02",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "limitlessprojects/Go-Hybrid#4532",
     "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4532) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_limitlessprojects/Go-Hybrid_4531_20",
-    "timestamp": "17/11 08:47",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "limitlessprojects/Go-Hybrid#4531",
-    "summary": "Serviço entregue (limitlessprojects/Go-Hybrid#4531) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
