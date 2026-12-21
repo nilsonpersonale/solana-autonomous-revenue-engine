@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1797841025",
+    "timestamp": "21/12/2026 05:17:05",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 48245m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1797818131",
     "timestamp": "20/12/2026 22:55:31",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "Rohank143/BountyScout#70",
     "summary": "Serviço entregue (Rohank143/BountyScout#70) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
-  },
-  {
-    "id": "tl_consenlabs/tokenlon-contracts_350_2",
-    "timestamp": "17/11 16:25",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA / SUBMISSÃO",
-    "badge_color": "#059669",
-    "platform": "GitHub",
-    "ref": "consenlabs/tokenlon-contracts#350",
-    "summary": "Serviço entregue (consenlabs/tokenlon-contracts#350) ➔ Proposta e código registrados (Pool compartilhado (não estimável))"
   }
 ]
