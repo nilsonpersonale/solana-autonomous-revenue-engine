@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1797972986",
+    "timestamp": "22/12/2026 17:56:26",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 50444m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1797952291",
     "timestamp": "22/12/2026 12:11:31",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "Go-Hybrid#3782 (Discussion #295)",
     "summary": "E-mail/Resposta de saída (Go-Hybrid#3782) ➔ Fix SemVer submetido e carteira registrada"
-  },
-  {
-    "id": "hist_in_gohybrid_3673",
-    "timestamp": "06/11/2026 18:40",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "Go-Hybrid#3673 (Aprovado)",
-    "summary": "E-mail de entrada (Go-Hybrid#3673) ➔ Solução aprovada pelo mantenedor (+$75 USDC em fila)"
   }
 ]
