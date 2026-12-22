@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1797923659",
+    "timestamp": "22/12/2026 04:14:19",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 49622m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1797900924",
     "timestamp": "21/12/2026 21:55:24",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "lablab-ai/community-content#1106",
     "summary": "Entrega realizada (lablab-ai#1106) ➔ Tutorial Vectara Chat submetido via PR"
-  },
-  {
-    "id": "hist_out_superteam_repos",
-    "timestamp": "05/11/2026 16:30",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA REALIZADA",
-    "badge_color": "#10b981",
-    "platform": "Superteam",
-    "ref": "Solana Multihopper & Block Ordering",
-    "summary": "Entrega realizada (Superteam Solana) ➔ 3 repositórios públicos construídos e publicados"
   }
 ]
