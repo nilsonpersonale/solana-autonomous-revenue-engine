@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1797952291",
+    "timestamp": "22/12/2026 12:11:31",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 50099m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1797923659",
     "timestamp": "22/12/2026 04:14:19",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "Go-Hybrid#3673 (Aprovado)",
     "summary": "E-mail de entrada (Go-Hybrid#3673) ➔ Solução aprovada pelo mantenedor (+$75 USDC em fila)"
-  },
-  {
-    "id": "hist_out_lablab_1106",
-    "timestamp": "06/11/2026 14:20",
-    "category": "DELIVERY_OUT",
-    "badge": "⚡ ENTREGA REALIZADA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "lablab-ai/community-content#1106",
-    "summary": "Entrega realizada (lablab-ai#1106) ➔ Tutorial Vectara Chat submetido via PR"
   }
 ]
