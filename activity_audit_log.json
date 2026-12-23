@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1798036744",
+    "timestamp": "23/12/2026 11:39:04",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 51507m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1798009027",
     "timestamp": "23/12/2026 03:57:07",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitLab",
     "ref": "GitLab API v4 (8 bounties)",
     "summary": "Novos serviços mapeados no GitLab ➔ 8 issues de recompensa adicionadas à fila"
-  },
-  {
-    "id": "hist_map_codeberg_init",
-    "timestamp": "07/11/2026 19:06",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 NOVO SERVIÇO",
-    "badge_color": "#2185d0",
-    "platform": "Codeberg",
-    "ref": "Codeberg FOSS (4 projetos)",
-    "summary": "Novos serviços mapeados no Codeberg ➔ 4 projetos FOSS (No-Crypto) catalogados"
   }
 ]
