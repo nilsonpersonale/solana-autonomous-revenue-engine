@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1798123077",
+    "timestamp": "24/12/2026 11:37:57",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 52946m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1798095404",
     "timestamp": "24/12/2026 03:56:44",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "Codeberg",
     "ref": "[Codeberg] import-benjamin/.dotfiles",
     "summary": "Resposta/Entrega de saída ([Codeberg] import-benjamin/.dotfiles) ➔ Código e proposta enviados"
-  },
-  {
-    "id": "hist_out_abby_215",
-    "timestamp": "07/11/2026 11:20",
-    "category": "EMAIL_OUT",
-    "badge": "📤 E-MAIL / RESPOSTA SAÍDA",
-    "badge_color": "#10b981",
-    "platform": "GitHub",
-    "ref": "tryabby/abby#215",
-    "summary": "E-mail de entrada #215 respondido ➔ Correção @tryabby/vue (commit 8069ac8) enviada"
   }
 ]
