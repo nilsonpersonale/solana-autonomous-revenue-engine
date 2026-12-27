@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1798330639",
+    "timestamp": "26/12/2026 21:17:19",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 56405m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1798317420",
     "timestamp": "26/12/2026 17:37:00",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitLab",
     "ref": "GitLab API v4 Sincronizada (171 frentes)",
     "summary": "Novo serviço mapeado (GitLab API v4 Sincronizada (171 frentes)) ➔ Registrado no painel"
-  },
-  {
-    "id": "map_06/12/2026 00:11_Codeberg Forgejo Sincronizado (348 frentes...",
-    "timestamp": "06/12/2026 00:11",
-    "category": "SERVICE_MAPPED",
-    "badge": "🔍 SERVIÇO MAPEADO",
-    "badge_color": "#f59e0b",
-    "platform": "Codeberg",
-    "ref": "Codeberg Forgejo Sincronizado (348 frentes...",
-    "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (348 frentes...) ➔ Registrado no painel"
   }
 ]
