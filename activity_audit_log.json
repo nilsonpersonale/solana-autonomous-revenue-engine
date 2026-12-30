@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1798667145",
+    "timestamp": "30/12/2026 18:45:45",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 62014m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1798645547",
     "timestamp": "30/12/2026 12:45:47",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "GitHub",
     "ref": "hanzoai/cloud",
     "summary": "E-mail de entrada (hanzoai/cloud) ➔ Analisado: Sem necessidade de resposta"
-  },
-  {
-    "id": "in_19/11/2026 20:49_Ikalus1988/MisakaNet",
-    "timestamp": "19/11/2026 20:49",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "Ikalus1988/MisakaNet",
-    "summary": "E-mail de entrada (Ikalus1988/MisakaNet) ➔ Analisado: Sem necessidade de resposta"
   }
 ]
