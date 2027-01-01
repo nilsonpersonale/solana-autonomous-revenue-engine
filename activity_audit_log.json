@@ -1,5 +1,15 @@
 [
   {
+    "id": "cloud_1798834383",
+    "timestamp": "01/01/2027 17:13:03",
+    "category": "SERVICE_MAPPED",
+    "badge": "☁️ NUVEM 24/7",
+    "badge_color": "#0284c7",
+    "platform": "Consolidado",
+    "ref": "Ciclo Cloud (0 PRs)",
+    "summary": "Varredura 24/7 na nuvem concluída (ACTIVE_PRIMARY_CLOUD (PC Local DESLIGADO há 64801m — Nuvem Assumiu Comando Total)) ➔ Carteiras on-chain (SOL/USDC/Base) e PRs GitHub auditados"
+  },
+  {
     "id": "cloud_1798804902",
     "timestamp": "01/01/2027 09:01:42",
     "category": "SERVICE_MAPPED",
@@ -2988,15 +2998,5 @@
     "platform": "Codeberg",
     "ref": "Codeberg Forgejo Sincronizado (173 frentes...",
     "summary": "Novo serviço mapeado (Codeberg Forgejo Sincronizado (173 frentes...) ➔ Registrado no painel"
-  },
-  {
-    "id": "in_20/11/2026 01:38_paraloom-labs/paraloom-core",
-    "timestamp": "20/11/2026 01:38",
-    "category": "EMAIL_IN",
-    "badge": "📩 E-MAIL ENTRADA",
-    "badge_color": "#475569",
-    "platform": "GitHub",
-    "ref": "paraloom-labs/paraloom-core",
-    "summary": "E-mail de entrada (paraloom-labs/paraloom-core) ➔ Analisado: Sem necessidade de resposta"
   }
 ]
